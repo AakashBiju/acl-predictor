@@ -1,0 +1,1219 @@
+player,team,pos,dob,age,club,tm_id,tm_slug,matched_name,matched_club,confidence
+Matěj Kovář,Czech Republic,GK,17-05-00,26,PSV Eindhoven,550829.0,matej-kovar,Matej Kovar,Matej Kovar,0.58
+David Zima,Czech Republic,DF,08-11-00,25,Slavia Prague,544149.0,david-zima,David Zima,David Zima,0.8
+Tomáš Holeš,Czech Republic,DF,31-03-93,33,Slavia Prague,216278.0,tomas-holes,Tomas Holes,Tomas Holes,0.58
+Robin Hranáč,Czech Republic,DF,29-01-00,26,TSG Hoffenheim,620217.0,robin-hranac,Robin Hranac,Robin Hranac,0.65
+Vladimír Coufal,Czech Republic,DF,22-08-92,33,TSG Hoffenheim,157672.0,vladimir-coufal,Vladimír Coufal,Vladimír Coufal,0.74
+Štěpán Chaloupek,Czech Republic,DF,08-03-03,23,Slavia Prague,944827.0,stepan-chaloupek,Stepan Chaloupek,Stepan Chaloupek,0.65
+Ladislav Krejčí,Czech Republic,DF,20-04-99,27,Wolverhampton Wanderers,345911.0,ladislav-krejci,Ladislav Krejčí,Ladislav Krejčí,0.78
+Vladimír Darida,Czech Republic,MF,08-08-90,35,Hradec Králové,179643.0,vladimir-darida,Vladimír Darida,Vladimír Darida,0.78
+Adam Hložek,Czech Republic,FW,25-07-02,23,TSG Hoffenheim,552057.0,adam-hlozek,Adam Hlozek,Adam Hlozek,0.73
+Patrik Schick,Czech Republic,FW,24-01-96,30,Bayer Leverkusen,242086.0,patrik-schick,Patrik Schick,Patrik Schick,0.78
+Jan Kuchta,Czech Republic,FW,08-01-97,29,Sparta Prague,334802.0,jan-kuchta,Jan Kuchta,Jan Kuchta,0.78
+Lukáš Červ,Czech Republic,MF,10-04-01,25,Viktoria Plzeň,611049.0,lukas-cerv,Lukas Cerv,Lukas Cerv,0.51
+Mojmír Chytil,Czech Republic,FW,29-04-99,27,Slavia Prague,405855.0,mojmir-chytil,Mojmír Chytil,Mojmír Chytil,0.72
+David Jurásek,Czech Republic,DF,07-08-00,25,Slavia Prague,500054.0,david-jurasek,David Jurásek,David Jurásek,0.84
+Pavel Šulc,Czech Republic,FW,29-12-00,25,Lyon,500053.0,pavel-sulc,Pavel Sulc,Pavel Sulc,0.67
+Jindřich Staněk,Czech Republic,GK,27-04-96,30,Slavia Prague,242089.0,jindrich-stanek,Jindrich Stanek,Jindrich Stanek,0.67
+Lukáš Provod,Czech Republic,MF,23-10-96,29,Slavia Prague,292779.0,lukas-provod,Lukas Provod,Lukas Provod,0.68
+Michal Sadílek,Czech Republic,MF,31-05-99,27,Slavia Prague,321204.0,michal-sadilek,Michal Sadílek,Michal Sadílek,0.77
+Tomáš Chorý,Czech Republic,FW,26-01-95,31,Slavia Prague,198614.0,tomas-chory,Tomas Chory,Tomas Chory,0.58
+Jaroslav Zelený,Czech Republic,DF,20-08-92,33,Sparta Prague,142219.0,jaroslav-zeleny,Jaroslav Zelený,Jaroslav Zelený,0.81
+David Douděra,Czech Republic,DF,31-05-98,28,Slavia Prague,493758.0,david-doudera,David Doudera,David Doudera,0.78
+Tomáš Souček,Czech Republic,MF,27-02-95,31,West Ham United,283628.0,tomas-soucek,Tomáš Souček,Tomáš Souček,0.72
+Lukáš Horníček,Czech Republic,GK,13-07-02,23,Braga,629773.0,lukas-hornicek,Lukas Hornicek,Lukas Hornicek,0.53
+Alexandr Sojka,Czech Republic,MF,02-04-03,23,Viktoria Plzeň,826103.0,alexandr-sojka,Alexandr Sojka,Alexandr Sojka,0.74
+Hugo Sochůrek,Czech Republic,MF,07-06-08,18,Sparta Prague,1206877.0,hugo-sochurek,Hugo Sochurek,Hugo Sochurek,0.72
+Denis Višinský,Czech Republic,FW,21-03-03,23,Viktoria Plzeň,652060.0,denis-visinsky,Denis Visinsky,Denis Visinsky,0.66
+Raúl Rangel,Mexico,GK,25-02-00,26,Guadalajara,802855.0,raul-rangel,Raúl Rangel,Raúl Rangel,0.75
+Jorge Sánchez,Mexico,DF,10-12-97,28,PAOK,356044.0,jorge-sanchez,Jorge Sánchez,Jorge Sánchez,0.74
+César Montes,Mexico,DF,24-02-97,29,Lokomotiv Moscow,387687.0,cesar-montes,César Montes,César Montes,0.79
+Edson Álvarez,Mexico,DF,24-10-97,28,Fenerbahçe,401356.0,edson-alvarez,Edson Álvarez,Edson Álvarez,0.78
+Johan Vásquez,Mexico,DF,22-10-98,27,Genoa,532937.0,johan-vasquez,Johan Vásquez,Johan Vásquez,0.73
+Érik Lira,Mexico,MF,08-05-00,26,Cruz Azul,602324.0,erik-lira,Érik Lira,Érik Lira,0.8
+Luis Romo,Mexico,MF,05-06-95,31,Guadalajara,532938.0,luis-romo,Luis Romo,Luis Romo,0.76
+Álvaro Fidalgo,Mexico,MF,09-04-97,29,Real Betis,261503.0,alvaro-fidalgo,Álvaro Fidalgo,Álvaro Fidalgo,0.77
+Raúl Jiménez,Mexico,FW,05-05-91,35,Fulham,206040.0,raul-jimenez,Raúl Jiménez,Raúl Jiménez,0.77
+Alexis Vega,Mexico,FW,25-11-97,28,Toluca,424689.0,alexis-vega,Alexis Vega,Alexis Vega,0.77
+Santiago Giménez,Mexico,FW,18-04-01,25,Milan,552955.0,santiago-gimenez,Santiago Gimenez,Santiago Gimenez,0.71
+Carlos Acevedo,Mexico,GK,19-04-96,30,Santos Laguna,356042.0,carlos-acevedo,Carlos Acevedo,Carlos Acevedo,0.81
+Guillermo Ochoa,Mexico,GK,13-07-85,40,AEL Limassol,29559.0,guillermo-ochoa,Guillermo Ochoa,Guillermo Ochoa,0.72
+Armando González,Mexico,FW,20-04-03,23,Guadalajara,837619.0,armando-gonzalez,Armando González,Armando González,0.77
+Israel Reyes,Mexico,DF,23-05-00,26,América,687558.0,israel-reyes,Israel Reyes,Israel Reyes,0.76
+Julián Quiñones,Mexico,FW,24-03-97,29,Al-Qadsiah,416090.0,julian-quinones,Julián Quiñones,Julián Quiñones,0.77
+Orbelín Pineda,Mexico,MF,24-03-96,30,AEK Athens,334042.0,orbelin-pineda,Orbelín Pineda,Orbelín Pineda,0.72
+Obed Vargas,Mexico,MF,05-08-05,20,Atlético Madrid,889435.0,obed-vargas,Obed Vargas,Obed Vargas,0.75
+Gilberto Mora,Mexico,MF,14-10-08,17,Tijuana,1155723.0,gilberto-mora,Gilberto Mora,Gilberto Mora,0.76
+Mateo Chávez,Mexico,DF,12-05-04,22,AZ,1066953.0,mateo-chavez,Mateo Chávez,Mateo Chávez,0.79
+César Huerta,Mexico,FW,03-12-00,25,Anderlecht,540315.0,cesar-huerta,César Huerta,César Huerta,0.81
+Guillermo Martínez,Mexico,FW,15-03-95,31,Pumas UNAM,347932.0,guillermo-martinez,Guillermo Martínez,Guillermo Martínez,0.79
+Jesús Gallardo,Mexico,DF,15-08-94,31,Toluca,344854.0,jesus-gallardo,Jesús Gallardo,Jesús Gallardo,0.73
+Luis Chávez,Mexico,MF,15-01-96,30,Dynamo Moscow,331059.0,luis-chavez,Luis Chávez,Luis Chávez,0.75
+Roberto Alvarado,Mexico,FW,07-09-98,27,Guadalajara,353583.0,roberto-alvarado,Roberto Alvarado,Roberto Alvarado,0.81
+Brian Gutiérrez,Mexico,MF,17-06-03,22,Guadalajara,724443.0,brian-gutierrez,Brian Gutiérrez,Brian Gutiérrez,0.77
+Ronwen Williams,South Africa,GK,21-01-92,34,Mamelodi Sundowns,175577.0,ronwen-williams,Ronwen Williams,Ronwen Williams,0.76
+Thabang Matuludi,South Africa,DF,14-01-99,27,Polokwane City,1109254.0,thabang-matuludi,Thabang Matuludi,Thabang Matuludi,0.78
+Khulumani Ndamane,South Africa,DF,05-02-04,22,Mamelodi Sundowns,1283140.0,khulumani-ndamane,Khulumani Ndamane,Khulumani Ndamane,0.82
+Teboho Mokoena,South Africa,MF,24-01-97,29,Mamelodi Sundowns,436372.0,teboho-mokoena,Teboho Mokoena,Teboho Mokoena,0.74
+Thalente Mbatha,South Africa,MF,06-03-00,26,Orlando Pirates,735697.0,thalente-mbatha,Thalente Mbatha,Thalente Mbatha,0.8
+Aubrey Modiba,South Africa,DF,22-07-95,30,Mamelodi Sundowns,353432.0,aubrey-modiba,Aubrey Modiba,Aubrey Modiba,0.78
+Oswin Appollis,South Africa,FW,25-08-01,24,Orlando Pirates,673381.0,oswin-appollis,Oswin Appollis,Oswin Appollis,0.78
+Tshepang Moremi,South Africa,FW,02-10-00,25,Orlando Pirates,844485.0,tshepang-moremi,Tshepang Moremi,Tshepang Moremi,0.76
+Lyle Foster,South Africa,FW,03-09-00,25,Burnley,467623.0,lyle-foster,Lyle Foster,Lyle Foster,0.77
+Relebohile Mofokeng,South Africa,FW,23-10-04,21,Orlando Pirates,1125037.0,relebohile-mofokeng,Relebohile Mofokeng,Relebohile Mofokeng,0.75
+Themba Zwane,South Africa,MF,03-08-89,36,Mamelodi Sundowns,176578.0,themba-zwane,Themba Zwane,Themba Zwane,0.76
+Thapelo Maseko,South Africa,FW,11-11-03,22,AEL Limassol,983330.0,thapelo-maseko,Thapelo Maseko,Thapelo Maseko,0.88
+Sphephelo Sithole,South Africa,MF,03-03-99,27,Tondela,401736.0,yaya-sithole,Yaya Sithole,Yaya Sithole,0.48
+Mbekezeli Mbokazi,South Africa,DF,19-09-05,20,Chicago Fire FC,1378320.0,mbekezeli-mbokazi,Mbekezeli Mbokazi,Mbekezeli Mbokazi,0.76
+Iqraam Rayners,South Africa,FW,19-12-95,30,Mamelodi Sundowns,337884.0,iqraam-rayners,Iqraam Rayners,Iqraam Rayners,0.78
+Sipho Chaine,South Africa,GK,14-12-96,29,Orlando Pirates,453370.0,sipho-chaine,Sipho Chaine,Sipho Chaine,0.79
+Evidence Makgopa,South Africa,FW,05-06-00,26,Orlando Pirates,746781.0,evidence-makgopa,Evidence Makgopa,Evidence Makgopa,0.74
+Samukele Kabini,South Africa,DF,15-03-04,22,Molde,1175086.0,samukele-kabini,Samukele Kabini,Samukele Kabini,0.79
+Nkosinathi Sibisi,South Africa,DF,22-09-95,30,Orlando Pirates,399068.0,nkosinathi-sibisi,Nkosinathi Sibisi,Nkosinathi Sibisi,0.79
+Khuliso Mudau,South Africa,DF,26-04-95,31,Mamelodi Sundowns,450806.0,khuliso-mudau,Khuliso Mudau,Khuliso Mudau,0.76
+Ime Okon,South Africa,DF,20-02-04,22,Hannover 96,1107265.0,ime-okon,Ime Okon,Ime Okon,0.73
+Ricardo Goss,South Africa,GK,02-04-94,32,Siwelele,258304.0,ricardo-goss,Ricardo Goss,Ricardo Goss,0.73
+Jayden Adams,South Africa,MF,05-05-01,25,Mamelodi Sundowns,804472.0,jayden-adams,Jayden Adams,Jayden Adams,0.76
+Olwethu Makhanya,South Africa,DF,30-04-04,22,Philadelphia Union,1069801.0,olwethu-makhanya,Olwethu Makhanya,Olwethu Makhanya,0.79
+Kamogelo Sebelebele,South Africa,FW,21-07-02,23,Orlando Pirates,994370.0,kamogelo-sebelebele,Kamogelo Sebelebele,Kamogelo Sebelebele,0.79
+Bradley Cross,South Africa,DF,30-01-01,25,Kaizer Chiefs,555209.0,bradley-cross,Bradley Cross,Bradley Cross,0.82
+Kim Seung-gyu,South Korea,GK,30-09-90,35,FC Tokyo,188803,seung-gyu-kim,,,1.0
+Lee Han-beom,South Korea,DF,17-06-02,23,Midtjylland,349995,han-beom-lee,,,1.0
+Lee Gi-hyuk,South Korea,MF,07-07-00,25,Gangwon FC,509568,gi-hyuk-lee,,,1.0
+Kim Min-jae,South Korea,DF,15-11-96,29,Bayern Munich,461191,min-jae-kim,,,1.0
+Kim Tae-hyeon,South Korea,DF,17-09-00,25,Kashima Antlers,596828,tae-hyeon-kim,,,1.0
+Hwang In-beom,South Korea,MF,20-09-96,29,Feyenoord,339456,in-beom-hwang,,,1.0
+Son Heung-min,South Korea,FW,08-07-92,33,Los Angeles FC,152805,heung-min-son,,,1.0
+Paik Seung-ho,South Korea,MF,17-03-97,29,Birmingham City,247957,seung-ho-paik,,,1.0
+Cho Gue-sung,South Korea,FW,25-01-98,28,Midtjylland,461196,gue-sung-cho,,,1.0
+Lee Jae-sung,South Korea,MF,10-08-92,33,Mainz 05,246459,jae-sung-lee,,,1.0
+Hwang Hee-chan,South Korea,MF,26-01-96,30,Wolverhampton Wanderers,339460,hee-chan-hwang,,,1.0
+Song Bum-keun,South Korea,GK,15-10-97,28,Jeonbuk Hyundai Motors,372770,bum-keun-song,,,1.0
+Lee Tae-seok,South Korea,DF,28-07-02,23,Austria Wien,596831,tae-seok-lee,,,1.0
+Cho Wi-je,South Korea,DF,25-08-01,24,Jeonbuk Hyundai Motors,700417,wi-je-cho,,,1.0
+Kim Moon-hwan,South Korea,DF,01-08-95,30,Daejeon Hana Citizen,246462,moon-hwan-kim,,,1.0
+Park Jin-seob,South Korea,DF,23-10-95,30,Zhejiang,461199,jin-seob-park,,,1.0
+Bae Jun-ho,South Korea,MF,21-08-03,22,Stoke City,547444,jun-ho-bae,,,1.0
+Jens Castrop,South Korea,DF,29-07-03,22,Borussia Mönchengladbach,613192.0,jens-castrop,Jens Castrop,Jens Castrop,0.75
+Nikola Vasilj,Bosnia and Herzegovina,GK,02-12-95,30,FC St. Pauli,248454.0,nikola-vasilj,Nikola Vasilj,Nikola Vasilj,0.77
+Nihad Mujakić,Bosnia and Herzegovina,DF,15-04-98,28,Gaziantep,380919.0,nihad-mujakic,Nihad Mujakic,Nihad Mujakic,0.7
+Dennis Hadžikadunić,Bosnia and Herzegovina,DF,09-07-98,27,Sampdoria,322065.0,dennis-hadzikadunic,Dennis Hadzikadunic,Dennis Hadzikadunic,0.73
+Tarik Muharemović,Bosnia and Herzegovina,DF,28-02-03,23,Sassuolo,679423.0,tarik-muharemovic,Tarik Muharemović,Tarik Muharemović,0.77
+Sead Kolašinac,Bosnia and Herzegovina,DF,20-06-93,32,Atalanta,94005.0,sead-kolasinac,Sead Kolasinac,Sead Kolasinac,0.79
+Benjamin Tahirović,Bosnia and Herzegovina,MF,03-03-03,23,Brøndby,787907.0,benjamin-tahirovic,Benjamin Tahirović,Benjamin Tahirović,0.75
+Amar Dedić,Bosnia and Herzegovina,DF,18-08-02,23,Benfica,519184.0,amar-dedic,Amar Dedić,Amar Dedić,0.77
+Armin Gigović,Bosnia and Herzegovina,MF,06-04-02,24,Young Boys,651269.0,armin-gigovic,Armin Gigovic,Armin Gigovic,0.67
+Samed Baždar,Bosnia and Herzegovina,FW,31-01-04,22,Jagiellonia Białystok,710969.0,samed-bazdar,Samed Bazdar,Samed Bazdar,0.73
+Ermedin Demirović,Bosnia and Herzegovina,FW,25-03-98,28,VfB Stuttgart,335457.0,ermedin-demirovic,Ermedin Demirovic,Ermedin Demirovic,0.68
+Edin Džeko,Bosnia and Herzegovina,FW,17-03-86,40,Schalke 04,28396.0,edin-dzeko,Edin Dzeko,Edin Dzeko,0.66
+Mladen Jurkas,Bosnia and Herzegovina,GK,07-10-07,18,Borac Banja Luka,952692.0,mladen-jurkas,Mladen Jurkas,Mladen Jurkas,0.76
+Ivan Bašić,Bosnia and Herzegovina,MF,30-04-02,24,Astana,620560.0,ivan-basic,Ivan Basic,Ivan Basic,0.63
+Ivan Šunjić,Bosnia and Herzegovina,MF,09-10-96,29,Pafos,226097.0,ivan-sunjic,Ivan Šunjić,Ivan Šunjić,0.74
+Amar Memić,Bosnia and Herzegovina,MF,20-01-01,25,Viktoria Plzeň,638990.0,amar-memic,Amar Memić,Amar Memić,0.72
+Amir Hadžiahmetović,Bosnia and Herzegovina,MF,08-03-97,29,Hull City,293213.0,amir-hadziahmetovic,Amir Hadziahmetovic,Amir Hadziahmetovic,0.67
+Dženis Burnić,Bosnia and Herzegovina,MF,22-05-98,28,Karlsruher SC,251295.0,dzenis-burnic,Dzenis Burnic,Dzenis Burnic,0.64
+Nikola Katić,Bosnia and Herzegovina,DF,10-10-96,29,Schalke 04,152608.0,nikola-katic,Nikola Katić,Nikola Katić,0.75
+Kerim Alajbegović,Bosnia and Herzegovina,FW,21-09-07,18,Red Bull Salzburg,929994.0,kerim-alajbegovic,Kerim Alajbegovic,Kerim Alajbegovic,0.76
+Esmir Bajraktarević,Bosnia and Herzegovina,FW,10-03-05,21,PSV Eindhoven,925862.0,esmir-bajraktarevic,Esmir Bajraktarevic,Esmir Bajraktarevic,0.72
+Stjepan Radeljić,Bosnia and Herzegovina,DF,05-09-97,28,Rijeka,384568.0,stjepan-radeljic,Stjepan Radeljic,Stjepan Radeljic,0.74
+Martin Zlomislić,Bosnia and Herzegovina,GK,16-08-98,27,Rijeka,495320.0,martin-zlomislic,Martin Zlomislic,Martin Zlomislic,0.71
+Haris Tabaković,Bosnia and Herzegovina,FW,20-06-94,31,Borussia Mönchengladbach,203123.0,haris-tabakovic,Haris Tabakovic,Haris Tabakovic,0.75
+Arjan Malić,Bosnia and Herzegovina,DF,28-08-05,20,Sturm Graz,805534.0,arjan-malic,Arjan Malic,Arjan Malic,0.72
+Jovo Lukić,Bosnia and Herzegovina,FW,28-11-98,27,Universitatea Cluj,457738.0,jovo-lukic,Jovo Lukić,Jovo Lukić,0.79
+Ermin Mahmić,Bosnia and Herzegovina,MF,14-03-05,21,Slovan Liberec,803049.0,ermin-mahmic,Ermin Mahmic,Ermin Mahmic,0.73
+Dayne St. Clair,Canada,GK,09-05-97,29,Inter Miami CF,439750.0,dayne-st-clair,Dayne St. Clair,Dayne St. Clair,0.78
+Alistair Johnston,Canada,DF,08-10-98,27,Celtic,637446.0,alistair-johnston,Alistair Johnston,Alistair Johnston,0.78
+Alfie Jones,Canada,DF,07-10-97,28,Middlesbrough,340990.0,alfie-jones,Alfie Jones,Alfie Jones,0.77
+Luc de Fougerolles,Canada,DF,12-10-05,20,Dender EH,921995.0,luc-de-fougerolles,Luc De Fougerolles,Luc De Fougerolles,0.81
+Joel Waterman,Canada,DF,24-01-96,30,Chicago Fire FC,441738.0,joel-waterman,Joel Waterman,Joel Waterman,0.74
+Mathieu Choinière,Canada,MF,07-02-99,27,Los Angeles FC,589006.0,mathieu-choiniere,Mathieu Choinière,Mathieu Choinière,0.76
+Stephen Eustáquio,Canada,MF,21-12-96,29,Los Angeles FC,512913.0,stephen-eustaquio,Stephen Eustaquio,Stephen Eustaquio,0.68
+Ismaël Koné,Canada,MF,16-06-02,23,Sassuolo,921655.0,ismael-kone,Ismaël Koné,Ismaël Koné,0.79
+Cyle Larin,Canada,FW,17-04-95,31,Southampton,343463.0,cyle-larin,Cyle Larin,Cyle Larin,0.76
+Jonathan David,Canada,FW,14-01-00,26,Juventus,533738.0,jonathan-david,Jonathan David,Jonathan David,0.75
+Liam Millar,Canada,MF,27-09-99,26,Hull City,487417.0,liam-millar,Liam Millar,Liam Millar,0.76
+Tani Oluwaseyi,Canada,FW,15-05-00,26,Villarreal,972465.0,tani-oluwaseyi,Tani Oluwaseyi,Tani Oluwaseyi,0.8
+Derek Cornelius,Canada,DF,25-11-97,28,Rangers,328609.0,derek-cornelius,Derek Cornelius,Derek Cornelius,0.78
+Jacob Shaffelburg,Canada,MF,26-11-99,26,Los Angeles FC,637632.0,jacob-shaffelburg,Jacob Shaffelburg,Jacob Shaffelburg,0.8
+Moïse Bombito,Canada,DF,30-03-00,26,Nice,1089202.0,moise-bombito,Moïse Bombito,Moïse Bombito,0.74
+Maxime Crépeau,Canada,GK,11-05-94,32,Orlando City SC,189014.0,maxime-crepeau,Maxime Crépeau,Maxime Crépeau,0.76
+Tajon Buchanan,Canada,FW,08-02-99,27,Villarreal,638793.0,tajon-buchanan,Tajon Buchanan,Tajon Buchanan,0.75
+Owen Goodman,Canada,GK,27-11-03,22,Barnsley,814848.0,owen-goodman,Owen Goodman,Owen Goodman,0.76
+Alphonso Davies,Canada,DF,02-11-00,25,Bayern Munich,424204.0,alphonso-davies,Alphonso Davies,Alphonso Davies,0.74
+Ali Ahmed,Canada,FW,10-10-00,25,Norwich City,995642.0,ali-ahmed,Ali Ahmed,Ali Ahmed,0.76
+Jonathan Osorio,Canada,MF,12-06-92,33,Toronto FC,260807.0,jonathan-osorio,Jonathan Osorio,Jonathan Osorio,0.8
+Richie Laryea,Canada,DF,07-01-95,31,Toronto FC,417348.0,richie-laryea,Richie Laryea,Richie Laryea,0.75
+Niko Sigur,Canada,DF,09-09-03,22,Hajduk Split,1045375.0,niko-sigur,Niko Sigur,Niko Sigur,0.81
+Promise David,Canada,FW,03-07-01,24,Union Saint-Gilloise,888785.0,promise-david,Promise David,Promise David,0.77
+Nathan Saliba,Canada,MF,07-02-04,22,Anderlecht,842420.0,nathan-dylan-saliba,Nathan-Dylan Saliba,Nathan-Dylan Saliba,0.65
+Jayden Nelson,Canada,FW,26-09-02,23,Austin FC,635445.0,jayden-nelson,Jayden Nelson,Jayden Nelson,0.78
+Mahmud Abunada,Qatar,GK,05-02-00,26,Al-Rayyan,669629.0,mahmoud-abunada,Mahmoud Abunada,Mahmoud Abunada,0.75
+Pedro Miguel,Qatar,DF,06-08-90,35,Al-Sadd,9811.0,pedro-mendes,Pedro Mendes,Pedro Mendes,0.5
+Lucas Mendes,Qatar,DF,03-07-90,35,Al-Wakrah,83983.0,lucas-mendes,Lucas Mendes,Lucas Mendes,0.73
+Issa Laye,Qatar,DF,22-12-97,28,Al-Arabi,1264176.0,issa-laye,Issa Laye,Issa Laye,0.81
+Jassem Gaber,Qatar,DF,20-02-02,24,Al-Rayyan,735813.0,jassem-gaber,Jassem Gaber,Jassem Gaber,0.76
+Abdulaziz Hatem,Qatar,MF,01-01-90,36,Al-Rayyan,113915.0,abdulaziz-hatim,Abdulaziz Hatim,Abdulaziz Hatim,0.75
+Ahmed Alaaeldin,Qatar,FW,31-01-93,33,Al-Rayyan,187987.0,ahmed-alaaeldin,Ahmed Alaaeldin,Ahmed Alaaeldin,0.82
+Edmilson Junior,Qatar,FW,19-08-94,31,Al-Duhail,237846.0,edmilson-junior,Edmílson Junior,Edmílson Junior,0.73
+Mohammed Muntari,Qatar,FW,20-12-93,32,Al-Gharafa,266935.0,mohammed-muntari,Mohammed Muntari,Mohammed Muntari,0.77
+Hassan Al-Haydos,Qatar,FW,11-12-90,35,Al-Sadd,86286.0,hassan-al-haydos,Hassan Al-Haydos,Hassan Al-Haydos,0.8
+Akram Afif,Qatar,FW,18-11-96,29,Al-Sadd,336646.0,akram-afif,Akram Afif,Akram Afif,0.77
+Karim Boudiaf,Qatar,MF,16-09-90,35,Al-Duhail,222385.0,karim-boudiaf,Karim Boudiaf,Karim Boudiaf,0.78
+Ayoub Al-Oui,Qatar,DF,11-03-05,21,Al-Gharafa,1054631.0,ayoub-al-oui,Ayoub Al-Oui,Ayoub Al-Oui,0.78
+Homam Ahmed,Qatar,DF,25-08-99,26,Cultural Leonesa,556713.0,homam-al-amin,Homam Al-Amin,Homam Al-Amin,0.53
+Yusuf Abdurisag,Qatar,FW,06-08-99,26,Al-Wakrah,589099.0,yusuf-abdurisag,Yusuf Abdurisag,Yusuf Abdurisag,0.75
+Boualem Khoukhi,Qatar,DF,09-07-90,35,Al-Sadd,222669.0,boualem-khoukhi,Boualem Khoukhi,Boualem Khoukhi,0.75
+Ahmed Al-Ganehi,Qatar,MF,22-09-00,25,Al-Gharafa,670659.0,ahmed-al-ganehi,Ahmed Al-Ganehi,Ahmed Al-Ganehi,0.82
+Sultan Al-Brake,Qatar,DF,07-04-96,30,Al-Duhail,336665.0,sultan-al-brake,Sultan Al-Brake,Sultan Al-Brake,0.8
+Almoez Ali,Qatar,FW,19-08-96,29,Al-Duhail,345095.0,almoez-ali,Almoez Ali,Almoez Ali,0.83
+Ahmed Fathy,Qatar,MF,25-01-93,33,Al-Arabi,1027838.0,ahmed-fathy,Ahmed Fathy,Ahmed Fathy,0.76
+Salah Zakaria,Qatar,GK,24-04-99,27,Al-Duhail,632912.0,salah-zakaria,Salah Zakaria,Salah Zakaria,0.84
+Meshaal Barsham,Qatar,GK,14-02-98,28,Al-Sadd,560423.0,meshaal-barsham,Meshaal Barsham,Meshaal Barsham,0.81
+Assim Madibo,Qatar,MF,22-10-96,29,Al-Wakrah,336667.0,assim-madibo,Assim Madibo,Assim Madibo,0.76
+Al-Hashmi Al-Hussain,Qatar,DF,15-08-03,22,Al-Arabi,943150.0,al-hashmi-al-hussain,Al-Hashmi Al-Hussain,Al-Hashmi Al-Hussain,0.83
+Mohamed Manai,Qatar,FW,25-10-02,23,Al-Shamal,432210.0,mohamed-manai,Mohamed Manai,Mohamed Manai,0.81
+Gregor Kobel,Switzerland,GK,06-12-97,28,Borussia Dortmund,257814.0,gregor-kobel,Gregor Kobel,Gregor Kobel,0.78
+Miro Muheim,Switzerland,DF,24-03-98,28,Hamburger SV,298603.0,miro-muheim,Miro Muheim,Miro Muheim,0.75
+Silvan Widmer,Switzerland,DF,05-03-93,33,Mainz 05,168989.0,silvan-widmer,Silvan Widmer,Silvan Widmer,0.73
+Nico Elvedi,Switzerland,DF,30-09-96,29,Borussia Mönchengladbach,192635.0,nico-elvedi,Nico Elvedi,Nico Elvedi,0.73
+Manuel Akanji,Switzerland,DF,19-07-95,30,Inter Milan,284730.0,manuel-akanji,Manuel Akanji,Manuel Akanji,0.77
+Denis Zakaria,Switzerland,MF,20-11-96,29,Monaco,334526.0,denis-zakaria,Denis Zakaria,Denis Zakaria,0.76
+Breel Embolo,Switzerland,FW,14-02-97,29,Rennes,237662.0,breel-embolo,Breel Embolo,Breel Embolo,0.8
+Remo Freuler,Switzerland,MF,15-04-92,34,Bologna,148252.0,remo-freuler,Remo Freuler,Remo Freuler,0.76
+Johan Manzambi,Switzerland,MF,14-10-05,20,SC Freiburg,927353.0,johan-manzambi,Johan Manzambi,Johan Manzambi,0.75
+Granit Xhaka,Switzerland,MF,27-09-92,33,Sunderland,111455.0,granit-xhaka,Granit Xhaka,Granit Xhaka,0.78
+Dan Ndoye,Switzerland,FW,25-10-00,25,Nottingham Forest,365108.0,dan-ndoye,Dan Ndoye,Dan Ndoye,0.77
+Yvon Mvogo,Switzerland,GK,06-06-94,32,Lorient,147051.0,yvon-mvogo,Yvon Mvogo,Yvon Mvogo,0.77
+Ricardo Rodriguez,Switzerland,DF,25-08-92,33,Real Betis,86784.0,ricardo-rodriguez,Ricardo Rodríguez,Ricardo Rodríguez,0.7
+Ardon Jashari,Switzerland,MF,30-07-02,23,Milan,608172.0,ardon-jashari,Ardon Jashari,Ardon Jashari,0.73
+Djibril Sow,Switzerland,MF,06-02-97,29,Sevilla,212723.0,djibril-sow,Djibril Sow,Djibril Sow,0.77
+Christian Fassnacht,Switzerland,FW,11-11-93,32,Young Boys,250490.0,christian-fassnacht,Christian Fassnacht,Christian Fassnacht,0.76
+Rubén Vargas,Switzerland,FW,05-08-98,27,Sevilla,345886.0,ruben-vargas,Rubén Vargas,Rubén Vargas,0.73
+Eray Cömert,Switzerland,DF,04-02-98,28,Valencia,298583.0,eray-comert,Eray Cömert,Eray Cömert,0.76
+Noah Okafor,Switzerland,FW,24-05-00,26,Leeds United,346890.0,noah-okafor,Noah Okafor,Noah Okafor,0.73
+Michel Aebischer,Switzerland,MF,06-01-97,29,Pisa,237658.0,michel-aebischer,Michel Aebischer,Michel Aebischer,0.76
+Marvin Keller,Switzerland,GK,03-07-02,23,Young Boys,500763.0,marvin-keller,Marvin Keller,Marvin Keller,0.75
+Fabian Rieder,Switzerland,MF,16-02-02,24,FC Augsburg,507341.0,fabian-rieder,Fabian Rieder,Fabian Rieder,0.77
+Zeki Amdouni,Switzerland,FW,04-12-00,25,Burnley,548729.0,zeki-amdouni,Zeki Amdouni,Zeki Amdouni,0.76
+Aurèle Amenda,Switzerland,DF,31-07-03,22,Eintracht Frankfurt,635645.0,aurele-amenda,Aurèle Amenda,Aurèle Amenda,0.76
+Luca Jaquez,Switzerland,DF,02-06-03,23,VfB Stuttgart,539798.0,luca-jaquez,Luca Jaquez,Luca Jaquez,0.75
+Cedric Itten,Switzerland,FW,27-12-96,29,Fortuna Düsseldorf,243856.0,cedric-itten,Cedric Itten,Cedric Itten,0.76
+Alisson,Brazil,GK,02-10-92,33,Liverpool,105470.0,alisson,Alisson,Alisson,0.81
+Éderson Silva,Brazil,MF,07-07-99,26,Atalanta,1022341.0,eder-paulista,Éder Paulista,Éder Paulista,0.41
+Gabriel Magalhães,Brazil,DF,19-12-97,28,Arsenal,435338.0,gabriel,Gabriel,Gabriel,0.58
+Marquinhos,Brazil,DF,14-05-94,32,Paris Saint-Germain,181767.0,marquinhos,Marquinhos,Marquinhos,0.78
+Casemiro,Brazil,MF,23-02-92,34,Manchester United,16306.0,casemiro,Casemiro,Casemiro,0.75
+Alex Sandro,Brazil,DF,26-01-91,35,Flamengo,79960.0,alex-sandro,Alex Sandro,Alex Sandro,0.83
+Vinícius Júnior,Brazil,FW,12-07-00,25,Real Madrid,371998.0,vinicius-junior,Vinicius Junior,Vinicius Junior,0.63
+Bruno Guimarães,Brazil,MF,16-11-97,28,Newcastle United,520624.0,bruno-guimaraes,Bruno Guimarães,Bruno Guimarães,0.78
+Matheus Cunha,Brazil,FW,27-05-99,27,Manchester United,517894.0,matheus-cunha,Matheus Cunha,Matheus Cunha,0.86
+Neymar,Brazil,FW,05-02-92,34,Santos,68290.0,neymar,Neymar,Neymar,0.75
+Raphinha,Brazil,FW,14-12-96,29,Barcelona,411295.0,raphinha,Raphinha,Raphinha,0.81
+Weverton,Brazil,GK,13-12-87,38,Grêmio,69400.0,weverton,Weverton,Weverton,0.79
+Danilo Luiz,Brazil,DF,15-07-91,34,Flamengo,1474087.0,danilo-luiz,Danilo Luiz,Danilo Luiz,0.76
+Bremer,Brazil,DF,18-03-97,29,Juventus,516716.0,bremer,Bremer,Bremer,0.74
+Léo Pereira,Brazil,DF,31-01-96,30,Flamengo,288431.0,leo-pereira,Léo Pereira,Léo Pereira,0.76
+Douglas Santos,Brazil,DF,22-03-94,32,Zenit Saint Petersburg,220793.0,douglas-santos,Douglas Santos,Douglas Santos,0.8
+Fabinho,Brazil,MF,23-10-93,32,Al-Ittihad,225693.0,fabinho,Fabinho,Fabinho,0.81
+Danilo Santos,Brazil,MF,29-04-01,25,Botafogo,54981.0,danilo-santos,Danilo Santos,Danilo Santos,0.79
+Endrick,Brazil,FW,21-07-06,19,Lyon,971570.0,endrick,Endrick,Endrick,0.75
+Lucas Paquetá,Brazil,MF,27-08-97,28,Flamengo,444523.0,lucas-paqueta,Lucas Paquetá,Lucas Paquetá,0.79
+Luiz Henrique,Brazil,FW,02-01-01,25,Zenit Saint Petersburg,800175.0,luiz-henrique,Luiz Henrique,Luiz Henrique,0.79
+Gabriel Martinelli,Brazil,FW,18-06-01,24,Arsenal,655488.0,gabriel-martinelli,Gabriel Martinelli,Gabriel Martinelli,0.8
+Roger Ibañez,Brazil,DF,23-11-98,27,Al-Ahli,524481.0,roger-ibanez,Roger Ibañez,Roger Ibañez,0.73
+Igor Thiago,Brazil,FW,26-06-01,24,Brentford,739443.0,igor-thiago,Igor Thiago,Igor Thiago,0.76
+Rayan,Brazil,FW,03-08-06,19,Bournemouth,1012564.0,rayan,Rayan,Rayan,0.77
+Johny Placide,Haiti,GK,29-01-88,38,Bastia,51035.0,johny-placide,Johny Placide,Johny Placide,0.76
+Carlens Arcus,Haiti,DF,28-06-96,29,Angers,371686.0,carlens-arcus,Carlens Arcus,Carlens Arcus,0.83
+Keeto Thermoncy,Haiti,DF,29-03-06,20,Young Boys,1061046.0,keeto-thermoncy,Keeto Thermoncy,Keeto Thermoncy,0.72
+Ricardo Adé,Haiti,DF,21-05-90,36,LDU Quito,278145.0,ricardo-ade,Ricardo Adé,Ricardo Adé,0.76
+Hannes Delcroix,Haiti,DF,28-02-99,27,Lugano,338635.0,hannes-delcroix,Hannes Delcroix,Hannes Delcroix,0.79
+Carl Sainté,Haiti,MF,09-08-02,23,El Paso Locomotive FC,718244.0,carl-sainte,Carl Sainté,Carl Sainté,0.77
+Derrick Etienne Jr.,Haiti,FW,25-11-96,29,Toronto FC,354763.0,derrick-etienne-jr-,Derrick Etienne Jr.,Derrick Etienne Jr.,0.74
+Martin Expérience,Haiti,DF,09-03-99,27,Nancy,804885.0,martin-experience,Martin Expérience,Martin Expérience,0.78
+Duckens Nazon,Haiti,FW,07-04-94,32,Esteghlal,345763.0,duckens-nazon,Duckens Nazon,Duckens Nazon,0.78
+Jean-Ricner Bellegarde,Haiti,MF,27-06-98,27,Wolverhampton Wanderers,450050.0,jean-ricner-bellegarde,Jean-Ricner Bellegarde,Jean-Ricner Bellegarde,0.77
+Louicius Deedson,Haiti,FW,11-02-01,25,FC Dallas,646108.0,louicius-deedson,Louicius Deedson,Louicius Deedson,0.8
+Alexandre Pierre,Haiti,GK,25-02-01,25,Sochaux,838947.0,alexandre-pierre,Alexandre Pierre,Alexandre Pierre,0.75
+Duke Lacroix,Haiti,DF,14-10-93,32,Colorado Springs Switchbacks FC,375472.0,duke-lacroix,Duke Lacroix,Duke Lacroix,0.74
+Garven Metusala,Haiti,DF,31-12-99,26,Colorado Springs Switchbacks FC,859175.0,garven-metusala,Garven Metusala,Garven Metusala,0.73
+Ruben Providence,Haiti,FW,07-07-01,24,Almere City,536520.0,ruben-providence,Ruben Providence,Ruben Providence,0.79
+Lenny Joseph,Haiti,FW,12-10-00,25,Ferencváros,815359.0,lenny-joseph,Lenny Joseph,Lenny Joseph,0.8
+Danley Jean Jacques,Haiti,MF,20-05-00,26,Philadelphia Union,628834.0,danley-jean-jacques,Danley Jean Jacques,Danley Jean Jacques,0.75
+Wilson Isidor,Haiti,FW,27-08-00,25,Sunderland,494237.0,wilson-isidor,Wilson Isidor,Wilson Isidor,0.8
+Yassin Fortuné,Haiti,FW,30-01-99,27,Vizela,342878.0,yassin-fortune,Yassin Fortuné,Yassin Fortuné,0.73
+Frantzdy Pierrot,Haiti,FW,29-03-95,31,Çaykur Rizespor,492955.0,frantzdy-pierrot,Frantzdy Pierrot,Frantzdy Pierrot,0.8
+Josué Casimir,Haiti,FW,24-09-01,24,Auxerre,763182.0,josue-casimir,Josué Casimir,Josué Casimir,0.76
+Jean-Kévin Duverne,Haiti,DF,12-07-97,28,Gent,344864.0,jean-kevin-duverne,Jean-Kévin Duverne,Jean-Kévin Duverne,0.75
+Josué Duverger,Haiti,GK,27-04-00,26,Cosmos Koblenz,490369.0,josue-duverger,Josué Duverger,Josué Duverger,0.79
+Wilguens Paugain,Haiti,DF,24-08-01,24,Zulte Waregem,609691.0,wilguens-paugain,Wilguens Paugain,Wilguens Paugain,0.8
+Dominique Simon,Haiti,MF,29-07-00,25,Tatran Prešov,988188.0,dominique-simon,Dominique Simon,Dominique Simon,0.76
+Woodensky Pierre,Haiti,MF,30-12-04,21,Violette,1017735.0,woodensky-pierre,Woodensky Pierre,Woodensky Pierre,0.77
+Yassine Bounou,Morocco,GK,05-04-91,35,Al-Hilal,207834.0,yassine-bounou,Yassine Bounou,Yassine Bounou,0.75
+Achraf Hakimi,Morocco,DF,04-11-98,27,Paris Saint-Germain,398073.0,achraf-hakimi,Achraf Hakimi,Achraf Hakimi,0.77
+Noussair Mazraoui,Morocco,DF,14-11-97,28,Manchester United,340456.0,noussair-mazraoui,Noussair Mazraoui,Noussair Mazraoui,0.79
+Sofyan Amrabat,Morocco,MF,21-08-96,29,Real Betis,287579.0,sofyan-amrabat,Sofyan Amrabat,Sofyan Amrabat,0.8
+Marwane Saâdane,Morocco,DF,17-01-92,34,Al-Fateh,210009.0,marwane-saadane,Marwane Saadane,Marwane Saadane,0.73
+Ayyoub Bouaddi,Morocco,MF,02-10-07,18,Lille,1097139.0,ayyoub-bouaddi,Ayyoub Bouaddi,Ayyoub Bouaddi,0.73
+Chemsdine Talbi,Morocco,MF,09-05-05,21,Sunderland,743384.0,chemsdine-talbi,Chemsdine Talbi,Chemsdine Talbi,0.8
+Azzedine Ounahi,Morocco,MF,19-04-00,26,Girona,593482.0,azzedine-ounahi,Azzedine Ounahi,Azzedine Ounahi,0.81
+Soufiane Rahimi,Morocco,FW,02-06-96,30,Al Ain,598506.0,soufiane-rahimi,Soufiane Rahimi,Soufiane Rahimi,0.81
+Brahim Díaz,Morocco,FW,03-08-99,26,Real Madrid,314678.0,brahim-diaz,Brahim Díaz,Brahim Díaz,0.81
+Ismael Saibari,Morocco,MF,28-01-01,25,PSV Eindhoven,702869.0,ismael-saibari,Ismael Saibari,Ismael Saibari,0.77
+Zakaria El Ouahdi,Morocco,DF,31-12-01,24,Genk,820474.0,zakaria-el-ouahdi,Zakaria El Ouahdi,Zakaria El Ouahdi,0.73
+Issa Diop,Morocco,DF,09-01-97,29,Fulham,272622.0,issa-diop,Issa Diop,Issa Diop,0.74
+Samir El Mourabet,Morocco,MF,06-10-05,20,Strasbourg,1130514.0,samir-el-mourabet,Samir El Mourabet,Samir El Mourabet,0.81
+Gessime Yassine,Morocco,MF,22-11-05,20,Strasbourg,1151929.0,gessime-yassine,Gessime Yassine,Gessime Yassine,0.77
+Amine Sbaï,Morocco,FW,05-11-00,25,Angers,851220.0,amine-sbai,Amine Sbaï,Amine Sbaï,0.85
+Chadi Riad,Morocco,DF,17-06-03,22,Crystal Palace,689637.0,chadi-riad,Chadi Riad,Chadi Riad,0.77
+Youssef Belammari,Morocco,DF,20-09-98,27,Al Ahly,518804.0,youssef-belammari,Youssef Belammari,Youssef Belammari,0.75
+Ayoub El Kaabi,Morocco,FW,25-06-93,32,Olympiacos,521127.0,ayoub-el-kaabi,Ayoub El Kaabi,Ayoub El Kaabi,0.77
+Ayoube Amaimouni,Morocco,FW,30-11-04,21,Eintracht Frankfurt,799993.0,ayoube-amaimouni-echghouyab,Ayoube Amaimouni-Echghouyab,Ayoube Amaimouni-Echghouyab,0.6
+Ahmed Reda Tagnaouti,Morocco,GK,05-04-96,30,AS FAR,238997.0,ahmed-reda-tagnaouti,Ahmed Reda Tagnaouti,Ahmed Reda Tagnaouti,0.77
+Bilal El Khannouss,Morocco,MF,10-05-04,22,VfB Stuttgart,654982.0,bilal-el-khannouss,Bilal El Khannouss,Bilal El Khannouss,0.76
+Neil El Aynaoui,Morocco,MF,02-07-01,24,Roma,901019.0,neil-el-aynaoui,Neil El Aynaoui,Neil El Aynaoui,0.73
+Redouane Halhal,Morocco,DF,05-03-03,23,Mechelen,913660.0,redouane-halhal,Redouane Halhal,Redouane Halhal,0.78
+Anass Salah-Eddine,Morocco,DF,18-01-02,24,PSV Eindhoven,485584.0,anass-salah-eddine,Anass Salah-Eddine,Anass Salah-Eddine,0.82
+Angus Gunn,Scotland,GK,22-01-96,30,Nottingham Forest,201574.0,angus-gunn,Angus Gunn,Angus Gunn,0.77
+Aaron Hickey,Scotland,DF,10-06-02,24,Brentford,591949.0,aaron-hickey,Aaron Hickey,Aaron Hickey,0.76
+Andy Robertson,Scotland,DF,11-03-94,32,Liverpool,180246.0,sandy-robertson,Sandy Robertson,Sandy Robertson,0.75
+Scott McTominay,Scotland,MF,08-12-96,29,Napoli,315969.0,scott-mctominay,Scott McTominay,Scott McTominay,0.76
+Grant Hanley,Scotland,DF,20-11-91,34,Hibernian,121385.0,grant-hanley,Grant Hanley,Grant Hanley,0.79
+Kieran Tierney,Scotland,DF,05-06-97,29,Celtic,300716.0,kieran-tierney,Kieran Tierney,Kieran Tierney,0.79
+John McGinn,Scotland,MF,18-10-94,31,Aston Villa,193116.0,john-mcginn,John McGinn,John McGinn,0.81
+Tyler Fletcher,Scotland,MF,19-03-07,19,Manchester United,1049911.0,tyler-fletcher,Tyler Fletcher,Tyler Fletcher,0.78
+Lyndon Dykes,Scotland,FW,07-10-95,30,Charlton Athletic,347138.0,lyndon-dykes,Lyndon Dykes,Lyndon Dykes,0.8
+Ché Adams,Scotland,FW,13-07-96,29,Torino,346779.0,che-adams,Ché Adams,Ché Adams,0.7
+Ryan Christie,Scotland,MF,22-02-95,31,Bournemouth,188077.0,ryan-christie,Ryan Christie,Ryan Christie,0.77
+Liam Kelly,Scotland,GK,23-01-96,30,Rangers,252986.0,liam-kelly,Liam Kelly,Liam Kelly,0.77
+Jack Hendry,Scotland,DF,07-05-95,31,Al-Ettifaq,363223.0,jack-hendry,Jack Hendry,Jack Hendry,0.76
+Ross Stewart,Scotland,FW,11-07-96,29,Southampton,447995.0,ross-stewart,Ross Stewart,Ross Stewart,0.8
+John Souttar,Scotland,DF,25-09-96,29,Rangers,235767.0,john-souttar,John Souttar,John Souttar,0.73
+Dominic Hyam,Scotland,DF,20-12-95,30,Wrexham,263268.0,dominic-hyam,Dominic Hyam,Dominic Hyam,0.79
+Ben Gannon-Doak,Scotland,FW,11-11-05,20,Bournemouth,719673.0,ben-gannon-doak,Ben Gannon-Doak,Ben Gannon-Doak,0.79
+George Hirst,Scotland,FW,15-02-99,27,Ipswich Town,420808.0,george-hirst,George Hirst,George Hirst,0.77
+Lewis Ferguson,Scotland,MF,24-08-99,26,Bologna,428563.0,lewis-ferguson,Lewis Ferguson,Lewis Ferguson,0.76
+Lawrence Shankland,Scotland,FW,10-08-95,30,Heart of Midlothian,225744.0,lawrence-shankland,Lawrence Shankland,Lawrence Shankland,0.75
+Craig Gordon,Scotland,GK,31-12-82,43,Heart of Midlothian,12589.0,craig-gordon,Craig Gordon,Craig Gordon,0.78
+Nathan Patterson,Scotland,DF,16-10-01,24,Everton,424015.0,nathan-patterson,Nathan Patterson,Nathan Patterson,0.8
+Kenny McLean,Scotland,MF,08-01-92,34,Norwich City,126600.0,kenny-mclean,Kenny McLean,Kenny McLean,0.75
+Anthony Ralston,Scotland,DF,16-11-98,27,Celtic,388171.0,anthony-ralston,Anthony Ralston,Anthony Ralston,0.76
+Findlay Curtis,Scotland,FW,09-06-06,20,Kilmarnock,1082993.0,findlay-curtis,Findlay Curtis,Findlay Curtis,0.8
+Scott McKenna,Scotland,DF,12-11-96,29,Dinamo Zagreb,255906.0,scott-mckenna,Scott McKenna,Scott McKenna,0.75
+Mathew Ryan,Australia,GK,08-04-92,34,Levante,128969.0,mathew-ryan,Mathew Ryan,Mathew Ryan,0.8
+Miloš Degenek,Australia,DF,28-04-94,32,APOEL,187353.0,milos-degenek,Milos Degenek,Milos Degenek,0.71
+Alessandro Circati,Australia,DF,10-10-03,22,Parma,867137.0,alessandro-circati,Alessandro Circati,Alessandro Circati,0.78
+Jacob Italiano,Australia,DF,30-07-01,24,Grazer AK,545810.0,jacob-italiano,Jacob Italiano,Jacob Italiano,0.78
+Jordan Bos,Australia,DF,29-10-02,23,Feyenoord,855731.0,jordan-bos,Jordan Bos,Jordan Bos,0.79
+Jason Geria,Australia,DF,10-05-93,33,Albirex Niigata,185175.0,jason-geria,Jason Geria,Jason Geria,0.77
+Mathew Leckie,Australia,FW,04-02-91,35,Melbourne City,126214.0,mathew-leckie,Mathew Leckie,Mathew Leckie,0.83
+Connor Metcalfe,Australia,MF,05-11-99,26,FC St. Pauli,522223.0,connor-metcalfe,Connor Metcalfe,Connor Metcalfe,0.72
+Mohamed Touré,Australia,FW,26-03-04,22,Norwich City,742770.0,mohamed-toure,Mohamed Touré,Mohamed Touré,0.75
+Ajdin Hrustic,Australia,FW,05-07-96,29,Heracles Almelo,265625.0,ajdin-hrustic,Ajdin Hrustic,Ajdin Hrustic,0.76
+Awer Mabil,Australia,FW,15-09-95,30,Castellón,255729.0,awer-mabil,Awer Mabil,Awer Mabil,0.79
+Paul Izzo,Australia,GK,06-01-95,31,Randers,181921.0,paul-izzo,Paul Izzo,Paul Izzo,0.74
+Aiden O'Neill,Australia,MF,04-07-98,27,New York City FC,385918.0,aiden-oneill,Aiden O'Neill,Aiden O'Neill,0.76
+Cammy Devlin,Australia,MF,07-06-98,28,Heart of Midlothian,399162.0,cammy-devlin,Cammy Devlin,Cammy Devlin,0.76
+Kai Trewin,Australia,DF,18-05-01,25,New York City FC,691326.0,kai-trewin,Kai Trewin,Kai Trewin,0.77
+Aziz Behich,Australia,DF,16-12-90,35,Melbourne City,136834.0,aziz-behich,Aziz Behich,Aziz Behich,0.75
+Nestory Irankunda,Australia,FW,09-02-06,20,Watford,956920.0,nestory-irankunda,Nestory Irankunda,Nestory Irankunda,0.8
+Patrick Beach,Australia,GK,06-08-03,22,Melbourne City,983578.0,patrick-beach,Patrick Beach,Patrick Beach,0.74
+Harry Souttar,Australia,DF,22-10-98,27,Leicester City,298091.0,harry-souttar,Harry Souttar,Harry Souttar,0.77
+Cristian Volpato,Australia,FW,15-11-03,22,Sassuolo,746891.0,cristian-volpato,Cristian Volpato,Cristian Volpato,0.82
+Cameron Burgess,Australia,DF,21-10-95,30,Swansea City,255788.0,cameron-burgess,Cameron Burgess,Cameron Burgess,0.74
+Jackson Irvine,Australia,MF,07-03-93,33,FC St. Pauli,192557.0,jackson-irvine,Jackson Irvine,Jackson Irvine,0.77
+Nishan Velupillay,Australia,FW,07-05-01,25,Melbourne Victory,888140.0,nishan-velupillay,Nishan Velupillay,Nishan Velupillay,0.79
+Paul Okon-Engstler,Australia,MF,24-01-05,21,Sydney FC,1064377.0,paul-okon-engstler,Paul Okon-Engstler,Paul Okon-Engstler,0.74
+Lucas Herrington,Australia,DF,05-09-07,18,Colorado Rapids,1279984.0,lucas-herrington,Lucas Herrington,Lucas Herrington,0.74
+Tete Yengi,Australia,FW,28-11-00,25,Machida Zelvia,849429.0,tete-yengi,Tete Yengi,Tete Yengi,0.72
+Gatito Fernández,Paraguay,GK,29-03-88,38,Cerro Porteño,107318.0,roberto-fernandez,Roberto Fernández,Roberto Fernández,0.63
+Gustavo Velázquez,Paraguay,DF,17-04-91,35,Cerro Porteño,389399.0,gustavo-velazquez,Gustavo Velázquez,Gustavo Velázquez,0.76
+Omar Alderete,Paraguay,DF,26-12-96,29,Sunderland,353032.0,omar-alderete,Omar Alderete,Omar Alderete,0.78
+Juan José Cáceres,Paraguay,DF,01-06-00,26,Dynamo Moscow,756494.0,juan-jose-caceres,Juan José Cáceres,Juan José Cáceres,0.8
+Fabián Balbuena,Paraguay,DF,23-08-91,34,Grêmio,285548.0,fabian-balbuena,Fabián Balbuena,Fabián Balbuena,0.73
+Júnior Alonso,Paraguay,DF,09-02-93,33,Atlético Mineiro,273000.0,junior-alonso,Júnior Alonso,Júnior Alonso,0.8
+Ramón Sosa,Paraguay,MF,31-08-99,26,Palmeiras,745191.0,ramon-sosa,Ramón Sosa,Ramón Sosa,0.79
+Diego Gómez,Paraguay,MF,27-03-03,23,Brighton & Hove Albion,996897.0,diego-gomez,Diego Gómez,Diego Gómez,0.79
+Antonio Sanabria,Paraguay,FW,04-03-96,30,Cremonese,234523.0,antonio-sanabria,Antonio Sanabria,Antonio Sanabria,0.77
+Miguel Almirón,Paraguay,MF,10-02-94,32,Atlanta United FC,272999.0,miguel-almiron,Miguel Almirón,Miguel Almirón,0.76
+Maurício,Paraguay,MF,22-06-01,24,Palmeiras,43722.0,mauricio-isla,Mauricio Isla,Mauricio Isla,0.55
+Orlando Gill,Paraguay,GK,11-06-00,26,San Lorenzo,643259.0,orlando-gill,Orlando Gill,Orlando Gill,0.8
+José Canale,Paraguay,DF,20-07-96,29,Lanús,181215.0,jose-canales,José Canales,José Canales,0.78
+Andrés Cubas,Paraguay,MF,11-05-96,30,Vancouver Whitecaps FC,323872.0,andres-cubas,Andrés Cubas,Andrés Cubas,0.81
+Gustavo Gómez,Paraguay,DF,06-05-93,33,Palmeiras,215390.0,gustavo-gomez,Gustavo Gómez,Gustavo Gómez,0.78
+Damián Bobadilla,Paraguay,MF,11-07-01,24,São Paulo,861852.0,damian-bobadilla,Damián Bobadilla,Damián Bobadilla,0.77
+Kaku,Paraguay,FW,11-01-95,31,Al Ain,74297.0,gael-kakuta,Gaël Kakuta,Gaël Kakuta,0.51
+Álex Arce,Paraguay,FW,16-06-95,30,Independiente Rivadavia,970518.0,alex-arce,Álex Arce,Álex Arce,0.74
+Julio Enciso,Paraguay,FW,23-01-04,22,Strasbourg,660867.0,julio-enciso,Julio Enciso,Julio Enciso,0.75
+Braian Ojeda,Paraguay,MF,27-06-00,25,Orlando City SC,491596.0,braian-ojeda,Braian Ojeda,Braian Ojeda,0.79
+Gabriel Ávalos,Paraguay,FW,09-07-91,34,Independiente,358418.0,gabriel-avalos,Gabriel Ávalos,Gabriel Ávalos,0.74
+Gastón Olveira,Paraguay,GK,21-04-93,33,Olimpia,301722.0,gaston-olveira,Gastón Olveira,Gastón Olveira,0.81
+Matías Galarza,Paraguay,MF,11-02-02,24,Atlanta United FC,909737.0,matias-galarza,Matías Galarza,Matías Galarza,0.8
+Gustavo Caballero,Paraguay,MF,21-09-01,24,Portsmouth,891672.0,gustavo-caballero,Gustavo Caballero,Gustavo Caballero,0.77
+Isidro Pitta,Paraguay,FW,14-08-99,26,Red Bull Bragantino,675178.0,isidro-pitta,Isidro Pitta,Isidro Pitta,0.76
+Alexandro Maidana,Paraguay,DF,26-07-05,20,Talleres,1371519.0,alexandro-maidana,Alexandro Maidana,Alexandro Maidana,0.8
+Mert Günok,Turkey,GK,01-03-89,37,Fenerbahçe,51894.0,mert-gunok,Mert Günok,Mert Günok,0.76
+Zeki Çelik,Turkey,DF,17-02-97,29,Roma,251075.0,zeki-celik,Zeki Çelik,Zeki Çelik,0.7
+Merih Demiral,Turkey,DF,05-03-98,28,Al-Ahli,340879.0,merih-demiral,Merih Demiral,Merih Demiral,0.76
+Çağlar Söyüncü,Turkey,DF,23-05-96,30,Fenerbahçe,320141.0,caglar-soyuncu,Çağlar Söyüncü,Çağlar Söyüncü,0.72
+Salih Özcan,Turkey,MF,11-01-98,28,Borussia Dortmund,244940.0,salih-ozcan,Salih Özcan,Salih Özcan,0.79
+Orkun Kökçü,Turkey,MF,29-12-00,25,Beşiktaş,454567.0,orkun-kokcu,Orkun Kökçü,Orkun Kökçü,0.73
+Kerem Aktürkoğlu,Turkey,FW,21-10-98,27,Fenerbahçe,382528.0,kerem-akturkoglu,Kerem Aktürkoğlu,Kerem Aktürkoğlu,0.77
+Arda Güler,Turkey,FW,25-02-05,21,Real Madrid,861410.0,arda-guler,Arda Güler,Arda Güler,0.79
+Deniz Gül,Turkey,FW,02-07-04,21,Porto,1063292.0,deniz-gul,Deniz Gül,Deniz Gül,0.7
+Hakan Çalhanoğlu,Turkey,MF,08-02-94,32,Inter Milan,126414.0,hakan-calhanoglu,Hakan Çalhanoğlu,Hakan Çalhanoğlu,0.74
+Kenan Yıldız,Turkey,FW,04-05-05,21,Juventus,845654.0,kenan-yildiz,Kenan Yıldız,Kenan Yıldız,0.76
+Altay Bayındır,Turkey,GK,14-04-98,28,Manchester United,336077.0,altay-bayindir,Altay Bayındır,Altay Bayındır,0.76
+Eren Elmalı,Turkey,DF,07-07-00,25,Galatasaray,616894.0,eren-elmali,Eren Elmalı,Eren Elmalı,0.75
+Abdülkerim Bardakcı,Turkey,DF,07-09-94,31,Galatasaray,199316.0,abdulkerim-bardakci,Abdülkerim Bardakcı,Abdülkerim Bardakcı,0.8
+Ozan Kabak,Turkey,DF,25-03-00,26,TSG Hoffenheim,361260.0,ozan-kabak,Ozan Kabak,Ozan Kabak,0.72
+İsmail Yüksek,Turkey,MF,26-01-99,27,Fenerbahçe,613725.0,ismail-yuksek,İsmail Yüksek,İsmail Yüksek,0.72
+İrfan Can Kahveci,Turkey,FW,15-07-95,30,Kasımpaşa,216603.0,irfan-can-kahveci,İrfan Can Kahveci,İrfan Can Kahveci,0.74
+Mert Müldür,Turkey,DF,03-04-99,27,Fenerbahçe,353922.0,mert-muldur,Mert Müldür,Mert Müldür,0.76
+Yunus Akgün,Turkey,FW,07-07-00,25,Galatasaray,396908.0,yunus-akgun,Yunus Akgün,Yunus Akgün,0.73
+Ferdi Kadıoğlu,Turkey,DF,07-10-99,26,Brighton & Hove Albion,369316.0,ferdi-kadioglu,Ferdi Kadıoğlu,Ferdi Kadıoğlu,0.77
+Barış Alper Yılmaz,Turkey,FW,23-05-00,26,Galatasaray,541537.0,baris-alper-yilmaz,Barış Alper Yılmaz,Barış Alper Yılmaz,0.76
+Kaan Ayhan,Turkey,MF,10-11-94,31,Galatasaray,119031.0,kaan-ayhan,Kaan Ayhan,Kaan Ayhan,0.81
+Uğurcan Çakır,Turkey,GK,05-04-96,30,Galatasaray,292199.0,ugurcan-cakir,Uğurcan Çakır,Uğurcan Çakır,0.77
+Oğuz Aydın,Turkey,FW,27-10-00,25,Fenerbahçe,563749.0,oguz-aydin,Oğuz Aydın,Oğuz Aydın,0.73
+Samet Akaydin,Turkey,DF,13-03-94,32,Çaykur Rizespor,295024.0,samet-akaydin,Samet Akaydin,Samet Akaydin,0.76
+Can Uzun,Turkey,FW,11-11-05,20,Eintracht Frankfurt,816585.0,can-uzun,Can Uzun,Can Uzun,0.79
+Matt Turner,United States,GK,24-06-94,31,New England Revolution,425306.0,matt-turner,Matt Turner,Matt Turner,0.75
+Sergiño Dest,United States,DF,03-11-00,25,PSV Eindhoven,361104.0,sergino-dest,Sergiño Dest,Sergiño Dest,0.77
+Chris Richards,United States,DF,28-03-00,26,Crystal Palace,578539.0,chris-richards,Chris Richards,Chris Richards,0.79
+Tyler Adams,United States,MF,14-02-99,27,Bournemouth,332705.0,tyler-adams,Tyler Adams,Tyler Adams,0.75
+Antonee Robinson,United States,DF,08-08-97,28,Fulham,349701.0,antonee-robinson,Antonee Robinson,Antonee Robinson,0.73
+Auston Trusty,United States,DF,12-08-98,27,Celtic,389253.0,auston-trusty,Auston Trusty,Auston Trusty,0.73
+Giovanni Reyna,United States,MF,13-11-02,23,Borussia Mönchengladbach,504215.0,giovanni-reyna,Giovanni Reyna,Giovanni Reyna,0.75
+Weston McKennie,United States,MF,28-08-98,27,Juventus,332697.0,weston-mckennie,Weston McKennie,Weston McKennie,0.75
+Ricardo Pepi,United States,FW,09-01-03,23,PSV Eindhoven,627207.0,ricardo-pepi,Ricardo Pepi,Ricardo Pepi,0.77
+Christian Pulisic,United States,FW,18-09-98,27,Milan,315779.0,christian-pulisic,Christian Pulisic,Christian Pulisic,0.78
+Brenden Aaronson,United States,FW,22-10-00,25,Leeds United,393323.0,brenden-aaronson,Brenden Aaronson,Brenden Aaronson,0.79
+Miles Robinson,United States,DF,14-03-97,29,FC Cincinnati,468022.0,miles-robinson,Miles Robinson,Miles Robinson,0.79
+Tim Ream,United States,DF,05-10-87,38,Charlotte FC,145466.0,tim-ream,Tim Ream,Tim Ream,0.73
+Sebastian Berhalter,United States,MF,10-05-01,25,Vancouver Whitecaps FC,734761.0,sebastian-berhalter,Sebastian Berhalter,Sebastian Berhalter,0.8
+Cristian Roldan,United States,MF,03-06-95,31,Seattle Sounders FC,354792.0,cristian-roldan,Cristian Roldán,Cristian Roldán,0.72
+Alex Freeman,United States,DF,09-08-04,21,Villarreal,985806.0,alex-freeman,Alex Freeman,Alex Freeman,0.81
+Malik Tillman,United States,MF,28-05-02,24,Bayer Leverkusen,467437.0,malik-tillman,Malik Tillman,Malik Tillman,0.78
+Max Arfsten,United States,DF,19-04-01,25,Columbus Crew,993063.0,max-arfsten,Max Arfsten,Max Arfsten,0.77
+Haji Wright,United States,FW,27-03-98,28,Coventry City,315291.0,haji-wright,Haji Wright,Haji Wright,0.72
+Folarin Balogun,United States,FW,03-07-01,24,Monaco,503770.0,folarin-balogun,Folarin Balogun,Folarin Balogun,0.81
+Timothy Weah,United States,FW,22-02-00,26,Marseille,370846.0,timothy-weah,Timothy Weah,Timothy Weah,0.76
+Mark McKenzie,United States,DF,25-02-99,27,Toulouse,429259.0,mark-mckenzie,Mark McKenzie,Mark McKenzie,0.73
+Joe Scally,United States,DF,31-12-02,23,Borussia Mönchengladbach,504153.0,joe-scally,Joe Scally,Joe Scally,0.77
+Matt Freese,United States,GK,02-09-98,27,New York City FC,500309.0,matt-freese,Matt Freese,Matt Freese,0.77
+Chris Brady,United States,GK,03-03-04,22,Chicago Fire FC,765504.0,chris-brady,Chris Brady,Chris Brady,0.79
+Alejandro Zendejas,United States,FW,07-02-98,28,América,351505.0,alex-zendejas,Álex Zendejas,Álex Zendejas,0.53
+Eloy Room,Curaçao,GK,06-02-89,37,Miami FC,79294.0,eloy-room,Eloy Room,Eloy Room,0.74
+Shurandy Sambo,Curaçao,DF,19-08-01,24,Sparta Rotterdam,412937.0,shurandy-sambo,Shurandy Sambo,Shurandy Sambo,0.8
+Juriën Gaari,Curaçao,DF,23-12-93,32,Abha,328455.0,jurien-gaari,Juriën Gaari,Juriën Gaari,0.77
+Roshon van Eijma,Curaçao,DF,09-06-98,28,RKC Waalwijk,401029.0,roshon-van-eijma,Roshon van Eijma,Roshon van Eijma,0.81
+Sherel Floranus,Curaçao,DF,23-08-98,27,PEC Zwolle,315211.0,sherel-floranus,Sherel Floranus,Sherel Floranus,0.77
+Godfried Roemeratoe,Curaçao,MF,19-08-99,26,RKC Waalwijk,393241.0,godfried-roemeratoe,Godfried Roemeratoe,Godfried Roemeratoe,0.76
+Juninho Bacuna,Curaçao,MF,07-08-97,28,Volendam,348863.0,juninho-bacuna,Juninho Bacuna,Juninho Bacuna,0.78
+Livano Comenencia,Curaçao,MF,03-02-04,22,Zürich,626764.0,livano-comenencia,Livano Comenencia,Livano Comenencia,0.75
+Jürgen Locadia,Curaçao,FW,07-11-93,32,Miami FC,166240.0,jurgen-locadia,Jürgen Locadia,Jürgen Locadia,0.75
+Leandro Bacuna,Curaçao,MF,21-08-91,34,Iğdır,126014.0,leandro-bacuna,Leandro Bacuna,Leandro Bacuna,0.76
+Jeremy Antonisse,Curaçao,FW,29-03-02,24,Kifisia,594273.0,jeremy-antonisse,Jeremy Antonisse,Jeremy Antonisse,0.75
+Sontje Hansen,Curaçao,FW,18-05-02,24,Middlesbrough,485582.0,sontje-hansen,Sontje Hansen,Sontje Hansen,0.75
+Tyrese Noslin,Curaçao,FW,11-09-02,23,Telstar,708005.0,tyrese-noslin,Tyrese Noslin,Tyrese Noslin,0.79
+Kenji Gorré,Curaçao,FW,29-09-94,31,Maccabi Haifa,374889.0,kenji-gorre,Kenji Gorré,Kenji Gorré,0.75
+Ar'jany Martha,Curaçao,MF,04-09-03,22,Rotherham United,572519.0,arjany-martha,Ar'jany Martha,Ar'jany Martha,0.78
+Jearl Margaritha,Curaçao,FW,10-04-00,26,Beveren,538958.0,jearl-margaritha,Jearl Margaritha,Jearl Margaritha,0.75
+Brandley Kuwas,Curaçao,FW,19-09-92,33,Volendam,232219.0,brandley-kuwas,Brandley Kuwas,Brandley Kuwas,0.78
+Armando Obispo,Curaçao,DF,05-03-99,27,PSV Eindhoven,339337.0,armando-obispo,Armando Obispo,Armando Obispo,0.77
+Gervane Kastaneer,Curaçao,FW,09-06-96,30,Terengganu,240752.0,gervane-kastaneer,Gervane Kastaneer,Gervane Kastaneer,0.79
+Joshua Brenet,Curaçao,DF,20-03-94,32,Kayserispor,207006.0,joshua-brenet,Joshua Brenet,Joshua Brenet,0.75
+Tahith Chong,Curaçao,MF,04-12-99,26,Sheffield United,344830.0,tahith-chong,Tahith Chong,Tahith Chong,0.76
+Kevin Felida,Curaçao,MF,11-11-99,26,Den Bosch,433933.0,kevin-felida,Kevin Felida,Kevin Felida,0.79
+Riechedly Bazoer,Curaçao,DF,12-10-96,29,Konyaspor,216443.0,riechedly-bazoer,Riechedly Bazoer,Riechedly Bazoer,0.75
+Deveron Fonville,Curaçao,DF,16-05-03,23,NEC,708989.0,deveron-fonville,Deveron Fonville,Deveron Fonville,0.76
+Tyrick Bodak,Curaçao,GK,15-05-02,24,Telstar,663961.0,tyrick-bodak,Tyrick Bodak,Tyrick Bodak,0.76
+Trevor Doornbusch,Curaçao,GK,06-07-99,26,VVV-Venlo,390814.0,trevor-doornbusch,Trevor Doornbusch,Trevor Doornbusch,0.75
+Hernán Galíndez,Ecuador,GK,30-03-87,39,Huracán,77127.0,hernan-galindez,Hernán Galíndez,Hernán Galíndez,0.81
+Félix Torres,Ecuador,DF,11-01-97,29,Internacional,468174.0,felix-torres,Félix Torres,Félix Torres,0.77
+Piero Hincapié,Ecuador,DF,09-01-02,24,Arsenal,659813.0,piero-hincapie,Piero Hincapié,Piero Hincapié,0.73
+Joel Ordóñez,Ecuador,DF,21-04-04,22,Club Brugge,893661.0,joel-ordonez,Joel Ordóñez,Joel Ordóñez,0.8
+Jordy Alcívar,Ecuador,MF,05-08-99,26,Independiente del Valle,598145.0,jordy-alcivar,Jordy Alcívar,Jordy Alcívar,0.78
+Willian Pacho,Ecuador,DF,16-10-01,24,Paris Saint-Germain,661171.0,willian-pacho,Willian Pacho,Willian Pacho,0.74
+Pervis Estupiñán,Ecuador,DF,21-01-98,28,Milan,349599.0,pervis-estupinan,Pervis Estupiñán,Pervis Estupiñán,0.76
+Anthony Valencia,Ecuador,MF,21-07-03,22,Antwerp,974374.0,anthony-valencia,Anthony Valencia,Anthony Valencia,0.8
+John Yeboah,Ecuador,FW,23-06-00,25,Venezia,439914.0,john-yeboah,John Yeboah,John Yeboah,0.77
+Kendry Páez,Ecuador,MF,04-05-07,19,River Plate,1052439.0,kendry-paez,Kendry Páez,Kendry Páez,0.81
+Kevin Rodríguez,Ecuador,FW,04-03-00,26,Union Saint-Gilloise,684159.0,kevin-rodriguez,Kevin Rodríguez,Kevin Rodríguez,0.79
+Moisés Ramírez,Ecuador,GK,09-09-00,25,Kifisia,450233.0,moises-ramirez,Moisés Ramírez,Moisés Ramírez,0.79
+Enner Valencia,Ecuador,FW,04-11-89,36,Pachuca,139503.0,enner-valencia,Enner Valencia,Enner Valencia,0.79
+Alan Minda,Ecuador,MF,14-05-03,23,Atlético Mineiro,897051.0,alan-minda,Alan Minda,Alan Minda,0.84
+Pedro Vite,Ecuador,MF,09-03-02,24,Pumas UNAM,659806.0,pedro-vite,Pedro Vite,Pedro Vite,0.76
+Jordy Caicedo,Ecuador,FW,18-11-97,28,Huracán,360412.0,jordy-caicedo,Jordy Caicedo,Jordy Caicedo,0.79
+Ángelo Preciado,Ecuador,DF,18-02-98,28,Atlético Mineiro,450241.0,angelo-preciado,Angelo Preciado,Angelo Preciado,0.77
+Denil Castillo,Ecuador,MF,24-03-04,22,Midtjylland,941418.0,denil-castillo,Denil Castillo,Denil Castillo,0.8
+Gonzalo Plata,Ecuador,FW,01-11-00,25,Flamengo,592735.0,gonzalo-plata,Gonzalo Plata,Gonzalo Plata,0.76
+Nilson Angulo,Ecuador,FW,19-06-03,22,Sunderland,903611.0,nilson-angulo,Nilson Angulo,Nilson Angulo,0.8
+Alan Franco,Ecuador,MF,21-08-98,27,Atlético Mineiro,503343.0,alan-franco,Alan Franco,Alan Franco,0.79
+Gonzalo Valle,Ecuador,GK,28-02-96,30,LDU Quito,351941.0,gonzalo-valle,Gonzalo Valle,Gonzalo Valle,0.75
+Moisés Caicedo,Ecuador,MF,02-11-01,24,Chelsea,687626.0,moises-caicedo,Moisés Caicedo,Moisés Caicedo,0.76
+Jeremy Arévalo,Ecuador,FW,19-03-05,21,VfB Stuttgart,971663.0,jeremy-arevalo,Jeremy Arévalo,Jeremy Arévalo,0.77
+Jackson Porozo,Ecuador,DF,04-08-00,25,Tijuana,491616.0,jackson-porozo,Jackson Porozo,Jackson Porozo,0.79
+Yaimar Medina,Ecuador,DF,05-11-04,21,Genk,893659.0,yaimar-medina,Yaimar Medina,Yaimar Medina,0.77
+Manuel Neuer,Germany,GK,27-03-86,40,Bayern Munich,17259.0,manuel-neuer,Manuel Neuer,Manuel Neuer,0.77
+Antonio Rüdiger,Germany,DF,03-03-93,33,Real Madrid,86202.0,antonio-rudiger,Antonio Rüdiger,Antonio Rüdiger,0.77
+Waldemar Anton,Germany,DF,20-07-96,29,Borussia Dortmund,193004.0,waldemar-anton,Waldemar Anton,Waldemar Anton,0.74
+Jonathan Tah,Germany,DF,11-02-96,30,Bayern Munich,196357.0,jonathan-tah,Jonathan Tah,Jonathan Tah,0.8
+Aleksandar Pavlović,Germany,MF,03-05-04,22,Bayern Munich,792380.0,aleksandar-pavlovic,Aleksandar Pavlovic,Aleksandar Pavlovic,0.78
+Joshua Kimmich,Germany,DF,08-02-95,31,Bayern Munich,161056.0,joshua-kimmich,Joshua Kimmich,Joshua Kimmich,0.83
+Kai Havertz,Germany,FW,11-06-99,27,Arsenal,309400.0,kai-havertz,Kai Havertz,Kai Havertz,0.77
+Leon Goretzka,Germany,MF,06-02-95,31,Bayern Munich,153084.0,leon-goretzka,Leon Goretzka,Leon Goretzka,0.77
+Jamie Leweling,Germany,MF,26-02-01,25,VfB Stuttgart,518505.0,jamie-leweling,Jamie Leweling,Jamie Leweling,0.74
+Jamal Musiala,Germany,MF,26-02-03,23,Bayern Munich,580195.0,jamal-musiala,Jamal Musiala,Jamal Musiala,0.82
+Nick Woltemade,Germany,FW,14-02-02,24,Newcastle United,455661.0,nick-woltemade,Nick Woltemade,Nick Woltemade,0.8
+Oliver Baumann,Germany,GK,02-06-90,36,TSG Hoffenheim,55089.0,oliver-baumann,Oliver Baumann,Oliver Baumann,0.74
+Pascal Groß,Germany,MF,15-06-91,34,Brighton & Hove Albion,82873.0,pascal-gross,Pascal Groß,Pascal Groß,0.75
+Maximilian Beier,Germany,FW,17-10-02,23,Borussia Dortmund,578392.0,maximilian-beier,Maximilian Beier,Maximilian Beier,0.77
+Nico Schlotterbeck,Germany,DF,01-12-99,26,Borussia Dortmund,388198.0,nico-schlotterbeck,Nico Schlotterbeck,Nico Schlotterbeck,0.72
+Angelo Stiller,Germany,MF,04-04-01,25,VfB Stuttgart,443710.0,angelo-stiller,Angelo Stiller,Angelo Stiller,0.79
+Florian Wirtz,Germany,MF,03-05-03,23,Liverpool,598577.0,florian-wirtz,Florian Wirtz,Florian Wirtz,0.78
+Nathaniel Brown,Germany,DF,16-06-03,22,Eintracht Frankfurt,691892.0,nathaniel-brown,Nathaniel Brown,Nathaniel Brown,0.81
+Leroy Sané,Germany,MF,11-01-96,30,Galatasaray,192565.0,leroy-sane,Leroy Sané,Leroy Sané,0.79
+Nadiem Amiri,Germany,MF,27-10-96,29,Mainz 05,232454.0,nadiem-amiri,Nadiem Amiri,Nadiem Amiri,0.79
+Alexander Nübel,Germany,GK,30-09-96,29,VfB Stuttgart,195778.0,alexander-nubel,Alexander Nübel,Alexander Nübel,0.72
+David Raum,Germany,DF,22-04-98,28,RB Leipzig,318204.0,david-raum,David Raum,David Raum,0.73
+Felix Nmecha,Germany,MF,10-10-00,25,Borussia Dortmund,406640.0,felix-nmecha,Felix Nmecha,Felix Nmecha,0.74
+Malick Thiaw,Germany,DF,08-08-01,24,Newcastle United,521964.0,malick-thiaw,Malick Thiaw,Malick Thiaw,0.72
+Assan Ouédraogo,Germany,MF,09-05-06,20,RB Leipzig,897424.0,assan-ouedraogo,Assan Ouédraogo,Assan Ouédraogo,0.75
+Deniz Undav,Germany,FW,19-07-96,29,VfB Stuttgart,339314.0,deniz-undav,Deniz Undav,Deniz Undav,0.72
+Yahia Fofana,Ivory Coast,GK,21-08-00,25,Çaykur Rizespor,418651.0,yahia-fofana,Yahia Fofana,Yahia Fofana,0.77
+Ousmane Diomande,Ivory Coast,DF,04-12-03,22,Sporting CP,974982.0,ousmane-diomande,Ousmane Diomande,Ousmane Diomande,0.77
+Ghislain Konan,Ivory Coast,DF,27-12-95,30,Gil Vicente,422850.0,ghislain-konan,Ghislain Konan,Ghislain Konan,0.82
+Jean Michaël Seri,Ivory Coast,MF,19-07-91,34,Maribor,178614.0,jean-michael-seri,Jean Michaël Seri,Jean Michaël Seri,0.8
+Wilfried Singo,Ivory Coast,DF,25-12-00,25,Galatasaray,648779.0,wilfried-singo,Wilfried Singo,Wilfried Singo,0.72
+Seko Fofana,Ivory Coast,MF,07-05-95,31,Porto,182893.0,seko-fofana,Seko Fofana,Seko Fofana,0.77
+Odilon Kossounou,Ivory Coast,DF,04-01-01,25,Atalanta,644771.0,odilon-kossounou,Odilon Kossounou,Odilon Kossounou,0.75
+Franck Kessié,Ivory Coast,MF,19-12-96,29,Al-Ahli,294808.0,franck-kessie,Franck Kessié,Franck Kessié,0.76
+Ange-Yoan Bonny,Ivory Coast,FW,25-10-03,22,Inter Milan,827734.0,ange-yoan-bonny,Ange-Yoan Bonny,Ange-Yoan Bonny,0.75
+Simon Adingra,Ivory Coast,FW,01-01-02,24,Monaco,658536.0,simon-adingra,Simon Adingra,Simon Adingra,0.83
+Yan Diomande,Ivory Coast,FW,14-11-06,19,RB Leipzig,1390649.0,yan-diomande,Yan Diomande,Yan Diomande,0.75
+Elye Wahi,Ivory Coast,FW,02-01-03,23,Nice,659542.0,elye-wahi,Elye Wahi,Elye Wahi,0.75
+Christopher Opéri,Ivory Coast,DF,29-04-97,29,İstanbul Başakşehir,469976.0,christopher-operi,Christopher Operi,Christopher Operi,0.76
+Oumar Diakité,Ivory Coast,FW,20-12-03,22,Cercle Brugge,847279.0,oumar-diakite,Oumar Diakité,Oumar Diakité,0.75
+Amad Diallo,Ivory Coast,FW,11-07-02,23,Manchester United,536835.0,amad-diallo,Amad Diallo,Amad Diallo,0.79
+Mohamed Koné,Ivory Coast,GK,07-03-02,24,Charleroi,911985.0,mohamed-kone,Mohamed Koné,Mohamed Koné,0.81
+Guéla Doué,Ivory Coast,DF,17-10-02,23,Strasbourg,711980.0,guela-doue,Guéla Doué,Guéla Doué,0.79
+Ibrahim Sangaré,Ivory Coast,MF,02-12-97,28,Nottingham Forest,375885.0,ibrahim-sangare,Ibrahim Sangaré,Ibrahim Sangaré,0.79
+Nicolas Pépé,Ivory Coast,FW,29-05-95,31,Villarreal,343052.0,nicolas-pepe,Nicolas Pépé,Nicolas Pépé,0.78
+Emmanuel Agbadou,Ivory Coast,DF,17-06-97,28,Beşiktaş,683895.0,emmanuel-agbadou,Emmanuel Agbadou,Emmanuel Agbadou,0.75
+Evan Ndicka,Ivory Coast,DF,20-08-99,26,Roma,371149.0,evan-ndicka,Evan Ndicka,Evan Ndicka,0.74
+Evann Guessand,Ivory Coast,FW,01-07-01,24,Crystal Palace,500689.0,evann-guessand,Evann Guessand,Evann Guessand,0.74
+Alban Lafont,Ivory Coast,GK,23-01-99,27,Panathinaikos,357117.0,alban-lafont,Alban Lafont,Alban Lafont,0.8
+Bazoumana Touré,Ivory Coast,FW,02-03-06,20,TSG Hoffenheim,1067904.0,bazoumana-toure,Bazoumana Touré,Bazoumana Touré,0.74
+Parfait Guiagon,Ivory Coast,MF,22-02-01,25,Charleroi,624913.0,parfait-guiagon,Parfait Guiagon,Parfait Guiagon,0.77
+Christ Inao Oulaï,Ivory Coast,MF,06-04-06,20,Trabzonspor,1279526.0,christ-inao-oulai,Christ Inao Oulaï,Christ Inao Oulaï,0.79
+Zion Suzuki,Japan,GK,21-08-02,23,Parma,432298.0,zion-suzuki,Zion Suzuki,Zion Suzuki,0.7
+Yukinari Sugawara,Japan,DF,28-06-00,25,Werder Bremen,405385.0,yukinari-sugawara,Yukinari Sugawara,Yukinari Sugawara,0.74
+Shōgo Taniguchi,Japan,DF,15-07-91,34,Sint-Truiden,307870.0,shogo-taniguchi,Shogo Taniguchi,Shogo Taniguchi,0.74
+Kō Itakura,Japan,DF,27-01-97,29,Ajax,355816.0,ko-itakura,Ko Itakura,Ko Itakura,0.72
+Yūto Nagatomo,Japan,DF,12-09-86,39,FC Tokyo,79522.0,yuto-nagatomo,Yuto Nagatomo,Yuto Nagatomo,0.73
+Shūto Machino,Japan,FW,30-09-99,26,Borussia Mönchengladbach,550580.0,shuto-machino,Shuto Machino,Shuto Machino,0.74
+Ao Tanaka,Japan,MF,10-09-98,27,Leeds United,489359.0,ao-tanaka,Ao Tanaka,Ao Tanaka,0.76
+Takefusa Kubo,Japan,MF,04-06-01,25,Real Sociedad,405398.0,takefusa-kubo,Takefusa Kubo,Takefusa Kubo,0.79
+Keisuke Gotō,Japan,FW,03-06-05,21,Sint-Truiden,916623.0,keisuke-goto,Keisuke Goto,Keisuke Goto,0.69
+Ritsu Dōan,Japan,MF,16-06-98,27,Eintracht Frankfurt,358504.0,ritsu-doan,Ritsu Doan,Ritsu Doan,0.73
+Daizen Maeda,Japan,MF,20-10-97,28,Celtic,420931.0,daizen-maeda,Daizen Maeda,Daizen Maeda,0.73
+Keisuke Ōsako,Japan,GK,28-07-99,26,Sanfrecce Hiroshima,415521.0,keisuke-osako,Keisuke Osako,Keisuke Osako,0.7
+Keito Nakamura,Japan,MF,28-07-00,25,Reims,405397.0,keito-nakamura,Keito Nakamura,Keito Nakamura,0.79
+Junya Itō,Japan,MF,09-03-93,33,Genk,348791.0,junya-ito,Junya Ito,Junya Ito,0.67
+Daichi Kamada,Japan,MF,05-08-96,29,Crystal Palace,356141.0,daichi-kamada,Daichi Kamada,Daichi Kamada,0.79
+Tsuyoshi Watanabe,Japan,DF,05-02-97,29,Feyenoord,598791.0,tsuyoshi-watanabe,Tsuyoshi Watanabe,Tsuyoshi Watanabe,0.72
+Yuito Suzuki,Japan,MF,25-10-01,24,SC Freiburg,668606.0,yuito-suzuki,Yuito Suzuki,Yuito Suzuki,0.75
+Ayase Ueda,Japan,FW,28-08-98,27,Feyenoord,589128.0,ayase-ueda,Ayase Ueda,Ayase Ueda,0.79
+Kōki Ogawa,Japan,FW,08-08-97,28,NEC,351567.0,koki-ogawa,Koki Ogawa,Koki Ogawa,0.63
+Ayumu Seko,Japan,DF,07-06-00,26,Le Havre,405389.0,ayumu-seko,Ayumu Seko,Ayumu Seko,0.73
+Hiroki Itō,Japan,DF,12-05-99,27,Bayern Munich,353892.0,hiroki-ito,Hiroki Ito,Hiroki Ito,0.71
+Takehiro Tomiyasu,Japan,DF,05-11-98,27,Ajax,331560.0,takehiro-tomiyasu,Takehiro Tomiyasu,Takehiro Tomiyasu,0.76
+Tomoki Hayakawa,Japan,GK,03-03-99,27,Kashima Antlers,683271.0,tomoki-hayakawa,Tomoki Hayakawa,Tomoki Hayakawa,0.76
+Kaishū Sano,Japan,MF,30-12-00,25,Mainz 05,643574.0,kaishu-sano,Kaishu Sano,Kaishu Sano,0.73
+Junnosuke Suzuki,Japan,DF,12-07-03,22,Copenhagen,848856.0,junnosuke-suzuki,Junnosuke Suzuki,Junnosuke Suzuki,0.75
+Kento Shiogai,Japan,FW,26-03-05,21,VfL Wolfsburg,1144627.0,kento-shiogai,Kento Shiogai,Kento Shiogai,0.77
+Bart Verbruggen,Netherlands,GK,18-08-02,23,Brighton & Hove Albion,565093.0,bart-verbruggen,Bart Verbruggen,Bart Verbruggen,0.76
+Lutsharel Geertruida,Netherlands,DF,18-07-00,25,Sunderland,420210.0,lutsharel-geertruida,Lutsharel Geertruida,Lutsharel Geertruida,0.78
+Marten de Roon,Netherlands,MF,29-03-91,35,Atalanta,133179.0,marten-de-roon,Marten de Roon,Marten de Roon,0.78
+Virgil van Dijk,Netherlands,DF,08-07-91,34,Liverpool,139208.0,virgil-van-dijk,Virgil van Dijk,Virgil van Dijk,0.75
+Nathan Aké,Netherlands,DF,18-02-95,31,Manchester City,177476.0,nathan-ake,Nathan Aké,Nathan Aké,0.77
+Jan Paul van Hecke,Netherlands,DF,08-06-00,26,Brighton & Hove Albion,576314.0,jan-paul-van-hecke,Jan Paul van Hecke,Jan Paul van Hecke,0.77
+Justin Kluivert,Netherlands,MF,05-05-99,27,Bournemouth,330659.0,justin-kluivert,Justin Kluivert,Justin Kluivert,0.77
+Ryan Gravenberch,Netherlands,MF,16-05-02,24,Liverpool,478573.0,ryan-gravenberch,Ryan Gravenberch,Ryan Gravenberch,0.77
+Wout Weghorst,Netherlands,FW,07-08-92,33,Ajax,228645.0,wout-weghorst,Wout Weghorst,Wout Weghorst,0.7
+Memphis Depay,Netherlands,FW,13-02-94,32,Corinthians,167850.0,memphis-depay,Memphis Depay,Memphis Depay,0.77
+Cody Gakpo,Netherlands,FW,07-05-99,27,Liverpool,434675.0,cody-gakpo,Cody Gakpo,Cody Gakpo,0.76
+Mats Wieffer,Netherlands,DF,16-11-99,26,Brighton & Hove Albion,415381.0,mats-wieffer,Mats Wieffer,Mats Wieffer,0.72
+Robin Roefs,Netherlands,GK,17-01-03,23,Sunderland,646991.0,robin-roefs,Robin Roefs,Robin Roefs,0.73
+Tijjani Reijnders,Netherlands,MF,29-07-98,27,Manchester City,460939.0,tijjani-reijnders,Tijjani Reijnders,Tijjani Reijnders,0.79
+Micky van de Ven,Netherlands,DF,19-04-01,25,Tottenham Hotspur,557459.0,micky-van-de-ven,Micky van de Ven,Micky van de Ven,0.74
+Guus Til,Netherlands,MF,22-12-97,28,PSV Eindhoven,372267.0,guus-til,Guus Til,Guus Til,0.79
+Noa Lang,Netherlands,FW,17-06-99,26,Galatasaray,339332.0,noa-lang,Noa Lang,Noa Lang,0.79
+Donyell Malen,Netherlands,FW,19-01-99,27,Roma,326029.0,donyell-malen,Donyell Malen,Donyell Malen,0.81
+Brian Brobbey,Netherlands,FW,01-02-02,24,Sunderland,473169.0,brian-brobbey,Brian Brobbey,Brian Brobbey,0.78
+Teun Koopmeiners,Netherlands,MF,28-02-98,28,Juventus,360518.0,teun-koopmeiners,Teun Koopmeiners,Teun Koopmeiners,0.8
+Frenkie de Jong,Netherlands,MF,12-05-97,29,Barcelona,326330.0,frenkie-de-jong,Frenkie de Jong,Frenkie de Jong,0.8
+Denzel Dumfries,Netherlands,DF,18-04-96,30,Inter Milan,321528.0,denzel-dumfries,Denzel Dumfries,Denzel Dumfries,0.75
+Mark Flekken,Netherlands,GK,13-06-93,32,Bayer Leverkusen,125714.0,mark-flekken,Mark Flekken,Mark Flekken,0.87
+Crysencio Summerville,Netherlands,FW,30-10-01,24,West Ham United,474701.0,crysencio-summerville,Crysencio Summerville,Crysencio Summerville,0.78
+Jorrel Hato,Netherlands,DF,07-03-06,20,Chelsea,904802.0,jorrel-hato,Jorrel Hato,Jorrel Hato,0.8
+Quinten Timber,Netherlands,MF,17-06-01,24,Marseille,420213.0,quinten-timber,Quinten Timber,Quinten Timber,0.75
+Jacob Widell Zetterström,Sweden,GK,11-07-98,27,Derby County,549440.0,jacob-widell-zetterstrom,Jacob Widell Zetterström,Jacob Widell Zetterström,0.77
+Gustaf Lagerbielke,Sweden,DF,10-04-00,26,Braga,485395.0,gustaf-lagerbielke,Gustaf Lagerbielke,Gustaf Lagerbielke,0.75
+Victor Lindelöf,Sweden,DF,17-07-94,31,Aston Villa,184573.0,victor-lindelof,Victor Lindelöf,Victor Lindelöf,0.79
+Isak Hien,Sweden,DF,13-01-99,27,Atalanta,503075.0,isak-hien,Isak Hien,Isak Hien,0.77
+Gabriel Gudmundsson,Sweden,DF,29-04-99,27,Leeds United,362108.0,gabriel-gudmundsson,Gabriel Gudmundsson,Gabriel Gudmundsson,0.78
+Herman Johansson,Sweden,DF,16-10-97,28,FC Dallas,744853.0,herman-johansson,Herman Johansson,Herman Johansson,0.77
+Lucas Bergvall,Sweden,MF,02-02-06,20,Tottenham Hotspur,866246.0,lucas-bergvall,Lucas Bergvall,Lucas Bergvall,0.74
+Daniel Svensson,Sweden,DF,12-02-02,24,Borussia Dortmund,579287.0,daniel-svensson,Daniel Svensson,Daniel Svensson,0.77
+Alexander Isak,Sweden,FW,21-09-99,26,Liverpool,349066.0,alexander-isak,Alexander Isak,Alexander Isak,0.78
+Benjamin Nygren,Sweden,MF,08-07-01,24,Celtic,475949.0,benjamin-nygren,Benjamin Nygren,Benjamin Nygren,0.76
+Anthony Elanga,Sweden,FW,27-04-02,24,Newcastle United,583189.0,anthony-elanga,Anthony Elanga,Anthony Elanga,0.78
+Viktor Johansson,Sweden,GK,14-09-98,27,Stoke City,273742.0,viktor-johansson,Viktor Johansson,Viktor Johansson,0.77
+Ken Sema,Sweden,MF,30-09-93,32,Pafos,252345.0,ken-sema,Ken Sema,Ken Sema,0.75
+Hjalmar Ekdal,Sweden,DF,21-10-98,27,Burnley,392179.0,hjalmar-ekdal,Hjalmar Ekdal,Hjalmar Ekdal,0.76
+Carl Starfelt,Sweden,DF,01-06-95,31,Celta Vigo,258987.0,carl-starfelt,Carl Starfelt,Carl Starfelt,0.8
+Jesper Karlström,Sweden,MF,21-06-95,30,Udinese,222855.0,jesper-karlstrom,Jesper Karlström,Jesper Karlström,0.78
+Viktor Gyökeres,Sweden,FW,04-06-98,28,Arsenal,325443.0,viktor-gyokeres,Viktor Gyökeres,Viktor Gyökeres,0.75
+Yasin Ayari,Sweden,MF,06-10-03,22,Brighton & Hove Albion,667287.0,yasin-ayari,Yasin Ayari,Yasin Ayari,0.74
+Mattias Svanberg,Sweden,MF,05-01-99,27,VfL Wolfsburg,342405.0,mattias-svanberg,Mattias Svanberg,Mattias Svanberg,0.78
+Eric Smith,Sweden,DF,08-01-97,29,FC St. Pauli,292534.0,eric-smith,Eric Smith,Eric Smith,0.81
+Alexander Bernhardsson,Sweden,DF,08-09-98,27,Holstein Kiel,633454.0,alexander-bernhardsson,Alexander Bernhardsson,Alexander Bernhardsson,0.75
+Besfort Zeneli,Sweden,MF,21-11-02,23,Union Saint-Gilloise,715653.0,besfort-zeneli,Besfort Zeneli,Besfort Zeneli,0.74
+Kristoffer Nordfeldt,Sweden,GK,23-06-89,36,AIK,75890.0,kristoffer-nordfeldt,Kristoffer Nordfeldt,Kristoffer Nordfeldt,0.73
+Elliot Stroud,Sweden,DF,22-06-02,23,Mjällby AIF,687622.0,elliot-stroud,Elliot Stroud,Elliot Stroud,0.77
+Gustaf Nilsson,Sweden,FW,23-05-97,29,Club Brugge,320440.0,gustaf-nilsson,Gustaf Nilsson,Gustaf Nilsson,0.72
+Taha Ali,Sweden,FW,01-07-98,27,Malmö FF,731771.0,taha-ali,Taha Ali,Taha Ali,0.77
+Mouhib Chamakh,Tunisia,GK,25-08-01,24,Club Africain,584250.0,abdelmouhib-chamakh,Abdelmouhib Chamakh,Abdelmouhib Chamakh,0.71
+Ali Abdi,Tunisia,DF,20-12-93,32,Nice,211474.0,ali-abdi,Ali Abdi,Ali Abdi,0.75
+Montassar Talbi,Tunisia,DF,26-05-98,28,Lorient,496706.0,montassar-talbi,Montassar Talbi,Montassar Talbi,0.78
+Omar Rekik,Tunisia,DF,20-12-01,24,Maribor,578292.0,omar-rekik,Omar Rekik,Omar Rekik,0.84
+Adem Arous,Tunisia,DF,17-07-04,21,Kasımpaşa,1071742.0,adem-arous,Adem Arous,Adem Arous,0.76
+Dylan Bronn,Tunisia,DF,19-06-95,30,Servette,450417.0,dylan-bronn,Dylan Bronn,Dylan Bronn,0.73
+Elias Achouri,Tunisia,FW,10-02-99,27,Copenhagen,645589.0,elias-achouri,Elias Achouri,Elias Achouri,0.75
+Elias Saad,Tunisia,FW,27-12-99,26,Hannover 96,526466.0,elias-saad,Elias Saad,Elias Saad,0.76
+Hazem Mastouri,Tunisia,FW,18-06-97,28,Dynamo Makhachkala,953150.0,hazem-mastouri,Hazem Mastouri,Hazem Mastouri,0.79
+Hannibal Mejbri,Tunisia,MF,21-01-03,23,Burnley,607224.0,hannibal,Hannibal,Hannibal,0.57
+Ismaël Gharbi,Tunisia,MF,10-04-04,22,FC Augsburg,810096.0,ismael-gharbi,Ismaël Gharbi,Ismaël Gharbi,0.77
+Mortadha Ben Ouanes,Tunisia,DF,02-07-94,31,Kasımpaşa,230921.0,mortadha-ben-ouanes,Mortadha Ben Ouanes,Mortadha Ben Ouanes,0.74
+Rani Khedira,Tunisia,MF,27-01-94,32,Union Berlin,124410.0,rani-khedira,Rani Khedira,Rani Khedira,0.82
+Khalil Ayari,Tunisia,MF,02-02-05,21,Paris Saint-Germain,1198342.0,khalil-ayari,Khalil Ayari,Khalil Ayari,0.76
+Hadj Mahmoud,Tunisia,MF,24-04-00,26,Lugano,673513.0,mohamed-belhadj-mahmoud,Mohamed Belhadj Mahmoud,Mohamed Belhadj Mahmoud,0.52
+Aymen Dahmen,Tunisia,GK,28-01-97,29,CS Sfaxien,569433.0,aymen-dahmen,Aymen Dahmen,Aymen Dahmen,0.78
+Ellyes Skhiri,Tunisia,MF,10-05-95,31,Eintracht Frankfurt,290587.0,ellyes-skhiri,Ellyes Skhiri,Ellyes Skhiri,0.76
+Rayan Elloumi,Tunisia,FW,17-09-07,18,Vancouver Whitecaps FC,1273985.0,rayan-elloumi,Rayan Elloumi,Rayan Elloumi,0.79
+Firas Chaouat,Tunisia,FW,08-05-96,30,Club Africain,402087.0,firas-chaouat,Firas Chaouat,Firas Chaouat,0.77
+Yan Valery,Tunisia,DF,22-02-99,27,Young Boys,406008.0,yan-valery,Yan Valery,Yan Valery,0.82
+Mohamed Amine Ben Hamida,Tunisia,DF,15-12-95,30,Espérance de Tunis,454495.0,mohamed-amine-ben-hamida,Mohamed Amine Ben Hamida,Mohamed Amine Ben Hamida,0.79
+Sabri Ben Hessen,Tunisia,GK,13-06-96,29,Étoile du Sahel,295381.0,sabri-ben-hessen,Sabri Ben Hessen,Sabri Ben Hessen,0.78
+Moutaz Neffati,Tunisia,DF,04-09-04,21,IFK Norrköping,1034598.0,moutaz-neffati,Moutaz Neffati,Moutaz Neffati,0.76
+Raed Chikhaoui,Tunisia,DF,09-06-04,22,US Monastir,1075790.0,raed-chikhaoui,Raed Chikhaoui,Raed Chikhaoui,0.75
+Anis Ben Slimane,Tunisia,MF,16-03-01,25,Norwich City,546712.0,anis-ben-slimane,Anis Ben Slimane,Anis Ben Slimane,0.79
+Sebastian Tounekti,Tunisia,MF,13-07-02,23,Celtic,539677.0,sebastian-tounekti,Sebastian Tounekti,Sebastian Tounekti,0.77
+Thibaut Courtois,Belgium,GK,11-05-92,34,Real Madrid,108390.0,thibaut-courtois,Thibaut Courtois,Thibaut Courtois,0.74
+Zeno Debast,Belgium,DF,24-10-03,22,Sporting CP,548193.0,zeno-debast,Zeno Debast,Zeno Debast,0.75
+Arthur Theate,Belgium,DF,25-05-00,26,Eintracht Frankfurt,368891.0,arthur-theate,Arthur Theate,Arthur Theate,0.79
+Brandon Mechele,Belgium,DF,28-01-93,33,Club Brugge,236168.0,brandon-mechele,Brandon Mechele,Brandon Mechele,0.77
+Maxim De Cuyper,Belgium,DF,22-12-00,25,Brighton & Hove Albion,429915.0,maxim-de-cuyper,Maxim De Cuyper,Maxim De Cuyper,0.76
+Axel Witsel,Belgium,MF,12-01-89,37,Girona,35047.0,axel-witsel,Axel Witsel,Axel Witsel,0.74
+Kevin De Bruyne,Belgium,MF,28-06-91,34,Napoli,88755.0,kevin-de-bruyne,Kevin De Bruyne,Kevin De Bruyne,0.73
+Youri Tielemans,Belgium,MF,07-05-97,29,Aston Villa,249565.0,youri-tielemans,Youri Tielemans,Youri Tielemans,0.75
+Romelu Lukaku,Belgium,FW,13-05-93,33,Napoli,96341.0,romelu-lukaku,Romelu Lukaku,Romelu Lukaku,0.73
+Leandro Trossard,Belgium,FW,04-12-94,31,Arsenal,144028.0,leandro-trossard,Leandro Trossard,Leandro Trossard,0.75
+Jérémy Doku,Belgium,FW,27-05-02,24,Manchester City,486049.0,jeremy-doku,Jérémy Doku,Jérémy Doku,0.75
+Senne Lammens,Belgium,GK,07-07-02,23,Manchester United,503883.0,senne-lammens,Senne Lammens,Senne Lammens,0.76
+Mike Penders,Belgium,GK,31-07-05,20,Strasbourg,834397.0,mike-penders,Mike Penders,Mike Penders,0.73
+Dodi Lukébakio,Belgium,FW,24-09-97,28,Benfica,303259.0,dodi-lukebakio,Dodi Lukébakio,Dodi Lukébakio,0.76
+Thomas Meunier,Belgium,DF,12-09-91,34,Lille,100986.0,thomas-meunier,Thomas Meunier,Thomas Meunier,0.76
+Koni De Winter,Belgium,DF,12-06-02,23,Milan,490384.0,koni-de-winter,Koni De Winter,Koni De Winter,0.76
+Charles De Ketelaere,Belgium,FW,10-03-01,25,Atalanta,435772.0,charles-de-ketelaere,Charles De Ketelaere,Charles De Ketelaere,0.79
+Joaquin Seys,Belgium,DF,28-03-05,21,Club Brugge,981196.0,joaquin-seys,Joaquin Seys,Joaquin Seys,0.78
+Diego Moreira,Belgium,MF,06-08-04,21,Strasbourg,655006.0,diego-moreira,Diego Moreira,Diego Moreira,0.75
+Hans Vanaken,Belgium,MF,24-08-92,33,Club Brugge,137576.0,hans-vanaken,Hans Vanaken,Hans Vanaken,0.75
+Timothy Castagne,Belgium,DF,05-12-95,30,Fulham,262226.0,timothy-castagne,Timothy Castagne,Timothy Castagne,0.75
+Alexis Saelemaekers,Belgium,MF,27-06-99,26,Milan,381950.0,alexis-saelemaekers,Alexis Saelemaekers,Alexis Saelemaekers,0.75
+Nicolas Raskin,Belgium,MF,23-02-01,25,Rangers,422763.0,nicolas-raskin,Nicolas Raskin,Nicolas Raskin,0.79
+Amadou Onana,Belgium,MF,16-08-01,24,Aston Villa,485706.0,amadou-onana,Amadou Onana,Amadou Onana,0.8
+Nathan Ngoy,Belgium,DF,10-06-03,23,Lille,548254.0,nathan-ngoy,Nathan Ngoy,Nathan Ngoy,0.7
+Matias Fernandez-Pardo,Belgium,FW,03-02-05,21,Lille,724129.0,matias-fernandez-pardo,Matias Fernandez-Pardo,Matias Fernandez-Pardo,0.74
+Mohamed El Shenawy,Egypt,GK,18-12-88,37,Al Ahly,134573.0,mohamed-el-shenawy,Mohamed El Shenawy,Mohamed El Shenawy,0.82
+Yasser Ibrahim,Egypt,DF,10-02-93,33,Al Ahly,106256.0,yasser-ibrahim,Yasser Ibrahim,Yasser Ibrahim,0.81
+Mohamed Hany,Egypt,DF,02-02-96,30,Al Ahly,343974.0,mohamed-hany,Mohamed Hany,Mohamed Hany,0.83
+Hossam Abdelmaguid,Egypt,DF,30-04-01,25,Zamalek,737524.0,hossam-abdelmaguid,Hossam Abdelmaguid,Hossam Abdelmaguid,0.8
+Ramy Rabia,Egypt,DF,20-05-93,33,Al Ain,172623.0,ramy-rabia,Ramy Rabia,Ramy Rabia,0.85
+Mohamed Abdelmonem,Egypt,DF,01-02-99,27,Nice,566025.0,mohamed-abdelmonem,Mohamed Abdelmonem,Mohamed Abdelmonem,0.75
+Trézéguet,Egypt,FW,01-10-94,31,Al Ahly,234189.0,trezeguet,Trezeguet,Trezeguet,0.54
+Emam Ashour,Egypt,MF,20-02-98,28,Al Ahly,604008.0,emam-ashour,Emam Ashour,Emam Ashour,0.83
+Hamza Abdelkarim,Egypt,FW,01-01-08,18,Barcelona B,1259085.0,hamza-abdelkarim,Hamza Abdelkarim,Hamza Abdelkarim,0.77
+Mohamed Salah,Egypt,FW,15-06-92,33,Liverpool,148455.0,mohamed-salah,Mohamed Salah,Mohamed Salah,0.73
+Mostafa Ziko,Egypt,MF,27-04-97,29,Pyramids,896616.0,mostafa-ziko,Mostafa Ziko,Mostafa Ziko,0.76
+Haissem Hassan,Egypt,FW,08-02-02,24,Oviedo,620164.0,haissem-hassan,Haissem Hassan,Haissem Hassan,0.76
+Ahmed Fatouh,Egypt,DF,22-03-98,28,Zamalek,465966.0,ahmed-fatouh,Ahmed Fatouh,Ahmed Fatouh,0.79
+Hamdy Fathy,Egypt,MF,29-09-94,31,Al-Wakrah,340303.0,hamdy-fathy,Hamdy Fathy,Hamdy Fathy,0.79
+Karim Hafez,Egypt,DF,12-03-96,30,Pyramids,333004.0,karim-hafez,Karim Hafez,Karim Hafez,0.76
+Mohanad Lasheen,Egypt,MF,29-05-96,30,Pyramids,479682.0,mohanad-lasheen,Mohanad Lasheen,Mohanad Lasheen,0.78
+Nabil Emad,Egypt,MF,06-04-96,30,Al-Najma,479683.0,nabil-dunga,Nabil Dunga,Nabil Dunga,0.56
+Ibrahim Adel,Egypt,FW,23-04-01,25,Nordsjælland,677278.0,ibrahim-adel,Ibrahim Adel,Ibrahim Adel,0.77
+Mahmoud Saber,Egypt,MF,30-07-01,24,ZED,729390.0,mahmoud-saber,Mahmoud Saber,Mahmoud Saber,0.74
+Omar Marmoush,Egypt,FW,07-02-99,27,Manchester City,445939.0,omar-marmoush,Omar Marmoush,Omar Marmoush,0.79
+Tarek Alaa,Egypt,DF,05-01-02,24,ZED,1036412.0,tarek-alaa,Tarek Alaa,Tarek Alaa,0.75
+Zizo,Egypt,FW,10-01-96,30,Al Ahly,320722.0,zizo,Zizo,Zizo,0.7
+Mohamed Alaa,Egypt,GK,01-01-99,27,El Gouna,1307898.0,mohamed-alaa,Mohamed Alaa,Mohamed Alaa,0.79
+Alireza Beiranvand,Iran,GK,21-09-92,33,Tractor,229081.0,alireza-beiranvand,Alireza Beiranvand,Alireza Beiranvand,0.75
+Saleh Hardani,Iran,DF,26-12-98,27,Esteghlal,697155.0,saleh-hardani,Saleh Hardani,Saleh Hardani,0.78
+Ehsan Hajsafi,Iran,DF,25-02-90,36,Sepahan,77547.0,ehsan-hajsafi,Ehsan Hajsafi,Ehsan Hajsafi,0.82
+Milad Mohammadi,Iran,DF,29-09-93,32,Persepolis,333355.0,milad-mohammadi,Milad Mohammadi,Milad Mohammadi,0.75
+Alireza Jahanbakhsh,Iran,MF,11-08-93,32,Dender EH,213268.0,alireza-jahanbakhsh,Alireza Jahanbakhsh,Alireza Jahanbakhsh,0.76
+Mohammad Mohebi,Iran,MF,20-12-98,27,Rostov,603149.0,mohammad-mohebi,Mohammad Mohebi,Mohammad Mohebi,0.76
+Mehdi Taremi,Iran,FW,18-07-92,33,Olympiacos,307058.0,mehdi-taremi,Mehdi Taremi,Mehdi Taremi,0.78
+Mehdi Ghayedi,Iran,FW,05-12-98,27,Al Nasr,478192.0,mehdi-ghayedi,Mehdi Ghayedi,Mehdi Ghayedi,0.73
+Ali Alipour,Iran,FW,11-11-95,30,Persepolis,249360.0,ali-alipour,Ali Alipour,Ali Alipour,0.76
+Payam Niazmand,Iran,GK,06-04-95,31,Persepolis,343044.0,payam-niazmand,Payam Niazmand,Payam Niazmand,0.75
+Hossein Kanaanizadegan,Iran,DF,23-03-94,32,Persepolis,249400.0,hossein-kanaani,Hossein Kanaani,Hossein Kanaani,0.64
+Saman Ghoddos,Iran,MF,06-09-93,32,Kalba,204294.0,saman-ghoddos,Saman Ghoddos,Saman Ghoddos,0.77
+Rouzbeh Cheshmi,Iran,MF,24-07-93,32,Esteghlal,273879.0,roozbeh-cheshmi,Roozbeh Cheshmi,Roozbeh Cheshmi,0.73
+Mahdi Torabi,Iran,MF,10-09-94,31,Tractor,283833.0,mehdi-torabi,Mehdi Torabi,Mehdi Torabi,0.74
+Arya Yousefi,Iran,DF,22-04-02,24,Sepahan,932724.0,arya-yousefi,Arya Yousefi,Arya Yousefi,0.76
+Amirhossein Hosseinzadeh,Iran,FW,30-10-00,25,Tractor,542380.0,amirhossein-hosseinzadeh,Amirhossein Hosseinzadeh,Amirhossein Hosseinzadeh,0.74
+Ali Nemati,Iran,DF,08-02-96,30,Foolad,527092.0,ali-nemati,Ali Nemati,Ali Nemati,0.77
+Mohammad Ghorbani,Iran,MF,07-10-01,24,Al Wahda,856087.0,mohammad-ghorbani,Mohammad Ghorbani,Mohammad Ghorbani,0.77
+Hossein Hosseini,Iran,GK,30-06-92,33,Sepahan,412965.0,hossein-hosseini,Hossein Hosseini,Hossein Hosseini,0.8
+Ramin Rezaeian,Iran,DF,21-03-90,36,Foolad,188312.0,ramin-rezaeian,Ramin Rezaeian,Ramin Rezaeian,0.73
+Dennis Eckert,Iran,FW,09-01-97,29,Standard Liège,249303.0,dennis-eckert-ayensa,Dennis Eckert Ayensa,Dennis Eckert Ayensa,0.64
+Danial Eiri,Iran,DF,26-10-03,22,Malavan,1080301.0,danial-eiri,Danial Eiri,Danial Eiri,0.77
+Amirmohammad Razzaghinia,Iran,MF,11-04-06,20,Esteghlal,1051591.0,amirmohammad-razzaghinia,Amirmohammad Razzaghinia,Amirmohammad Razzaghinia,0.75
+Max Crocombe,New Zealand,GK,12-08-93,32,Millwall,207843.0,max-crocombe,Max Crocombe,Max Crocombe,0.76
+Tim Payne,New Zealand,DF,10-01-94,32,Wellington Phoenix,149901.0,tim-payne,Tim Payne,Tim Payne,0.79
+Francis de Vries,New Zealand,DF,28-11-94,31,Auckland FC,207061.0,francis-de-vries,Francis de Vries,Francis de Vries,0.79
+Tyler Bindon,New Zealand,DF,27-01-05,21,Sheffield United,1007720.0,tyler-bindon,Tyler Bindon,Tyler Bindon,0.79
+Michael Boxall,New Zealand,DF,18-08-88,37,Minnesota United FC,81723.0,michael-boxall,Michael Boxall,Michael Boxall,0.79
+Joe Bell,New Zealand,MF,27-04-99,27,Viking,345700.0,joe-bell,Joe Bell,Joe Bell,0.7
+Logan Rogerson,New Zealand,FW,28-05-98,28,Auckland FC,312317.0,logan-rogerson,Logan Rogerson,Logan Rogerson,0.8
+Marko Stamenić,New Zealand,MF,19-02-02,24,Swansea City,617018.0,marko-stamenic,Marko Stamenić,Marko Stamenić,0.79
+Chris Wood,New Zealand,FW,07-12-91,34,Nottingham Forest,108725.0,chris-wood,Chris Wood,Chris Wood,0.74
+Sarpreet Singh,New Zealand,MF,20-02-99,27,Wellington Phoenix,350357.0,sarpreet-singh,Sarpreet Singh,Sarpreet Singh,0.79
+Elijah Just,New Zealand,MF,01-05-00,26,Motherwell,485672.0,elijah-just,Elijah Just,Elijah Just,0.76
+Alex Paulsen,New Zealand,GK,04-07-02,23,Lechia Gdańsk,617009.0,alex-paulsen,Alex Paulsen,Alex Paulsen,0.8
+Liberato Cacace,New Zealand,DF,27-09-00,25,Wrexham,469211.0,liberato-cacace,Liberato Cacace,Liberato Cacace,0.75
+Alex Rufer,New Zealand,MF,12-06-96,29,Wellington Phoenix,256019.0,alex-rufer,Alex Rufer,Alex Rufer,0.76
+Nando Pijnaker,New Zealand,DF,25-02-99,27,Auckland FC,455425.0,nando-pijnaker,Nando Pijnaker,Nando Pijnaker,0.8
+Finn Surman,New Zealand,DF,23-09-03,22,Portland Timbers,724809.0,finn-surman,Finn Surman,Finn Surman,0.77
+Kosta Barbarouses,New Zealand,FW,19-02-90,36,Western Sydney Wanderers,50200.0,kosta-barbarouses,Kosta Barbarouses,Kosta Barbarouses,0.73
+Ben Waine,New Zealand,FW,11-06-01,25,Port Vale,539502.0,ben-waine,Ben Waine,Ben Waine,0.8
+Ben Old,New Zealand,MF,13-08-02,23,Saint-Étienne,617021.0,ben-old,Ben Old,Ben Old,0.76
+Callum McCowatt,New Zealand,MF,30-04-99,27,Silkeborg,400797.0,callum-mccowatt,Callum McCowatt,Callum McCowatt,0.75
+Jesse Randall,New Zealand,FW,19-08-02,23,Auckland FC,677509.0,jesse-randall,Jesse Randall,Jesse Randall,0.77
+Michael Woud,New Zealand,GK,16-01-99,27,Auckland FC,350347.0,michael-woud,Michael Woud,Michael Woud,0.78
+Ryan Thomas,New Zealand,MF,20-12-94,31,PEC Zwolle,203357.0,ryan-thomas,Ryan Thomas,Ryan Thomas,0.76
+Callan Elliot,New Zealand,DF,07-07-99,26,Auckland FC,482204.0,callan-elliot,Callan Elliot,Callan Elliot,0.82
+Lachlan Bayliss,New Zealand,MF,24-07-02,23,Newcastle Jets,1109358.0,lachlan-bayliss,Lachlan Bayliss,Lachlan Bayliss,0.78
+Tommy Smith,New Zealand,DF,31-03-90,36,Braintree Town,176056.0,tommy-smith,Tommy Smith,Tommy Smith,0.75
+Vozinha,Cape Verde,GK,03-06-86,40,Chaves,242277.0,vozinha,Vozinha,Vozinha,0.79
+Stopira,Cape Verde,DF,20-05-88,38,Torreense,80486.0,stopira,Stopira,Stopira,0.81
+Diney,Cape Verde,DF,17-01-95,31,Al Bataeh,1489102.0,ediney,Ediney,Ediney,0.68
+Pico,Cape Verde,DF,17-06-92,33,Shamrock Rovers,724129.0,matias-fernandez-pardo,Matias Fernandez-Pardo,Matias Fernandez-Pardo,0.17
+Logan Costa,Cape Verde,DF,01-04-01,25,Villarreal,484988.0,logan-costa,Logan Costa,Logan Costa,0.79
+Kevin Pina,Cape Verde,MF,27-01-97,29,Krasnodar,544586.0,kevin-pina,Kevin Pina,Kevin Pina,0.76
+Jovane Cabral,Cape Verde,MF,14-06-98,27,Estrela Amadora,448466.0,jovane-cabral,Jovane Cabral,Jovane Cabral,0.79
+João Paulo,Cape Verde,MF,26-05-98,28,FCSB,211072.0,paulinho,Paulinho,Paulinho,0.39
+Gilson Benchimol,Cape Verde,FW,29-12-01,24,Akron Tolyatti,820252.0,gilson-benchimol,Gilson Benchimol,Gilson Benchimol,0.8
+Jamiro Monteiro,Cape Verde,MF,23-11-93,32,PEC Zwolle,272930.0,jamiro-monteiro,Jamiro Monteiro,Jamiro Monteiro,0.75
+Garry Rodrigues,Cape Verde,MF,27-11-90,35,Apollon Limassol,170895.0,garry-rodrigues,Garry Rodrigues,Garry Rodrigues,0.78
+Márcio Rosa,Cape Verde,GK,23-02-97,29,Montana,398048.0,marcio-rosa,Márcio Rosa,Márcio Rosa,0.8
+Sidny Lopes Cabral,Cape Verde,DF,18-09-02,23,Benfica,611855.0,sidny-lopes-cabral,Sidny Lopes Cabral,Sidny Lopes Cabral,0.77
+Deroy Duarte,Cape Verde,MF,04-07-99,26,Ludogorets Razgrad,432852.0,deroy-duarte,Deroy Duarte,Deroy Duarte,0.76
+Laros Duarte,Cape Verde,MF,28-02-97,29,Puskás Akadémia,258513.0,laros-duarte,Laros Duarte,Laros Duarte,0.77
+Yannick Semedo,Cape Verde,MF,29-12-95,30,Farense,620307.0,yannick-semedo,Yannick Semedo,Yannick Semedo,0.81
+Willy Semedo,Cape Verde,MF,27-04-94,32,Omonia,531450.0,willy-semedo,Willy Semedo,Willy Semedo,0.73
+Telmo Arcanjo,Cape Verde,MF,21-06-01,24,Vitória de Guimarães,791528.0,telmo-arcanjo,Telmo Arcanjo,Telmo Arcanjo,0.77
+Dailon Livramento,Cape Verde,FW,04-05-01,25,Casa Pia,676411.0,dailon-livramento,Dailon Livramento,Dailon Livramento,0.75
+Ryan Mendes,Cape Verde,FW,08-01-90,36,Iğdır,111627.0,ryan-mendes,Ryan Mendes,Ryan Mendes,0.74
+Nuno da Costa,Cape Verde,MF,10-02-91,35,İstanbul Başakşehir,306166.0,nuno-da-costa,Nuno da Costa,Nuno da Costa,0.75
+Steven Moreira,Cape Verde,DF,13-08-94,31,Columbus Crew,203517.0,steven-moreira,Steven Moreira,Steven Moreira,0.77
+CJ dos Santos,Cape Verde,GK,24-08-00,25,San Diego FC,532096.0,cj-dos-santos,CJ dos Santos,CJ dos Santos,0.8
+Wagner Pina,Cape Verde,DF,03-11-02,23,Trabzonspor,1072017.0,wagner-pina,Wagner Pina,Wagner Pina,0.75
+Kelvin Pires,Cape Verde,DF,05-06-00,26,SJK,662119.0,kelvin-pires,Kelvin Pires,Kelvin Pires,0.74
+Hélio Varela,Cape Verde,MF,03-05-02,24,Maccabi Tel Aviv,840836.0,helio-varela,Hélio Varela,Hélio Varela,0.79
+Nawaf Al-Aqidi,Saudi Arabia,GK,10-05-00,26,Al-Nassr,886183.0,nawaf-al-aqidi,Nawaf Al-Aqidi,Nawaf Al-Aqidi,0.81
+Ali Majrashi,Saudi Arabia,DF,02-10-99,26,Al-Ahli,672391.0,ali-majrashi,Ali Majrashi,Ali Majrashi,0.86
+Ali Lajami,Saudi Arabia,DF,24-04-96,30,Al-Hilal,264909.0,ali-lajami,Ali Lajami,Ali Lajami,0.87
+Abdulelah Al-Amri,Saudi Arabia,DF,15-01-97,29,Al-Nassr,509894.0,abdulelah-al-amri,Abdulelah Al-Amri,Abdulelah Al-Amri,0.82
+Hassan Al-Tambakti,Saudi Arabia,DF,09-02-99,27,Al-Hilal,509897.0,hassan-tambakti,Hassan Tambakti,Hassan Tambakti,0.69
+Nasser Al-Dawsari,Saudi Arabia,MF,19-12-98,27,Al-Hilal,509911.0,nasser-al-dawsari,Nasser Al-Dawsari,Nasser Al-Dawsari,0.8
+Musab Al-Juwayr,Saudi Arabia,MF,20-06-03,22,Al-Qadsiah,901181.0,musab-al-juwayr,Musab Al-Juwayr,Musab Al-Juwayr,0.8
+Ayman Yahya,Saudi Arabia,FW,14-05-01,25,Al-Nassr,735815.0,ayman-yahya,Ayman Yahya,Ayman Yahya,0.79
+Firas Al-Buraikan,Saudi Arabia,FW,14-05-00,26,Al-Ahli,631922.0,firas-al-buraikan,Firas Al-Buraikan,Firas Al-Buraikan,0.82
+Salem Al-Dawsari,Saudi Arabia,FW,19-08-91,34,Al-Hilal,195332.0,salem-al-dawsari,Salem Al-Dawsari,Salem Al-Dawsari,0.8
+Saleh Al-Shehri,Saudi Arabia,FW,01-11-93,32,Al-Ittihad,242267.0,saleh-al-shehri,Saleh Al-Shehri,Saleh Al-Shehri,0.8
+Saud Abdulhamid,Saudi Arabia,DF,18-07-99,26,Lens,631927.0,saud-abdulhamid,Saud Abdulhamid,Saud Abdulhamid,0.73
+Nawaf Boushal,Saudi Arabia,DF,16-09-99,26,Al-Nassr,821377.0,nawaf-boushal,Nawaf Boushal,Nawaf Boushal,0.76
+Hassan Kadesh,Saudi Arabia,DF,26-09-92,33,Al-Ittihad,260859.0,hassan-kadesh,Hassan Kadesh,Hassan Kadesh,0.78
+Abdullah Al-Khaibari,Saudi Arabia,MF,16-08-96,29,Al-Nassr,437903.0,abdullah-al-khaibari,Abdullah Al-Khaibari,Abdullah Al-Khaibari,0.81
+Ziyad Al-Johani,Saudi Arabia,MF,11-11-01,24,Al-Ahli,901079.0,ziyad-al-johani,Ziyad Al-Johani,Ziyad Al-Johani,0.84
+Khalid Al-Ghannam,Saudi Arabia,FW,08-11-00,25,Al-Ettifaq,631923.0,khalid-al-ghannam,Khalid Al-Ghannam,Khalid Al-Ghannam,0.79
+Abdullah Al-Hamdan,Saudi Arabia,FW,13-09-99,26,Al-Nassr,68626.0,abdullah-al-hamdan,Abdullah Al-Hamdan,Abdullah Al-Hamdan,0.79
+Sultan Mandash,Saudi Arabia,FW,17-10-94,31,Al-Hilal,210349.0,sultan-mandash,Sultan Mandash,Sultan Mandash,0.75
+Mohammed Al-Owais,Saudi Arabia,GK,10-10-91,34,Al-Ula,262845.0,mohammed-al-owais,Mohammed Al-Owais,Mohammed Al-Owais,0.8
+Ahmed Al-Kassar,Saudi Arabia,GK,08-05-91,35,Al-Qadsiah,177956.0,ahmed-al-kassar,Ahmed Al-Kassar,Ahmed Al-Kassar,0.84
+Mohamed Kanno,Saudi Arabia,MF,22-09-94,31,Al-Hilal,308120.0,mohamed-kanno,Mohamed Kanno,Mohamed Kanno,0.76
+Moteb Al-Harbi,Saudi Arabia,DF,20-02-00,26,Al-Hilal,869509.0,moteb-al-harbi,Moteb Al-Harbi,Moteb Al-Harbi,0.84
+Jehad Thakri,Saudi Arabia,DF,21-07-01,24,Al-Qadsiah,901334.0,jehad-thakri,Jehad Thakri,Jehad Thakri,0.78
+Mohammed Abu Al-Shamat,Saudi Arabia,DF,11-08-02,23,Al-Qadsiah,1181852.0,mohammed-abu-al-shamat,Mohammed Abu Al-Shamat,Mohammed Abu Al-Shamat,0.79
+David Raya,Spain,GK,15-09-95,30,Arsenal,262749.0,david-raya,David Raya,David Raya,0.81
+Marc Pubill,Spain,DF,20-06-03,22,Atlético Madrid,844637.0,marc-pubill,Marc Pubill,Marc Pubill,0.79
+Álex Grimaldo,Spain,DF,20-09-95,30,Bayer Leverkusen,193082.0,alejandro-grimaldo,Alejandro Grimaldo,Alejandro Grimaldo,0.57
+Eric García,Spain,DF,09-01-01,25,Barcelona,466794.0,eric-garcia,Eric García,Eric García,0.82
+Marcos Llorente,Spain,DF,30-01-95,31,Atlético Madrid,282411.0,marcos-llorente,Marcos Llorente,Marcos Llorente,0.8
+Mikel Merino,Spain,MF,22-06-96,29,Arsenal,338424.0,mikel-merino,Mikel Merino,Mikel Merino,0.76
+Ferran Torres,Spain,FW,29-02-00,26,Barcelona,398184.0,ferran-torres,Ferran Torres,Ferran Torres,0.78
+Fabián Ruiz,Spain,MF,03-04-96,30,Paris Saint-Germain,350219.0,fabian-ruiz,Fabián Ruiz,Fabián Ruiz,0.76
+Gavi,Spain,MF,05-08-04,21,Barcelona,646740.0,gavi,Gavi,Gavi,0.75
+Dani Olmo,Spain,FW,07-05-98,28,Barcelona,293385.0,dani-olmo,Dani Olmo,Dani Olmo,0.8
+Yéremy Pino,Spain,FW,20-10-02,23,Crystal Palace,568157.0,yeremy-pino,Yéremy Pino,Yéremy Pino,0.8
+Pedro Porro,Spain,DF,13-09-99,26,Tottenham Hotspur,553875.0,pedro-porro,Pedro Porro,Pedro Porro,0.79
+Joan Garcia,Spain,GK,04-05-01,25,Barcelona,561613.0,joan-garcia,Joan García,Joan García,0.76
+Aymeric Laporte,Spain,DF,27-05-94,32,Athletic Bilbao,176553.0,aymeric-laporte,Aymeric Laporte,Aymeric Laporte,0.86
+Álex Baena,Spain,MF,20-07-01,24,Atlético Madrid,548111.0,alex-baena,Álex Baena,Álex Baena,0.75
+Rodri,Spain,MF,22-06-96,29,Manchester City,357565.0,rodri,Rodri,Rodri,0.76
+Nico Williams,Spain,FW,12-07-02,23,Athletic Bilbao,709187.0,nico-williams,Nico Williams,Nico Williams,0.83
+Martín Zubimendi,Spain,MF,02-02-99,27,Arsenal,423440.0,martin-zubimendi,Martín Zubimendi,Martín Zubimendi,0.8
+Lamine Yamal,Spain,FW,13-07-07,18,Barcelona,937958.0,lamine-yamal,Lamine Yamal,Lamine Yamal,0.79
+Pedri,Spain,MF,25-11-02,23,Barcelona,683840.0,pedri,Pedri,Pedri,0.74
+Mikel Oyarzabal,Spain,FW,21-04-97,29,Real Sociedad,351478.0,mikel-oyarzabal,Mikel Oyarzabal,Mikel Oyarzabal,0.76
+Pau Cubarsí,Spain,DF,22-01-07,19,Barcelona,962110.0,pau-cubarsi,Pau Cubarsí,Pau Cubarsí,0.79
+Unai Simón,Spain,GK,11-06-97,29,Athletic Bilbao,262396.0,unai-simon,Unai Simón,Unai Simón,0.8
+Marc Cucurella,Spain,DF,22-07-98,27,Chelsea,284857.0,marc-cucurella,Marc Cucurella,Marc Cucurella,0.81
+Víctor Muñoz,Spain,FW,13-07-03,22,Osasuna,935231.0,victor-munoz,Víctor Muñoz,Víctor Muñoz,0.76
+Borja Iglesias,Spain,FW,17-01-93,33,Celta Vigo,278359.0,borja-iglesias,Borja Iglesias,Borja Iglesias,0.8
+Sergio Rochet,Uruguay,GK,23-03-93,33,Internacional,264014.0,sergio-rochet,Sergio Rochet,Sergio Rochet,0.79
+José María Giménez,Uruguay,DF,20-01-95,31,Atlético Madrid,250845.0,jose-maria-gimenez,José María Giménez,José María Giménez,0.81
+Sebastián Cáceres,Uruguay,DF,18-08-99,26,América,532389.0,sebastian-caceres,Sebastián Cáceres,Sebastián Cáceres,0.75
+Ronald Araújo,Uruguay,DF,07-03-99,27,Barcelona,480267.0,ronald-araujo,Ronald Araujo,Ronald Araujo,0.76
+Manuel Ugarte,Uruguay,MF,11-04-01,25,Manchester United,476701.0,manuel-ugarte,Manuel Ugarte,Manuel Ugarte,0.82
+Rodrigo Bentancur,Uruguay,MF,25-06-97,28,Tottenham Hotspur,354362.0,rodrigo-bentancur,Rodrigo Bentancur,Rodrigo Bentancur,0.81
+Nicolás de la Cruz,Uruguay,MF,01-06-97,29,Flamengo,397458.0,nicolas-de-la-cruz,Nicolás de la Cruz,Nicolás de la Cruz,0.75
+Federico Valverde,Uruguay,MF,22-07-98,27,Real Madrid,369081.0,federico-valverde,Federico Valverde,Federico Valverde,0.79
+Darwin Núñez,Uruguay,FW,24-06-99,26,Al-Hilal,546543.0,darwin-nunez,Darwin Núñez,Darwin Núñez,0.76
+Giorgian de Arrascaeta,Uruguay,MF,01-06-94,32,Flamengo,248410.0,giorgian-de-arrascaeta,Giorgian de Arrascaeta,Giorgian de Arrascaeta,0.74
+Facundo Pellistri,Uruguay,FW,20-12-01,24,Panathinaikos,676318.0,facundo-pellistri,Facundo Pellistri,Facundo Pellistri,0.76
+Santiago Mele,Uruguay,GK,06-09-97,28,Monterrey,320739.0,santiago-mele,Santiago Mele,Santiago Mele,0.81
+Guillermo Varela,Uruguay,DF,24-03-93,33,Flamengo,188862.0,guillermo-varela,Guillermo Varela,Guillermo Varela,0.75
+Agustín Canobbio,Uruguay,MF,01-10-98,27,Fluminense,457533.0,agustin-canobbio,Agustín Canobbio,Agustín Canobbio,0.75
+Emiliano Martínez,Uruguay,MF,17-08-99,26,Palmeiras,111873.0,emiliano-martinez,Emiliano Martínez,Emiliano Martínez,0.77
+Mathías Olivera,Uruguay,DF,31-10-97,28,Napoli,376514.0,mathias-olivera,Mathías Olivera,Mathías Olivera,0.81
+Matías Viña,Uruguay,DF,09-11-97,28,River Plate,439072.0,matias-vina,Matías Viña,Matías Viña,0.75
+Brian Rodríguez,Uruguay,FW,20-05-00,26,América,465818.0,brian-rodriguez,Brian Rodríguez,Brian Rodríguez,0.78
+Rodrigo Aguirre,Uruguay,FW,01-10-94,31,Tigres UANL,189410.0,rodrigo-aguirre,Rodrigo Aguirre,Rodrigo Aguirre,0.79
+Maximiliano Araújo,Uruguay,MF,15-02-00,26,Sporting CP,572675.0,maxi-araujo,Maxi Araújo,Maxi Araújo,0.56
+Federico Viñas,Uruguay,FW,30-06-98,27,Oviedo,578419.0,federico-vinas,Federico Viñas,Federico Viñas,0.79
+Joaquín Piquerez,Uruguay,MF,24-08-98,27,Palmeiras,496268.0,joaquin-piquerez,Joaquín Piquerez,Joaquín Piquerez,0.77
+Fernando Muslera,Uruguay,GK,16-06-86,39,Estudiantes,58088.0,fernando-muslera,Fernando Muslera,Fernando Muslera,0.79
+Santiago Bueno,Uruguay,DF,09-11-98,27,Wolverhampton Wanderers,438001.0,santiago-bueno,Santiago Bueno,Santiago Bueno,0.75
+Juan Manuel Sanabria,Uruguay,MF,29-03-00,26,Real Salt Lake,446106.0,juan-manuel-sanabria,Juan Manuel Sanabria,Juan Manuel Sanabria,0.81
+Rodrigo Zalazar,Uruguay,MF,12-08-99,26,Braga,606752.0,rodrigo-zalazar,Rodrigo Zalazar,Rodrigo Zalazar,0.79
+Brice Samba,France,GK,25-04-94,32,Rennes,191056.0,brice-samba,Brice Samba,Brice Samba,0.81
+Malo Gusto,France,DF,19-05-03,23,Chelsea,620322.0,malo-gusto,Malo Gusto,Malo Gusto,0.77
+Lucas Digne,France,DF,20-07-93,32,Aston Villa,126664.0,lucas-digne,Lucas Digne,Lucas Digne,0.78
+Dayot Upamecano,France,DF,27-10-98,27,Bayern Munich,344695.0,dayot-upamecano,Dayot Upamecano,Dayot Upamecano,0.79
+Jules Koundé,France,DF,12-11-98,27,Barcelona,411975.0,jules-kounde,Jules Koundé,Jules Koundé,0.79
+Manu Koné,France,MF,17-05-01,25,Roma,624690.0,manu-kone,Manu Koné,Manu Koné,0.79
+Ousmane Dembélé,France,FW,15-05-97,29,Paris Saint-Germain,288230.0,ousmane-dembele,Ousmane Dembélé,Ousmane Dembélé,0.77
+Aurélien Tchouaméni,France,MF,27-01-00,26,Real Madrid,413112.0,aurelien-tchouameni,Aurélien Tchouaméni,Aurélien Tchouaméni,0.8
+Marcus Thuram,France,FW,06-08-97,28,Inter Milan,318528.0,marcus-thuram,Marcus Thuram,Marcus Thuram,0.77
+Kylian Mbappé,France,FW,20-12-98,27,Real Madrid,342229.0,kylian-mbappe,Kylian Mbappé,Kylian Mbappé,0.8
+Michael Olise,France,FW,12-12-01,24,Bayern Munich,566723.0,michael-olise,Michael Olise,Michael Olise,0.79
+Bradley Barcola,France,FW,02-09-02,23,Paris Saint-Germain,708265.0,bradley-barcola,Bradley Barcola,Bradley Barcola,0.75
+N'Golo Kanté,France,MF,29-03-91,35,Fenerbahçe,225083.0,ngolo-kante,N'Golo Kanté,N'Golo Kanté,0.75
+Adrien Rabiot,France,MF,03-04-95,31,Milan,182913.0,adrien-rabiot,Adrien Rabiot,Adrien Rabiot,0.77
+Ibrahima Konaté,France,DF,25-05-99,27,Liverpool,357119.0,ibrahima-konate,Ibrahima Konaté,Ibrahima Konaté,0.77
+Mike Maignan,France,GK,03-07-95,30,Milan,182906.0,mike-maignan,Mike Maignan,Mike Maignan,0.84
+William Saliba,France,DF,24-03-01,25,Arsenal,495666.0,william-saliba,William Saliba,William Saliba,0.81
+Warren Zaïre-Emery,France,MF,08-03-06,20,Paris Saint-Germain,810092.0,warren-zaire-emery,Warren Zaïre-Emery,Warren Zaïre-Emery,0.81
+Théo Hernandez,France,DF,06-10-97,28,Al-Hilal,339808.0,theo-hernandez,Theo Hernández,Theo Hernández,0.63
+Désiré Doué,France,FW,03-06-05,21,Paris Saint-Germain,914562.0,desire-doue,Désiré Doué,Désiré Doué,0.74
+Lucas Hernandez,France,DF,14-02-96,30,Paris Saint-Germain,281963.0,lucas-hernandez,Lucas Hernández,Lucas Hernández,0.76
+Jean-Philippe Mateta,France,FW,28-06-97,28,Crystal Palace,420002.0,jean-philippe-mateta,Jean-Philippe Mateta,Jean-Philippe Mateta,0.74
+Robin Risser,France,GK,02-12-04,21,Lens,743515.0,robin-risser,Robin Risser,Robin Risser,0.74
+Rayan Cherki,France,MF,17-08-03,22,Manchester City,607223.0,rayan-cherki,Rayan Cherki,Rayan Cherki,0.86
+Maghnes Akliouche,France,MF,25-02-02,24,Monaco,745200.0,maghnes-akliouche,Maghnes Akliouche,Maghnes Akliouche,0.78
+Maxence Lacroix,France,DF,06-04-00,26,Crystal Palace,434224.0,maxence-lacroix,Maxence Lacroix,Maxence Lacroix,0.8
+Fahad Talib,Iraq,GK,21-10-94,31,Al-Talaba,377268.0,fahad-talib,Fahad Talib,Fahad Talib,0.85
+Rebin Sulaka,Iraq,DF,12-04-92,34,Port,217073.0,rebin-sulaka,Rebin Sulaka,Rebin Sulaka,0.74
+Hussein Ali,Iraq,DF,01-03-02,24,Pogoń Szczecin,585325.0,hussein-ali,Hussein Ali,Hussein Ali,0.8
+Zaid Tahseen,Iraq,DF,29-01-01,25,Pakhtakor,931147.0,zaid-tahseen,Zaid Tahseen,Zaid Tahseen,0.79
+Akam Hashim,Iraq,DF,16-08-98,27,Al-Zawraa,933541.0,akam-hashem,Akam Hashem,Akam Hashem,0.73
+Manaf Younis,Iraq,DF,16-11-96,29,Al-Shorta,945266.0,manaf-younis,Manaf Younis,Manaf Younis,0.76
+Youssef Amyn,Iraq,MF,21-08-03,22,AEK Larnaca,684307.0,youssef-amyn,Youssef Amyn,Youssef Amyn,0.75
+Ibrahim Bayesh,Iraq,MF,01-05-00,26,Al Dhafra,560957.0,ibrahim-bayesh,Ibrahim Bayesh,Ibrahim Bayesh,0.75
+Ali Al-Hamadi,Iraq,FW,01-03-02,24,Luton Town,610581.0,ali-al-hamadi,Ali Al-Hamadi,Ali Al-Hamadi,0.75
+Mohanad Ali,Iraq,FW,20-06-00,25,Dibba,589646.0,mohanad-ali,Mohanad Ali,Mohanad Ali,0.77
+Ahmed Qasem,Iraq,FW,12-07-03,22,Nashville SC,833817.0,ahmed-qasem,Ahmed Qasem,Ahmed Qasem,0.78
+Jalal Hassan,Iraq,GK,18-05-91,35,Al-Zawraa,206782.0,jalal-hassan,Jalal Hassan,Jalal Hassan,0.84
+Ali Yousif,Iraq,FW,19-01-96,30,Al-Talaba,576265.0,ali-yousif,Ali Yousif,Ali Yousif,0.76
+Zidane Iqbal,Iraq,MF,27-04-03,23,Utrecht,686845.0,zidane-iqbal,Zidane Iqbal,Zidane Iqbal,0.73
+Ahmed Maknzi,Iraq,DF,24-09-01,24,Al-Karma,881506.0,ahmed-maknzi,Ahmed Maknzi,Ahmed Maknzi,0.79
+Amir Al-Ammari,Iraq,MF,27-07-97,28,Cracovia,303766.0,amir-al-ammari,Amir Al-Ammari,Amir Al-Ammari,0.78
+Ali Jasim,Iraq,FW,20-01-04,22,Al-Najma,877672.0,ali-jasim,Ali Jasim,Ali Jasim,0.84
+Kevin Yakob,Iraq,MF,10-10-00,25,AGF,413268.0,kevin-yakob,Kevin Yakob,Kevin Yakob,0.74
+Aimar Sher,Iraq,MF,20-12-02,23,Sarpsborg 08,579294.0,aimar-sher,Aimar Sher,Aimar Sher,0.81
+Marko Farji,Iraq,FW,16-03-04,22,Venezia,663153.0,marko-farji,Marko Farji,Marko Farji,0.73
+Ahmed Basil,Iraq,GK,19-08-96,29,Al-Shorta,560952.0,ahmed-basil-fadhil,Ahmed Basil Fadhil,Ahmed Basil Fadhil,0.6
+Merchas Doski,Iraq,DF,07-12-99,26,Viktoria Plzeň,530527.0,merchas-doski,Merchas Doski,Merchas Doski,0.72
+Zaid Ismail,Iraq,MF,03-01-02,24,Al-Talaba,1132850.0,zaid-ismail,Zaid Ismail,Zaid Ismail,0.76
+Mustafa Saadoon,Iraq,DF,25-05-01,25,Al-Shorta,952341.0,mustafa-saadoon,Mustafa Saadoon,Mustafa Saadoon,0.77
+Frans Putros,Iraq,DF,14-07-93,32,Persib,166460.0,frans-putros,Frans Putros,Frans Putros,0.8
+Ørjan Nyland,Norway,GK,10-09-90,35,Sevilla,73517.0,orjan-nyland,Ørjan Nyland,Ørjan Nyland,0.76
+Morten Thorsby,Norway,MF,05-05-96,30,Cremonese,226524.0,morten-thorsby,Morten Thorsby,Morten Thorsby,0.8
+Kristoffer Ajer,Norway,DF,17-04-98,28,Brentford,328658.0,kristoffer-ajer,Kristoffer Ajer,Kristoffer Ajer,0.77
+Leo Østigård,Norway,DF,28-11-99,26,Genoa,367284.0,leo-ostigard,Leo Østigård,Leo Østigård,0.74
+David Møller Wolfe,Norway,DF,23-04-02,24,Wolverhampton Wanderers,661427.0,david-moller-wolfe,David Møller Wolfe,David Møller Wolfe,0.76
+Patrick Berg,Norway,MF,24-11-97,28,Bodø/Glimt,308439.0,patrick-berg,Patrick Berg,Patrick Berg,0.75
+Alexander Sørloth,Norway,FW,05-12-95,30,Atlético Madrid,238407.0,alexander-sorloth,Alexander Sørloth,Alexander Sørloth,0.74
+Sander Berge,Norway,MF,14-02-98,28,Fulham,333014.0,sander-berge,Sander Berge,Sander Berge,0.73
+Erling Haaland,Norway,FW,21-07-00,25,Manchester City,418560.0,erling-haaland,Erling Haaland,Erling Haaland,0.74
+Martin Ødegaard,Norway,MF,17-12-98,27,Arsenal,316264.0,martin-odegaard,Martin Ødegaard,Martin Ødegaard,0.81
+Jørgen Strand Larsen,Norway,FW,06-02-00,26,Crystal Palace,429983.0,jorgen-strand-larsen,Jørgen Strand Larsen,Jørgen Strand Larsen,0.84
+Sander Tangvik,Norway,GK,29-11-02,23,Hamburger SV,549378.0,sander-tangvik,Sander Tangvik,Sander Tangvik,0.82
+Egil Selvik,Norway,GK,30-07-97,28,Watford,380744.0,egil-selvik,Egil Selvik,Egil Selvik,0.7
+Fredrik Aursnes,Norway,MF,10-12-95,30,Benfica,223367.0,fredrik-aursnes,Fredrik Aursnes,Fredrik Aursnes,0.75
+Fredrik André Bjørkan,Norway,DF,21-08-98,27,Bodø/Glimt,364938.0,fredrik-bjorkan,Fredrik Bjørkan,Fredrik Bjørkan,0.63
+Marcus Holmgren Pedersen,Norway,DF,16-07-00,25,Torino,583404.0,marcus-pedersen,Marcus Pedersen,Marcus Pedersen,0.6
+Torbjørn Heggem,Norway,DF,12-01-99,27,Bologna,464469.0,torbjorn-heggem,Torbjørn Heggem,Torbjørn Heggem,0.75
+Kristian Thorstvedt,Norway,MF,13-03-99,27,Sassuolo,564785.0,kristian-thorstvedt,Kristian Thorstvedt,Kristian Thorstvedt,0.77
+Thelo Aasgaard,Norway,MF,02-05-02,24,Rangers,647384.0,thelo-aasgaard,Thelo Aasgaard,Thelo Aasgaard,0.73
+Antonio Nusa,Norway,MF,17-04-05,21,RB Leipzig,894914.0,antonio-nusa,Antonio Nusa,Antonio Nusa,0.73
+Andreas Schjelderup,Norway,MF,01-06-04,22,Benfica,670103.0,andreas-schjelderup,Andreas Schjelderup,Andreas Schjelderup,0.75
+Oscar Bobb,Norway,MF,12-07-03,22,Fulham,661207.0,oscar-bobb,Oscar Bobb,Oscar Bobb,0.74
+Jens Petter Hauge,Norway,MF,12-10-99,26,Bodø/Glimt,422355.0,jens-petter-hauge,Jens Petter Hauge,Jens Petter Hauge,0.72
+Sondre Langås,Norway,DF,02-02-01,25,Derby County,737837.0,sondre-langas,Sondre Langås,Sondre Langås,0.8
+Henrik Falchener,Norway,DF,08-05-03,23,Viking,743088.0,henrik-falchener,Henrik Falchener,Henrik Falchener,0.78
+Julian Ryerson,Norway,DF,17-11-97,28,Borussia Dortmund,370789.0,julian-ryerson,Julian Ryerson,Julian Ryerson,0.82
+Yehvann Diouf,Senegal,GK,16-11-99,26,Nice,448632.0,yehvann-diouf,Yehvann Diouf,Yehvann Diouf,0.77
+Mamadou Sarr,Senegal,DF,29-08-05,20,Chelsea,910905.0,mamadou-sarr,Mamadou Sarr,Mamadou Sarr,0.76
+Kalidou Koulibaly,Senegal,DF,20-06-91,34,Al-Hilal,93128.0,kalidou-koulibaly,Kalidou Koulibaly,Kalidou Koulibaly,0.84
+Abdoulaye Seck,Senegal,DF,04-06-92,34,Maccabi Haifa,265383.0,abdoulaye-seck,Abdoulaye Seck,Abdoulaye Seck,0.77
+Idrissa Gueye,Senegal,MF,26-09-89,36,Everton,126665.0,idrissa-gueye,Idrissa Gueye,Idrissa Gueye,0.76
+Pathé Ciss,Senegal,MF,16-03-94,32,Rayo Vallecano,525578.0,pathe-ciss,Pathé Ciss,Pathé Ciss,0.77
+Assane Diao,Senegal,FW,07-09-05,20,Como,1061282.0,assane-diao,Assane Diao,Assane Diao,0.74
+Lamine Camara,Senegal,MF,01-01-04,22,Monaco,918969.0,lamine-camara,Lamine Camara,Lamine Camara,0.79
+Bamba Dieng,Senegal,FW,23-03-00,26,Lorient,822458.0,bamba-dieng,Bamba Dieng,Bamba Dieng,0.8
+Sadio Mané,Senegal,FW,10-04-92,34,Al-Nassr,200512.0,sadio-mane,Sadio Mané,Sadio Mané,0.77
+Nicolas Jackson,Senegal,FW,20-06-01,24,Bayern Munich,776890.0,nicolas-jackson,Nicolas Jackson,Nicolas Jackson,0.76
+Cherif Ndiaye,Senegal,FW,23-01-96,30,Samsunspor,480705.0,cherif-ndiaye,Cherif Ndiaye,Cherif Ndiaye,0.73
+Iliman Ndiaye,Senegal,FW,06-03-00,26,Everton,623570.0,iliman-ndiaye,Iliman Ndiaye,Iliman Ndiaye,0.73
+Ismail Jakobs,Senegal,DF,17-08-99,26,Galatasaray,375137.0,ismail-jakobs,Ismail Jakobs,Ismail Jakobs,0.8
+Krépin Diatta,Senegal,DF,25-02-99,27,Monaco,490426.0,krepin-diatta,Krépin Diatta,Krépin Diatta,0.76
+Édouard Mendy,Senegal,GK,01-03-92,34,Al-Ahli,442531.0,edouard-mendy,Edouard Mendy,Edouard Mendy,0.68
+Pape Matar Sarr,Senegal,MF,14-09-02,23,Tottenham Hotspur,568693.0,pape-matar-sarr,Pape Matar Sarr,Pape Matar Sarr,0.79
+Ismaïla Sarr,Senegal,FW,25-02-98,28,Crystal Palace,410225.0,ismaila-sarr,Ismaïla Sarr,Ismaïla Sarr,0.79
+Moussa Niakhaté,Senegal,DF,08-03-96,30,Lyon,291200.0,moussa-niakhate,Moussa Niakhaté,Moussa Niakhaté,0.76
+Ibrahim Mbaye,Senegal,FW,24-01-08,18,Paris Saint-Germain,1185888.0,ibrahim-mbaye,Ibrahim Mbaye,Ibrahim Mbaye,0.79
+Habib Diarra,Senegal,MF,03-01-04,22,Sunderland,876631.0,habib-diarra,Habib Diarra,Habib Diarra,0.78
+Bara Sapoko Ndiaye,Senegal,MF,31-12-07,18,Bayern Munich,1497653.0,bara-sapoko-ndiaye,Bara Sapoko Ndiaye,Bara Sapoko Ndiaye,0.78
+Mory Diaw,Senegal,GK,22-06-93,32,Le Havre,164904.0,mory-diaw,Mory Diaw,Mory Diaw,0.77
+Antoine Mendy,Senegal,DF,27-05-04,22,Nice,891998.0,antoine-mendy,Antoine Mendy,Antoine Mendy,0.81
+El Hadji Malick Diouf,Senegal,DF,29-12-04,21,West Ham United,1111589.0,el-hadji-malick-diouf,El Hadji Malick Diouf,El Hadji Malick Diouf,0.82
+Pape Gueye,Senegal,MF,24-01-99,27,Villarreal,485963.0,pape-gueye,Pape Gueye,Pape Gueye,0.76
+Melvin Mastil,Algeria,GK,19-02-00,26,Stade Nyonnais,534398.0,melvin-mastil,Melvin Mastil,Melvin Mastil,0.77
+Aïssa Mandi,Algeria,DF,22-10-91,34,Lille,80293.0,aissa-mandi,Aïssa Mandi,Aïssa Mandi,0.74
+Achref Abada,Algeria,DF,15-06-99,26,USM Alger,949929.0,achref-abada,Achref Abada,Achref Abada,0.76
+Mohamed Amine Tougai,Algeria,DF,22-01-00,26,Espérance de Tunis,592396.0,mohamed-amine-tougai,Mohamed Amine Tougai,Mohamed Amine Tougai,0.83
+Zineddine Belaïd,Algeria,DF,20-03-99,27,JS Kabylie,625142.0,zineddine-belaid,Zineddine Belaid,Zineddine Belaid,0.73
+Ramiz Zerrouki,Algeria,MF,26-05-98,28,Twente,416660.0,ramiz-zerrouki,Ramiz Zerrouki,Ramiz Zerrouki,0.73
+Riyad Mahrez,Algeria,FW,21-02-91,35,Al-Ahli,171424.0,riyad-mahrez,Riyad Mahrez,Riyad Mahrez,0.79
+Houssem Aouar,Algeria,MF,30-06-98,27,Al-Ittihad,395693.0,houssem-aouar,Houssem Aouar,Houssem Aouar,0.75
+Amine Gouiri,Algeria,FW,16-02-00,26,Marseille,418659.0,amine-gouiri,Amine Gouiri,Amine Gouiri,0.79
+Farès Chaïbi,Algeria,MF,28-11-02,23,Eintracht Frankfurt,855015.0,fares-chaibi,Farès Chaïbi,Farès Chaïbi,0.78
+Anis Hadj Moussa,Algeria,FW,11-02-02,24,Feyenoord,917911.0,anis-hadj-moussa,Anis Hadj Moussa,Anis Hadj Moussa,0.75
+Nadhir Benbouali,Algeria,FW,17-04-00,26,Győri ETO,840254.0,nadhir-benbouali,Nadhir Benbouali,Nadhir Benbouali,0.75
+Jaouen Hadjam,Algeria,DF,26-03-03,23,Young Boys,750903.0,jaouen-hadjam,Jaouen Hadjam,Jaouen Hadjam,0.8
+Hicham Boudaoui,Algeria,MF,23-09-99,26,Nice,560593.0,hicham-boudaoui,Hicham Boudaoui,Hicham Boudaoui,0.76
+Rayan Aït-Nouri,Algeria,DF,06-06-01,25,Manchester City,578391.0,rayan-ait-nouri,Rayan Aït-Nouri,Rayan Aït-Nouri,0.8
+Oussama Benbot,Algeria,GK,11-10-94,31,USM Alger,437982.0,oussama-benbout,Oussama Benbout,Oussama Benbout,0.8
+Rafik Belghali,Algeria,DF,07-06-02,24,Hellas Verona,864306.0,rafik-belghali,Rafik Belghali,Rafik Belghali,0.77
+Mohamed Amoura,Algeria,FW,09-05-00,26,VfL Wolfsburg,746910.0,mohamed-amoura,Mohamed Amoura,Mohamed Amoura,0.79
+Nabil Bentaleb,Algeria,MF,24-11-94,31,Lille,245537.0,nabil-bentaleb,Nabil Bentaleb,Nabil Bentaleb,0.83
+Adil Boulbina,Algeria,FW,02-05-03,23,Al-Duhail,748443.0,adil-boulbina,Adil Boulbina,Adil Boulbina,0.81
+Ramy Bensebaini,Algeria,DF,16-04-95,31,Borussia Dortmund,284732.0,ramy-bensebaini,Ramy Bensebaini,Ramy Bensebaini,0.77
+Ibrahim Maza,Algeria,MF,24-11-05,20,Bayer Leverkusen,905011.0,ibrahim-maza,Ibrahim Maza,Ibrahim Maza,0.76
+Luca Zidane,Algeria,GK,13-05-98,28,Granada,283489.0,luca-zidane,Luca Zidane,Luca Zidane,0.77
+Farès Ghedjemis,Algeria,FW,06-09-02,23,Frosinone,888738.0,fares-ghedjemis,Farès Ghedjemis,Farès Ghedjemis,0.8
+Samir Chergui,Algeria,DF,06-02-99,27,Paris FC,668167.0,samir-chergui,Samir Chergui,Samir Chergui,0.79
+Juan Musso,Argentina,GK,06-05-94,32,Atlético Madrid,242359.0,juan-musso,Juan Musso,Juan Musso,0.77
+Marcos Senesi,Argentina,DF,10-05-97,29,Bournemouth,469781.0,marcos-senesi,Marcos Senesi,Marcos Senesi,0.77
+Nicolás Tagliafico,Argentina,DF,31-08-92,33,Lyon,131225.0,nicolas-tagliafico,Nicolás Tagliafico,Nicolás Tagliafico,0.75
+Gonzalo Montiel,Argentina,DF,01-01-97,29,River Plate,402733.0,gonzalo-montiel,Gonzalo Montiel,Gonzalo Montiel,0.77
+Leandro Paredes,Argentina,MF,29-06-94,31,Boca Juniors,166237.0,leandro-paredes,Leandro Paredes,Leandro Paredes,0.79
+Lisandro Martínez,Argentina,DF,18-01-98,28,Manchester United,480762.0,lisandro-martinez,Lisandro Martínez,Lisandro Martínez,0.77
+Rodrigo De Paul,Argentina,MF,24-05-94,32,Inter Miami CF,255901.0,rodrigo-de-paul,Rodrigo De Paul,Rodrigo De Paul,0.78
+Valentín Barco,Argentina,MF,23-07-04,21,Strasbourg,849410.0,valentin-barco,Valentín Barco,Valentín Barco,0.77
+Julián Alvarez,Argentina,FW,31-01-00,26,Atlético Madrid,576024.0,julian-alvarez,Julián Alvarez,Julián Alvarez,0.78
+Lionel Messi,Argentina,FW,24-06-87,38,Inter Miami CF,28003.0,lionel-messi,Lionel Messi,Lionel Messi,0.84
+Giovani Lo Celso,Argentina,MF,09-04-96,30,Real Betis,348795.0,giovani-lo-celso,Giovani Lo Celso,Giovani Lo Celso,0.77
+Gerónimo Rulli,Argentina,GK,20-05-92,34,Marseille,229604.0,geronimo-rulli,Gerónimo Rulli,Gerónimo Rulli,0.8
+Cristian Romero,Argentina,DF,27-04-98,28,Tottenham Hotspur,355915.0,cristian-romero,Cristian Romero,Cristian Romero,0.77
+Exequiel Palacios,Argentina,MF,05-10-98,27,Bayer Leverkusen,401578.0,exequiel-palacios,Exequiel Palacios,Exequiel Palacios,0.75
+Nicolás González,Argentina,MF,06-04-98,28,Atlético Madrid,466805.0,nico-gonzalez,Nico González,Nico González,0.71
+Thiago Almada,Argentina,FW,26-04-01,25,Atlético Madrid,576028.0,thiago-almada,Thiago Almada,Thiago Almada,0.83
+Giuliano Simeone,Argentina,FW,18-12-02,23,Atlético Madrid,742201.0,giuliano-simeone,Giuliano Simeone,Giuliano Simeone,0.78
+Nico Paz,Argentina,FW,08-09-04,21,Como,948294.0,nico-paz,Nico Paz,Nico Paz,0.8
+Nicolás Otamendi,Argentina,DF,12-02-88,38,Benfica,54781.0,nicolas-otamendi,Nicolás Otamendi,Nicolás Otamendi,0.78
+Alexis Mac Allister,Argentina,MF,24-12-98,27,Liverpool,534033.0,alexis-mac-allister,Alexis Mac Allister,Alexis Mac Allister,0.79
+José Manuel López,Argentina,FW,06-12-00,25,Palmeiras,627277.0,jose-manuel,José Manuel,José Manuel,0.61
+Lautaro Martínez,Argentina,FW,22-08-97,28,Inter Milan,406625.0,lautaro-martinez,Lautaro Martínez,Lautaro Martínez,0.83
+Emiliano Martínez,Argentina,GK,02-09-92,33,Aston Villa,111873.0,emiliano-martinez,Emiliano Martínez,Emiliano Martínez,0.76
+Enzo Fernández,Argentina,MF,17-01-01,25,Chelsea,648195.0,enzo-fernandez,Enzo Fernández,Enzo Fernández,0.76
+Facundo Medina,Argentina,DF,28-05-99,27,Marseille,474800.0,facundo-medina,Facundo Medina,Facundo Medina,0.75
+Nahuel Molina,Argentina,DF,06-04-98,28,Atlético Madrid,424042.0,nahuel-molina,Nahuel Molina,Nahuel Molina,0.81
+Alexander Schlager,Austria,GK,01-02-96,30,Red Bull Salzburg,186374.0,alexander-schlager,Alexander Schlager,Alexander Schlager,0.79
+David Affengruber,Austria,DF,19-03-01,25,Elche,452483.0,david-affengruber,David Affengruber,David Affengruber,0.75
+Kevin Danso,Austria,DF,19-09-98,27,Tottenham Hotspur,263236.0,kevin-danso,Kevin Danso,Kevin Danso,0.72
+Xaver Schlager,Austria,MF,28-09-97,28,RB Leipzig,223979.0,xaver-schlager,Xaver Schlager,Xaver Schlager,0.8
+Stefan Posch,Austria,DF,14-05-97,29,Mainz 05,223974.0,stefan-posch,Stefan Posch,Stefan Posch,0.79
+Nicolas Seiwald,Austria,MF,04-05-01,25,RB Leipzig,404950.0,nicolas-seiwald,Nicolas Seiwald,Nicolas Seiwald,0.77
+Marko Arnautović,Austria,FW,19-04-89,37,Red Star Belgrade,41384.0,marko-arnautovic,Marko Arnautovic,Marko Arnautovic,0.75
+David Alaba,Austria,DF,24-06-92,33,Real Madrid,59016.0,david-alaba,David Alaba,David Alaba,0.78
+Marcel Sabitzer,Austria,MF,17-03-94,32,Borussia Dortmund,106987.0,marcel-sabitzer,Marcel Sabitzer,Marcel Sabitzer,0.74
+Florian Grillitsch,Austria,MF,07-08-95,30,Braga,195736.0,florian-grillitsch,Florian Grillitsch,Florian Grillitsch,0.78
+Michael Gregoritsch,Austria,FW,18-04-94,32,FC Augsburg,120205.0,michael-gregoritsch,Michael Gregoritsch,Michael Gregoritsch,0.78
+Florian Wiegele,Austria,GK,21-03-01,25,Viktoria Plzeň,393999.0,florian-wiegele,Florian Wiegele,Florian Wiegele,0.84
+Patrick Pentz,Austria,GK,02-01-97,29,Brøndby,223972.0,patrick-pentz,Patrick Pentz,Patrick Pentz,0.76
+Saša Kalajdžić,Austria,FW,07-07-97,28,LASK,369567.0,sasa-kalajdzic,Sasa Kalajdzic,Sasa Kalajdzic,0.62
+Philipp Lienhart,Austria,DF,11-07-96,29,SC Freiburg,225657.0,philipp-lienhart,Philipp Lienhart,Philipp Lienhart,0.74
+Phillipp Mwene,Austria,DF,29-01-94,32,Mainz 05,127573.0,phillipp-mwene,Phillipp Mwene,Phillipp Mwene,0.75
+Carney Chukwuemeka,Austria,MF,20-10-03,22,Borussia Dortmund,659459.0,carney-chukwuemeka,Carney Chukwuemeka,Carney Chukwuemeka,0.75
+Romano Schmid,Austria,MF,27-01-00,26,Werder Bremen,346853.0,romano-schmid,Romano Schmid,Romano Schmid,0.75
+Dejan Ljubičić,Austria,MF,08-10-97,28,Schalke 04,287188.0,dejan-ljubicic,Dejan Ljubicic,Dejan Ljubicic,0.62
+Konrad Laimer,Austria,MF,27-05-97,29,Bayern Munich,223967.0,konrad-laimer,Konrad Laimer,Konrad Laimer,0.77
+Patrick Wimmer,Austria,FW,30-05-01,25,VfL Wolfsburg,533295.0,patrick-wimmer,Patrick Wimmer,Patrick Wimmer,0.77
+Alexander Prass,Austria,MF,26-05-01,25,TSG Hoffenheim,434116.0,alexander-prass,Alexander Prass,Alexander Prass,0.72
+Marco Friedl,Austria,DF,16-03-98,28,Werder Bremen,156990.0,marco-friedl,Marco Friedl,Marco Friedl,0.75
+Paul Wanner,Austria,MF,23-12-05,20,PSV Eindhoven,900909.0,paul-wanner,Paul Wanner,Paul Wanner,0.77
+Michael Svoboda,Austria,DF,15-10-98,27,Venezia,438961.0,michael-svoboda,Michael Svoboda,Michael Svoboda,0.75
+Alessandro Schöpf,Austria,MF,07-02-94,32,Wolfsberger AC,118397.0,alessandro-schopf,Alessandro Schöpf,Alessandro Schöpf,0.74
+Yazeed Abulaila,Jordan,GK,08-01-93,33,Al-Hussein,261850.0,yazeed-abulaila,Yazeed Abulaila,Yazeed Abulaila,0.77
+Mohammad Abu Hashish,Jordan,DF,09-05-95,31,Al-Karma,895249.0,mohammad-abu-hasheesh,Mohammad Abu Hasheesh,Mohammad Abu Hasheesh,0.71
+Abdallah Nasib,Jordan,DF,25-02-94,32,Al-Zawraa,882197.0,abdallah-nasib,Abdallah Nasib,Abdallah Nasib,0.8
+Husam Abu Dahab,Jordan,DF,13-05-00,26,Al-Faisaly,895291.0,husam-abu-dahab,Husam Abu Dahab,Husam Abu Dahab,0.75
+Yazan Al-Arab,Jordan,DF,31-01-96,30,FC Seoul,539961.0,yazan-al-arab,Yazan Al-Arab,Yazan Al-Arab,0.76
+Amer Jamous,Jordan,MF,03-07-02,23,Al-Zawraa,744040.0,amer-jamous,Amer Jamous,Amer Jamous,0.76
+Mohammad Abu Zrayq,Jordan,FW,30-12-97,28,Raja Casablanca,677986.0,mohammad-abu-zrayq,Mohammad Abu Zrayq,Mohammad Abu Zrayq,0.74
+Noor Al-Rawabdeh,Jordan,MF,24-02-97,29,Selangor,561485.0,noor-al-rawabdeh,Noor Al-Rawabdeh,Noor Al-Rawabdeh,0.77
+Ali Olwan,Jordan,FW,26-03-00,26,Al-Sailiya,664057.0,ali-olwan,Ali Olwan,Ali Olwan,0.79
+Mahmoud Al-Mardi,Jordan,FW,06-10-93,32,Al-Hussein,401086.0,mahmoud-al-mardi,Mahmoud Al-Mardi,Mahmoud Al-Mardi,0.79
+Rajaei Ayed,Jordan,MF,25-07-93,32,Al-Hussein,261842.0,rajaei-ayed,Rajaei Ayed,Rajaei Ayed,0.79
+Ibrahim Sadeh,Jordan,MF,27-04-00,26,Al-Karma,709974.0,ibrahim-saadeh,Ibrahim Saadeh,Ibrahim Saadeh,0.76
+Mo Abualnadi,Jordan,DF,08-02-01,25,Selangor,658052.0,mohammad-abualnadi,Mohammad Abualnadi,Mohammad Abualnadi,0.61
+Salim Obaid,Jordan,DF,17-01-92,34,Al-Hussein,217929.0,ali-salim-al-nahar,Ali Salim Al-Nahar,Ali Salim Al-Nahar,0.42
+Mohammad Taha,Jordan,MF,13-07-05,20,Al-Hussein,1078444.0,mohammad-taha,Mohammad Taha,Mohammad Taha,0.75
+Mohannad Abu Taha,Jordan,MF,02-02-03,23,Al-Quwa Al-Jawiya,883111.0,mohannad-abu-taha,Mohannad Abu Taha,Mohannad Abu Taha,0.81
+Nizar Al-Rashdan,Jordan,MF,23-03-99,27,Qatar SC,734751.0,nizar-al-rashdan,Nizar Al-Rashdan,Nizar Al-Rashdan,0.8
+Abdallah Al-Fakhouri,Jordan,GK,22-01-00,26,Al-Wehdat,658805.0,abdallah-al-fakhouri,Abdallah Al-Fakhouri,Abdallah Al-Fakhouri,0.78
+Ali Azaizeh,Jordan,FW,13-04-04,22,Al-Shabab,1059056.0,ali-azaizeh,Ali Azaizeh,Ali Azaizeh,0.79
+Mohammad Al-Dawoud,Jordan,MF,12-04-92,34,Al-Wehdat,310801.0,mohammad-al-dawoud,Mohammad Al-Dawoud,Mohammad Al-Dawoud,0.81
+Anas Badawi,Jordan,DF,13-09-97,28,Al-Faisaly,1378902.0,anas-badawi,Anas Badawi,Anas Badawi,0.79
+David Ospina,Colombia,GK,31-08-88,37,Atlético Nacional,73396.0,david-ospina,David Ospina,David Ospina,0.8
+Daniel Muñoz,Colombia,DF,26-05-96,30,Crystal Palace,493003.0,daniel-munoz,Daniel Muñoz,Daniel Muñoz,0.77
+Jhon Lucumí,Colombia,DF,26-06-98,27,Bologna,413565.0,jhon-lucumi,Jhon Lucumí,Jhon Lucumí,0.77
+Santiago Arias,Colombia,DF,13-01-92,34,Independiente,120443.0,santiago-arias,Santiago Arias,Santiago Arias,0.74
+Kevin Castaño,Colombia,MF,29-09-00,25,River Plate,857948.0,kevin-castano,Kevin Castaño,Kevin Castaño,0.8
+Richard Ríos,Colombia,MF,02-06-00,26,Benfica,735573.0,richard-rios,Richard Ríos,Richard Ríos,0.79
+Luis Díaz,Colombia,FW,13-01-97,29,Bayern Munich,480692.0,luis-diaz,Luis Díaz,Luis Díaz,0.73
+Jorge Carrascal,Colombia,MF,25-05-98,28,Flamengo,354145.0,jorge-carrascal,Jorge Carrascal,Jorge Carrascal,0.73
+Jhon Córdoba,Colombia,FW,11-05-93,33,Krasnodar,185245.0,jhon-cordoba,Jhon Córdoba,Jhon Córdoba,0.76
+James Rodríguez,Colombia,MF,12-07-91,34,Minnesota United FC,88103.0,james-rodriguez,James Rodríguez,James Rodríguez,0.81
+Jhon Arias,Colombia,MF,21-09-97,28,Palmeiras,588989.0,jhon-arias,Jhon Arias,Jhon Arias,0.83
+Camilo Vargas,Colombia,GK,09-03-89,37,Atlas,74113.0,camilo-vargas,Camilo Vargas,Camilo Vargas,0.83
+Yerry Mina,Colombia,DF,23-09-94,31,Cagliari,289446.0,yerry-mina,Yerry Mina,Yerry Mina,0.73
+Gustavo Puerta,Colombia,DF,23-07-03,22,Racing Santander,936981.0,gustavo-puerta,Gustavo Puerta,Gustavo Puerta,0.82
+Juan Portilla,Colombia,MF,12-09-98,27,Athletico Paranaense,585747.0,juan-portilla,Juan Portilla,Juan Portilla,0.77
+Jefferson Lerma,Colombia,MF,25-10-94,31,Crystal Palace,262980.0,jefferson-lerma,Jefferson Lerma,Jefferson Lerma,0.76
+Johan Mojica,Colombia,DF,21-08-92,33,Mallorca,262939.0,johan-mojica,Johan Mojica,Johan Mojica,0.82
+Willer Ditta,Colombia,DF,23-01-98,28,Cruz Azul,609255.0,willer-ditta,Willer Ditta,Willer Ditta,0.79
+Cucho Hernández,Colombia,FW,20-04-99,27,Real Betis,459463.0,cucho-hernandez,Cucho Hernández,Cucho Hernández,0.75
+Juan Fernando Quintero,Colombia,MF,18-01-93,33,River Plate,122582.0,juan-fernando-quintero,Juan Fernando Quintero,Juan Fernando Quintero,0.79
+Jaminton Campaz,Colombia,FW,24-05-00,26,Rosario Central,491553.0,jaminton-campaz,Jáminton Campaz,Jáminton Campaz,0.73
+Deiver Machado,Colombia,DF,02-09-93,32,Nantes,332560.0,deiver-machado,Deiver Machado,Deiver Machado,0.73
+Davinson Sánchez,Colombia,DF,12-06-96,29,Galatasaray,341429.0,davinson-sanchez,Davinson Sánchez,Davinson Sánchez,0.74
+Álvaro Montero,Colombia,GK,29-03-95,31,Vélez Sarsfield,292985.0,alvaro-montero,Álvaro Montero,Álvaro Montero,0.78
+Luis Suárez,Colombia,FW,02-12-97,28,Sporting CP,44352.0,luis-suarez,Luis Suárez,Luis Suárez,0.75
+Andrés Gómez,Colombia,FW,12-09-02,23,Vasco da Gama,957461.0,andres-gomez,Andrés Gómez,Andrés Gómez,0.82
+Lionel Mpasi,DR Congo,GK,01-08-94,31,Le Havre,164915.0,lionel-mpasi-nzau,Lionel Mpasi-Nzau,Lionel Mpasi-Nzau,0.68
+Aaron Wan-Bissaka,DR Congo,DF,26-11-97,28,West Ham United,477758.0,aaron-wan-bissaka,Aaron Wan-Bissaka,Aaron Wan-Bissaka,0.76
+Steve Kapuadi,DR Congo,DF,30-04-98,28,Widzew Łódź,679709.0,steve-kapuadi,Steve Kapuadi,Steve Kapuadi,0.72
+Axel Tuanzebe,DR Congo,DF,14-11-97,28,Burnley,342046.0,axel-tuanzebe,Axel Tuanzebe,Axel Tuanzebe,0.76
+Dylan Batubinsika,DR Congo,DF,15-02-96,30,AEL,289432.0,dylan-batubinsika,Dylan Batubinsika,Dylan Batubinsika,0.73
+Ngal'ayel Mukau,DR Congo,MF,03-11-04,21,Lille,1016015.0,ngalayel-mukau,Ngal'ayel Mukau,Ngal'ayel Mukau,0.76
+Nathanaël Mbuku,DR Congo,MF,16-03-02,24,Montpellier,557614.0,nathanael-mbuku,Nathanaël Mbuku,Nathanaël Mbuku,0.72
+Samuel Moutoussamy,DR Congo,MF,12-08-96,29,Atromitos,353403.0,samuel-moutoussamy,Samuel Moutoussamy,Samuel Moutoussamy,0.81
+Brian Cipenga,DR Congo,FW,11-03-98,28,Castellón,700565.0,brian-cipenga,Brian Cipenga,Brian Cipenga,0.75
+Théo Bongonda,DR Congo,MF,20-11-95,30,Spartak Moscow,280701.0,theo-bongonda,Théo Bongonda,Théo Bongonda,0.72
+Gaël Kakuta,DR Congo,FW,21-06-91,34,AEL,74297.0,gael-kakuta,Gaël Kakuta,Gaël Kakuta,0.79
+Joris Kayembe,DR Congo,DF,08-08-94,31,Genk,129586.0,joris-kayembe,Joris Kayembe,Joris Kayembe,0.74
+Meschak Elia,DR Congo,FW,06-08-97,28,Alanyaspor,423678.0,meschack-elia,Meschack Elia,Meschack Elia,0.75
+Noah Sadiki,DR Congo,MF,17-12-04,21,Sunderland,727089.0,noah-sadiki,Noah Sadiki,Noah Sadiki,0.76
+Aaron Tshibola,DR Congo,MF,02-01-95,31,Kilmarnock,243633.0,aaron-tshibola,Aaron Tshibola,Aaron Tshibola,0.8
+Timothy Fayulu,DR Congo,GK,24-07-99,26,Noah,541420.0,timothy-fayulu,Timothy Fayulu,Timothy Fayulu,0.77
+Cédric Bakambu,DR Congo,FW,11-04-91,35,Real Betis,127048.0,cedric-bakambu,Cédric Bakambu,Cédric Bakambu,0.77
+Charles Pickel,DR Congo,MF,15-05-97,29,Espanyol,243879.0,charles-pickel,Charles Pickel,Charles Pickel,0.81
+Fiston Mayele,DR Congo,FW,24-06-94,31,Pyramids,727157.0,fiston-mayele,Fiston Mayele,Fiston Mayele,0.73
+Yoane Wissa,DR Congo,FW,03-09-96,29,Newcastle United,388165.0,yoane-wissa,Yoane Wissa,Yoane Wissa,0.79
+Matthieu Epolo,DR Congo,GK,15-01-05,21,Standard Liège,680218.0,matthieu-epolo,Matthieu Epolo,Matthieu Epolo,0.76
+Chancel Mbemba,DR Congo,DF,08-08-94,31,Lille,203348.0,chancel-mbemba,Chancel Mbemba,Chancel Mbemba,0.76
+Simon Banza,DR Congo,FW,13-08-96,29,Al Jazira,344869.0,simon-banza,Simon Banza,Simon Banza,0.76
+Gédéon Kalulu,DR Congo,DF,29-08-97,28,Aris Limassol,395685.0,gedeon-kalulu,Gédéon Kalulu,Gédéon Kalulu,0.77
+Edo Kayembe,DR Congo,MF,03-06-98,28,Watford,486477.0,edo-kayembe,Edo Kayembe,Edo Kayembe,0.73
+Arthur Masuaku,DR Congo,DF,07-11-93,32,Lens,181380.0,arthur-masuaku,Arthur Masuaku,Arthur Masuaku,0.73
+Diogo Costa,Portugal,GK,19-09-99,26,Porto,357153.0,diogo-costa,Diogo Costa,Diogo Costa,0.77
+Nélson Semedo,Portugal,DF,16-11-93,32,Fenerbahçe,231572.0,nelson-semedo,Nélson Semedo,Nélson Semedo,0.75
+Rúben Dias,Portugal,DF,14-05-97,29,Manchester City,258004.0,ruben-dias,Rúben Dias,Rúben Dias,0.75
+Tomás Araújo,Portugal,DF,16-05-02,24,Benfica,504087.0,tomas-araujo,Tomás Araújo,Tomás Araújo,0.73
+Diogo Dalot,Portugal,DF,18-03-99,27,Manchester United,357147.0,diogo-dalot,Diogo Dalot,Diogo Dalot,0.74
+Matheus Nunes,Portugal,MF,27-08-98,27,Manchester City,601883.0,matheus-nunes,Matheus Nunes,Matheus Nunes,0.83
+Cristiano Ronaldo,Portugal,FW,05-02-85,41,Al-Nassr,8198.0,cristiano-ronaldo,Cristiano Ronaldo,Cristiano Ronaldo,0.75
+Bruno Fernandes,Portugal,MF,08-09-94,31,Manchester United,240306.0,bruno-fernandes,Bruno Fernandes,Bruno Fernandes,0.77
+Gonçalo Ramos,Portugal,FW,20-06-01,24,Paris Saint-Germain,550550.0,goncalo-ramos,Gonçalo Ramos,Gonçalo Ramos,0.76
+Bernardo Silva,Portugal,MF,10-08-94,31,Manchester City,241641.0,bernardo-silva,Bernardo Silva,Bernardo Silva,0.78
+João Félix,Portugal,FW,10-11-99,26,Al-Nassr,462250.0,joao-felix,João Félix,João Félix,0.73
+José Sá,Portugal,GK,17-01-93,33,Wolverhampton Wanderers,137457.0,jose-santamaria,José Santamaría,José Santamaría,0.46
+Renato Veiga,Portugal,DF,29-07-03,22,Villarreal,805714.0,renato-veiga,Renato Veiga,Renato Veiga,0.78
+Gonçalo Inácio,Portugal,DF,25-08-01,24,Sporting CP,549006.0,goncalo-inacio,Gonçalo Inácio,Gonçalo Inácio,0.8
+João Neves,Portugal,MF,27-09-04,21,Paris Saint-Germain,670681.0,joao-neves,João Neves,João Neves,0.72
+Francisco Trincão,Portugal,FW,29-12-99,26,Sporting CP,412669.0,francisco-trincao,Francisco Trincão,Francisco Trincão,0.83
+Rafael Leão,Portugal,FW,10-06-99,27,Milan,357164.0,rafael-leao,Rafael Leão,Rafael Leão,0.74
+Pedro Neto,Portugal,FW,09-03-00,26,Chelsea,487465.0,pedro-neto,Pedro Neto,Pedro Neto,0.77
+Gonçalo Guedes,Portugal,FW,29-11-96,29,Real Sociedad,225122.0,goncalo-guedes,Gonçalo Guedes,Gonçalo Guedes,0.81
+João Cancelo,Portugal,DF,27-05-94,32,Barcelona,182712.0,joao-cancelo,João Cancelo,João Cancelo,0.84
+Rúben Neves,Portugal,MF,13-03-97,29,Al-Hilal,225161.0,ruben-neves,Rúben Neves,Rúben Neves,0.7
+Rui Silva,Portugal,GK,07-02-94,32,Sporting CP,234811.0,rui-silva,Rui Silva,Rui Silva,0.76
+Vitinha,Portugal,MF,13-02-00,26,Paris Saint-Germain,487469.0,vitinha,Vitinha,Vitinha,0.79
+Samú Costa,Portugal,DF,27-11-00,25,Mallorca,657430.0,samu-costa,Samú Costa,Samú Costa,0.77
+Nuno Mendes,Portugal,DF,19-06-02,23,Paris Saint-Germain,616341.0,nuno-mendes,Nuno Mendes,Nuno Mendes,0.72
+Francisco Conceição,Portugal,FW,14-12-02,23,Juventus,487474.0,francisco-conceicao,Francisco Conceição,Francisco Conceição,0.72
+Utkir Yusupov,Uzbekistan,GK,04-01-91,35,Navbahor Namangan,311958.0,utkir-yusupov,Utkir Yusupov,Utkir Yusupov,0.74
+Abdukodir Khusanov,Uzbekistan,DF,29-02-04,22,Manchester City,763079.0,abdukodir-khusanov,Abdukodir Khusanov,Abdukodir Khusanov,0.74
+Farrukh Sayfiev,Uzbekistan,DF,17-01-91,35,Neftchi Fergana,212499.0,farrukh-sayfiev,Farrukh Sayfiev,Farrukh Sayfiev,0.72
+Rustam Ashurmatov,Uzbekistan,DF,07-07-96,29,Esteghlal,288883.0,rustam-ashurmatov,Rustam Ashurmatov,Rustam Ashurmatov,0.79
+Akmal Mozgovoy,Uzbekistan,MF,02-04-99,27,Pakhtakor,562022.0,akmal-mozgovoy,Akmal Mozgovoy,Akmal Mozgovoy,0.8
+Otabek Shukurov,Uzbekistan,MF,22-06-96,29,Baniyas,294525.0,otabek-shukurov,Otabek Shukurov,Otabek Shukurov,0.75
+Jamshid Iskanderov,Uzbekistan,MF,16-10-93,32,Neftchi Fergana,260857.0,jamshid-iskanderov,Jamshid Iskanderov,Jamshid Iskanderov,0.79
+Ruslanbek Jiyanov,Uzbekistan,MF,05-06-01,25,Navbahor Namangan,754040.0,ruslanbek-jiyanov,Ruslanbek Jiyanov,Ruslanbek Jiyanov,0.79
+Oston Urunov,Uzbekistan,MF,19-12-00,25,Persepolis,492556.0,oston-urunov,Oston Urunov,Oston Urunov,0.75
+Sherzod Nasrullaev,Uzbekistan,DF,23-07-98,27,Nasaf,608537.0,sherzod-nasrullaev,Sherzod Nasrullaev,Sherzod Nasrullaev,0.8
+Eldor Shomurodov,Uzbekistan,FW,29-06-95,30,İstanbul Başakşehir,358166.0,eldor-shomurodov,Eldor Shomurodov,Eldor Shomurodov,0.75
+Umar Eshmurodov,Uzbekistan,DF,30-11-92,33,Nasaf,493725.0,umar-eshmurodov,Umar Eshmurodov,Umar Eshmurodov,0.76
+Botirali Ergashev,Uzbekistan,GK,23-06-95,30,Neftchi Fergana,312690.0,botirali-ergashev,Botirali Ergashev,Botirali Ergashev,0.83
+Dostonbek Khamdamov,Uzbekistan,MF,24-07-96,29,Pakhtakor,294502.0,dostonbek-khamdamov,Dostonbek Khamdamov,Dostonbek Khamdamov,0.79
+Abdulla Abdullaev,Uzbekistan,DF,01-09-97,28,Dibba,709479.0,abdulla-abdullaev,Abdulla Abdullaev,Abdulla Abdullaev,0.78
+Azizjon Ganiev,Uzbekistan,MF,22-02-98,28,Al Bataeh,431911.0,aziz-ganiev,Aziz Ganiev,Aziz Ganiev,0.74
+Igor Sergeev,Uzbekistan,FW,30-04-93,33,Persepolis,185372.0,igor-sergeev,Igor Sergeev,Igor Sergeev,0.78
+Abbosbek Fayzullaev,Uzbekistan,MF,03-10-03,22,İstanbul Başakşehir,754037.0,abbosbek-fayzullaev,Abbosbek Fayzullaev,Abbosbek Fayzullaev,0.79
+Sherzod Esanov,Uzbekistan,MF,01-02-03,23,Bukhara,989068.0,sherzod-esanov,Sherzod Esanov,Sherzod Esanov,0.76
+Bekhruz Karimov,Uzbekistan,DF,07-08-07,18,Surkhon Termiz,1106187.0,bekhruz-karimov,Bekhruz Karimov,Bekhruz Karimov,0.76
+Avazbek Ulmasaliev,Uzbekistan,DF,27-03-00,26,AGMK,538764.0,avazbek-ulmasaliev,Avazbek Ulmasaliev,Avazbek Ulmasaliev,0.75
+Jakhongir Urozov,Uzbekistan,DF,18-01-04,22,Dinamo Samarqand,989069.0,jakhongir-urozov,Jakhongir Urozov,Jakhongir Urozov,0.74
+Dominik Livaković,Croatia,GK,09-01-95,31,Dinamo Zagreb,205927.0,dominik-livakovic,Dominik Livakovic,Dominik Livakovic,0.76
+Josip Stanišić,Croatia,DF,02-04-00,26,Bayern Munich,483046.0,josip-stanisic,Josip Stanisic,Josip Stanisic,0.69
+Marin Pongračić,Croatia,DF,11-09-97,28,Fiorentina,282144.0,marin-pongracic,Marin Pongracic,Marin Pongracic,0.7
+Joško Gvardiol,Croatia,DF,23-01-02,24,Manchester City,475959.0,josko-gvardiol,Josko Gvardiol,Josko Gvardiol,0.71
+Duje Ćaleta-Car,Croatia,DF,17-09-96,29,Real Sociedad,238266.0,duje-caleta-car,Duje Caleta-Car,Duje Caleta-Car,0.76
+Josip Šutalo,Croatia,DF,28-02-00,26,Ajax,371001.0,josip-sutalo,Josip Sutalo,Josip Sutalo,0.68
+Nikola Moro,Croatia,MF,12-03-98,28,Bologna,316934.0,nikola-moro,Nikola Moro,Nikola Moro,0.8
+Mateo Kovačić,Croatia,MF,06-05-94,32,Manchester City,51471.0,mateo-kovacic,Mateo Kovacic,Mateo Kovacic,0.74
+Andrej Kramarić,Croatia,FW,19-06-91,34,TSG Hoffenheim,46580.0,andrej-kramaric,Andrej Kramaric,Andrej Kramaric,0.69
+Luka Modrić,Croatia,MF,09-09-85,40,Milan,27992.0,luka-modric,Luka Modrić,Luka Modrić,0.77
+Ante Budimir,Croatia,FW,22-07-91,34,Osasuna,46413.0,ante-budimir,Ante Budimir,Ante Budimir,0.76
+Ivor Pandur,Croatia,GK,25-03-00,26,Hull City,371013.0,ivor-pandur,Ivor Pandur,Ivor Pandur,0.73
+Nikola Vlašić,Croatia,MF,04-10-97,28,Torino,293200.0,nikola-vlasic,Nikola Vlašić,Nikola Vlašić,0.76
+Ivan Perišić,Croatia,FW,02-02-89,37,PSV Eindhoven,42460.0,ivan-perisic,Ivan Perišić,Ivan Perišić,0.77
+Mario Pašalić,Croatia,MF,09-02-95,31,Atalanta,205938.0,mario-pasalic,Mario Pašalić,Mario Pašalić,0.79
+Martin Baturina,Croatia,MF,16-02-03,23,Como,580451.0,martin-baturina,Martin Baturina,Martin Baturina,0.73
+Petar Sučić,Croatia,MF,25-10-03,22,Inter Milan,668207.0,petar-sucic,Petar Sučić,Petar Sučić,0.81
+Kristijan Jakić,Croatia,DF,14-05-97,29,FC Augsburg,374954.0,kristijan-jakic,Kristijan Jakic,Kristijan Jakic,0.68
+Toni Fruk,Croatia,MF,09-03-01,25,Rijeka,432758.0,toni-fruk,Toni Fruk,Toni Fruk,0.78
+Igor Matanović,Croatia,FW,31-03-03,23,SC Freiburg,605268.0,igor-matanovic,Igor Matanovic,Igor Matanovic,0.67
+Luka Sučić,Croatia,MF,08-09-02,23,Real Sociedad,502722.0,luka-sucic,Luka Sucic,Luka Sucic,0.69
+Luka Vušković,Croatia,DF,24-02-07,19,Hamburger SV,892160.0,luka-vuskovic,Luka Vuskovic,Luka Vuskovic,0.69
+Dominik Kotarski,Croatia,GK,10-02-00,26,Copenhagen,370997.0,dominik-kotarski,Dominik Kotarski,Dominik Kotarski,0.77
+Marco Pašalić,Croatia,FW,14-09-00,25,Orlando City SC,395928.0,marco-pasalic,Marco Pašalić,Marco Pašalić,0.79
+Martin Erlić,Croatia,DF,24-01-98,28,Midtjylland,357003.0,martin-erlic,Martin Erlić,Martin Erlić,0.78
+Petar Musa,Croatia,FW,04-03-98,28,FC Dallas,387110.0,petar-musa,Petar Musa,Petar Musa,0.76
+Jordan Pickford,England,GK,07-03-94,32,Everton,130164.0,jordan-pickford,Jordan Pickford,Jordan Pickford,0.75
+Ezri Konsa,England,DF,23-10-97,28,Aston Villa,413403.0,ezri-konsa,Ezri Konsa,Ezri Konsa,0.79
+Nico O'Reilly,England,DF,21-03-05,21,Manchester City,743413.0,nico-oreilly,Nico O'Reilly,Nico O'Reilly,0.81
+Declan Rice,England,MF,14-01-99,27,Arsenal,357662.0,declan-rice,Declan Rice,Declan Rice,0.8
+John Stones,England,DF,28-05-94,32,Manchester City,186590.0,john-stones,John Stones,John Stones,0.77
+Marc Guéhi,England,DF,13-07-00,25,Manchester City,392757.0,marc-guehi,Marc Guéhi,Marc Guéhi,0.82
+Bukayo Saka,England,FW,05-09-01,24,Arsenal,433177.0,bukayo-saka,Bukayo Saka,Bukayo Saka,0.8
+Elliot Anderson,England,MF,06-11-02,23,Nottingham Forest,567576.0,elliot-anderson,Elliot Anderson,Elliot Anderson,0.77
+Harry Kane,England,FW,28-07-93,32,Bayern Munich,132098.0,harry-kane,Harry Kane,Harry Kane,0.78
+Jude Bellingham,England,MF,29-06-03,22,Real Madrid,581678.0,jude-bellingham,Jude Bellingham,Jude Bellingham,0.77
+Marcus Rashford,England,FW,31-10-97,28,Barcelona,258923.0,marcus-rashford,Marcus Rashford,Marcus Rashford,0.8
+Trevoh Chalobah,England,DF,05-07-99,26,Chelsea,346314.0,trevoh-chalobah,Trevoh Chalobah,Trevoh Chalobah,0.81
+Dean Henderson,England,GK,12-03-97,29,Crystal Palace,258919.0,dean-henderson,Dean Henderson,Dean Henderson,0.74
+Jordan Henderson,England,MF,17-06-90,35,Brentford,61651.0,jordan-henderson,Jordan Henderson,Jordan Henderson,0.77
+Dan Burn,England,DF,09-05-92,34,Newcastle United,134270.0,dan-burn,Dan Burn,Dan Burn,0.8
+Kobbie Mainoo,England,MF,19-04-05,21,Manchester United,820374.0,kobbie-mainoo,Kobbie Mainoo,Kobbie Mainoo,0.76
+Morgan Rogers,England,MF,26-07-02,23,Aston Villa,503743.0,morgan-rogers,Morgan Rogers,Morgan Rogers,0.77
+Anthony Gordon,England,FW,24-02-01,25,Newcastle United,503733.0,anthony-gordon,Anthony Gordon,Anthony Gordon,0.78
+Ollie Watkins,England,FW,30-12-95,30,Aston Villa,324358.0,ollie-watkins,Ollie Watkins,Ollie Watkins,0.8
+Noni Madueke,England,FW,10-03-02,24,Arsenal,503987.0,noni-madueke,Noni Madueke,Noni Madueke,0.76
+Eberechi Eze,England,MF,29-06-98,27,Arsenal,479999.0,eberechi-eze,Eberechi Eze,Eberechi Eze,0.76
+Ivan Toney,England,FW,16-03-96,30,Al-Ahli,251664.0,ivan-toney,Ivan Toney,Ivan Toney,0.74
+James Trafford,England,GK,10-10-02,23,Manchester City,566799.0,james-trafford,James Trafford,James Trafford,0.8
+Reece James,England,DF,08-12-99,26,Chelsea,472423.0,reece-james,Reece James,Reece James,0.8
+Djed Spence,England,DF,09-08-00,25,Tottenham Hotspur,483348.0,djed-spence,Djed Spence,Djed Spence,0.74
+Jarell Quansah,England,DF,29-01-03,23,Bayer Leverkusen,632349.0,jarell-quansah,Jarell Quansah,Jarell Quansah,0.8
+Alidu Seidu,Ghana,DF,04-06-00,26,Rennes,798404.0,alidu-seidu,Alidu Seidu,Alidu Seidu,0.74
+Caleb Yirenkyi,Ghana,MF,15-01-06,20,Nordsjælland,1240763.0,caleb-yirenkyi,Caleb Yirenkyi,Caleb Yirenkyi,0.72
+Jonas Adjetey,Ghana,DF,13-12-03,22,VfL Wolfsburg,734676.0,jonas-adjetey,Jonas Adjetey,Jonas Adjetey,0.72
+Thomas Partey,Ghana,MF,13-06-93,32,Villarreal,230784.0,thomas-partey,Thomas Partey,Thomas Partey,0.78
+Abdul Mumin,Ghana,DF,06-06-98,28,Rayo Vallecano,451801.0,abdul-mumin,Abdul Mumin,Abdul Mumin,0.77
+Abdul Fatawu,Ghana,FW,08-03-04,22,Leicester City,864121.0,abdul-fatawu,Abdul Fatawu,Abdul Fatawu,0.75
+Kwasi Sibo,Ghana,MF,24-06-98,27,Oviedo,538006.0,kwasi-sibo,Kwasi Sibo,Kwasi Sibo,0.74
+Jordan Ayew,Ghana,FW,11-09-91,34,Leicester City,108354.0,jordan-ayew,Jordan Ayew,Jordan Ayew,0.72
+Brandon Thomas-Asante,Ghana,FW,29-12-98,27,Coventry City,451747.0,brandon-thomas-asante,Brandon Thomas-Asante,Brandon Thomas-Asante,0.75
+Antoine Semenyo,Ghana,MF,07-01-00,26,Manchester City,583255.0,antoine-semenyo,Antoine Semenyo,Antoine Semenyo,0.82
+Joseph Anang,Ghana,GK,08-06-00,26,St Patrick's Athletic,576099.0,joseph-anang,Joseph Anang,Joseph Anang,0.77
+Christopher Bonsu Baah,Ghana,FW,14-12-04,21,Al-Qadsiah,1119447.0,christopher-bonsu-baah,Christopher Bonsu Baah,Christopher Bonsu Baah,0.76
+Gideon Mensah,Ghana,DF,18-07-98,27,Auxerre,397171.0,gideon-mensah,Gideon Mensah,Gideon Mensah,0.73
+Elisha Owusu,Ghana,MF,07-11-97,28,Auxerre,395695.0,elisha-owusu,Elisha Owusu,Elisha Owusu,0.76
+Benjamin Asare,Ghana,GK,13-07-92,33,Hearts of Oak,837368.0,benjamin-asare,Benjamin Asare,Benjamin Asare,0.77
+Abdul Rahman Baba,Ghana,DF,02-07-94,31,PAOK,224884.0,abdul-rahman-baba,Abdul Rahman Baba,Abdul Rahman Baba,0.73
+Jerome Opoku,Ghana,DF,14-10-98,27,İstanbul Başakşehir,408563.0,jerome-opoku,Jerome Opoku,Jerome Opoku,0.72
+Iñaki Williams,Ghana,FW,15-06-94,31,Athletic Bilbao,255508.0,inaki-williams,Iñaki Williams,Iñaki Williams,0.82
+Augustine Boakye,Ghana,MF,03-11-00,25,Saint-Étienne,579263.0,augustine-boakye,Augustine Boakye,Augustine Boakye,0.8
+Kojo Peprah Oppong,Ghana,DF,04-06-04,22,Nice,1113451.0,kojo-peprah-oppong,Kojo Peprah Oppong,Kojo Peprah Oppong,0.73
+Kamaldeen Sulemana,Ghana,FW,15-02-02,24,Atalanta,746695.0,kamaldeen-sulemana,Kamaldeen Sulemana,Kamaldeen Sulemana,0.84
+Derrick Luckassen,Ghana,DF,03-07-95,30,Pafos,241457.0,derrick-luckassen,Derrick Luckassen,Derrick Luckassen,0.75
+Ernest Nuamah,Ghana,FW,01-11-03,22,Lyon,955070.0,ernest-nuamah,Ernest Nuamah,Ernest Nuamah,0.74
+Prince Kwabena Adu,Ghana,FW,23-09-03,22,Viktoria Plzeň,734799.0,prince-adu,Prince Adu,Prince Adu,0.57
+Marvin Senaya,Ghana,DF,28-01-01,25,Auxerre,830890.0,marvin-senaya,Marvin Senaya,Marvin Senaya,0.76
+Luis Mejía,Panama,GK,16-03-91,35,Nacional,76715.0,luis-mejia,Luis Mejía,Luis Mejía,0.73
+César Blackman,Panama,DF,02-04-98,28,Slovan Bratislava,440383.0,cesar-blackman,César Blackman,César Blackman,0.78
+José Córdoba,Panama,DF,03-06-01,25,Norwich City,698415.0,jose-cordoba,José Córdoba,José Córdoba,0.77
+Fidel Escobar,Panama,DF,09-01-95,31,Saprissa,345716.0,fidel-escobar,Fidel Escobar,Fidel Escobar,0.79
+Edgardo Fariña,Panama,DF,19-10-01,24,Pari Nizhny Novgorod,923177.0,edgardo-farina,Edgardo Fariña,Edgardo Fariña,0.75
+Cristian Martínez,Panama,MF,06-02-97,29,Ironi Kiryat Shmona,154698.0,cristian-martinez,Cristian Martínez,Cristian Martínez,0.75
+José Luis Rodríguez,Panama,MF,19-06-98,27,Juárez,430339.0,jose-luis-rodriguez,José Luis Rodríguez,José Luis Rodríguez,0.82
+Adalberto Carrasquilla,Panama,MF,28-11-98,27,Pumas UNAM,375300.0,adalberto-carrasquilla,Adalberto Carrasquilla,Adalberto Carrasquilla,0.77
+Tomás Rodríguez,Panama,FW,09-03-99,27,Saprissa,569205.0,tomas-rodriguez,Tomás Rodríguez,Tomás Rodríguez,0.75
+Ismael Díaz,Panama,MF,12-05-97,29,León,243298.0,ismael-diaz,Ismael Díaz,Ismael Díaz,0.74
+Yoel Bárcenas,Panama,MF,23-10-93,32,Mazatlán,283473.0,yoel-barcenas,Yoel Bárcenas,Yoel Bárcenas,0.73
+César Samudio,Panama,GK,23-02-94,32,Marathón,865550.0,cesar-samudio,César Samudio,César Samudio,0.79
+Jiovany Ramos,Panama,DF,26-01-97,29,Puerto Cabello,403809.0,jiovany-ramos,Jiovany Ramos,Jiovany Ramos,0.74
+Carlos Harvey,Panama,DF,03-02-00,26,Minnesota United FC,628806.0,carlos-harvey,Carlos Harvey,Carlos Harvey,0.72
+Eric Davis,Panama,DF,31-03-91,35,Plaza Amador,1064313.0,eric-davis,Eric Davis,Eric Davis,0.73
+Andrés Andrade,Panama,DF,16-10-98,27,LASK,403808.0,andres-andrade,Andrés Andrade,Andrés Andrade,0.77
+José Fajardo,Panama,FW,18-08-93,32,Universidad Católica,546803.0,jose-fajardo,José Fajardo,José Fajardo,0.74
+Cecilio Waterman,Panama,FW,13-04-91,35,Universidad de Concepción,177064.0,cecilio-waterman,Cecilio Waterman,Cecilio Waterman,0.77
+Alberto Quintero,Panama,MF,18-12-87,38,Plaza Amador,96172.0,alberto-quintero,Alberto Quintero,Alberto Quintero,0.76
+Aníbal Godoy,Panama,MF,10-02-90,36,San Diego FC,161671.0,anibal-godoy,Aníbal Godoy,Aníbal Godoy,0.82
+César Yanis,Panama,MF,28-01-96,30,Cobresal,741098.0,cesar-yanis,César Yanis,César Yanis,0.79
+Orlando Mosquera,Panama,GK,25-12-94,31,Al-Fayha,402979.0,orlando-mosquera,Orlando Mosquera,Orlando Mosquera,0.75
+Michael Amir Murillo,Panama,DF,11-02-96,30,Beşiktaş,354482.0,amir-murillo,Amir Murillo,Amir Murillo,0.55
+Azarias Londoño,Panama,FW,21-06-01,24,Universidad Católica,860998.0,azarias-londono,Azarías Londoño,Azarías Londoño,0.69
+Roderick Miller,Panama,DF,03-04-92,34,Turan Tovuz,157154.0,roderick-miller,Roderick Miller,Roderick Miller,0.75
+Jorge Gutiérrez,Panama,DF,01-09-98,27,Deportivo La Guaira,224858.0,jorge-gutierrez,Jorge Gutiérrez,Jorge Gutiérrez,0.82
